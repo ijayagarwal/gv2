@@ -1,0 +1,136 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { useScroll, useMotionValueEvent } from "framer-motion";
+import { NotificationBar } from "@/components/notification-bar";
+
+const NAV_LINKS = [
+    { name: "Home", href: "/" },
+    { name: "How It Works", href: "#how-it-works" },
+    { name: "Services", href: "#services" },
+    { name: "About Us", href: "/about" },
+    { name: "Newsroom", href: "/newsroom" },
+];
+
+export function Header() {
+    const [isScrolled, setIsScrolled] = useState(false);
+    const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+    const { scrollY } = useScroll();
+
+    useMotionValueEvent(scrollY, "change", (latest) => {
+        setIsScrolled(latest > 50);
+    });
+
+    return (
+        <>
+            <div className="fixed top-0 left-0 right-0 z-50 flex flex-col">
+                {/* Main Header */}
+                <header
+                    className={cn(
+                        "transition-all duration-300 font-sans w-full",
+                        isScrolled
+                            ? "bg-white/90 backdrop-blur-md shadow-sm py-3"
+                            : "bg-transparent py-5"
+                    )}
+                >
+                    <div className="max-w-7xl mx-auto px-4 md:px-6 flex items-center justify-between">
+
+                        {/* Left Container: Toggle + Logo */}
+                        <div className="flex items-center gap-3 md:gap-0">
+                            {/* Mobile Toggle */}
+                            <button
+                                className="md:hidden text-navy p-1 mr-2"
+                                onClick={() => setMobileMenuOpen(true)}
+                            >
+                                <Menu className="w-6 h-6" />
+                            </button>
+
+                            {/* Logo */}
+                            <Link href="/" className="flex items-center gap-2 md:gap-3 group">
+                                <div className="relative w-8 h-8 md:w-12 md:h-12 overflow-hidden rounded-full border border-navy/10">
+                                    <img
+                                        src="/images/Ganges_logo.png"
+                                        alt="Ganges Logo"
+                                        className="w-full h-full object-cover transform group-hover:scale-110 transition-transform"
+                                    />
+                                </div>
+                                <span className={cn("text-xl md:text-3xl font-serif font-bold tracking-tight text-navy")}>
+                                    Ganges
+                                </span>
+                            </Link>
+                        </div>
+
+                        {/* Desktop Navigation */}
+                        <nav className="hidden md:flex items-center gap-8">
+                            {NAV_LINKS.map((link) => (
+                                <Link
+                                    key={link.name}
+                                    href={link.href}
+                                    className="text-sm font-medium text-navy/80 hover:text-saffron transition-colors"
+                                >
+                                    {link.name}
+                                </Link>
+                            ))}
+                        </nav>
+
+                        {/* Auth Buttons - Visible on Mobile too */}
+                        <div className="flex items-center gap-3 md:gap-6">
+                            <Link href="/maintenance" className="text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap">
+                                Sign In
+                            </Link>
+                            <Link
+                                href="/maintenance"
+                                className="bg-saffron hover:bg-saffron-light text-navy font-bold py-1.5 px-3 md:py-2.5 md:px-6 rounded-full transition-transform hover:scale-105 shadow-md hover:shadow-lg text-xs md:text-sm whitespace-nowrap"
+                            >
+                                Sign Up
+                            </Link>
+                        </div>
+                    </div>
+                </header>
+                <NotificationBar />
+            </div>
+
+            {/* Mobile Menu Sidebar Overlay */}
+            <div
+                className={cn(
+                    "fixed inset-0 bg-black/50 z-[60] md:hidden transition-opacity duration-300",
+                    mobileMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+                )}
+                onClick={() => setMobileMenuOpen(false)}
+            />
+
+            {/* Sidebar Drawer */}
+            <div className={cn(
+                "fixed top-0 left-0 bottom-0 w-[80%] max-w-xs bg-white shadow-2xl z-[70] md:hidden transform transition-transform duration-300 ease-in-out flex flex-col p-6 gap-6",
+                mobileMenuOpen ? "translate-x-0" : "-translate-x-full"
+            )}>
+                <div className="flex items-center justify-between mb-4">
+                    <span className="text-2xl font-serif font-bold text-navy">Menu</span>
+                    <button onClick={() => setMobileMenuOpen(false)} className="p-1 text-navy">
+                        <X className="w-6 h-6" />
+                    </button>
+                </div>
+
+                <div className="flex flex-col gap-2">
+                    {NAV_LINKS.map((link) => (
+                        <Link
+                            key={link.name}
+                            href={link.href}
+                            className="text-lg font-medium text-navy/80 hover:text-saffron py-3 border-b border-gray-50"
+                            onClick={() => setMobileMenuOpen(false)}
+                        >
+                            {link.name}
+                        </Link>
+                    ))}
+                </div>
+
+                <div className="mt-auto">
+                    <p className="text-xs text-gray-400 text-center">© 2026 Ganges Platform</p>
+                </div>
+            </div>
+        </>
+    );
+}
