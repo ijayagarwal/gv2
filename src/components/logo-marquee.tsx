@@ -25,7 +25,7 @@ export function LogoMarquee() {
     // Split logos for variety if needed, or just allow full random mix
     // Here we just use the full list for both, maybe shuffled or offset
     const row1 = [...LOGO_FILES, ...LOGO_FILES, ...LOGO_FILES]; // Triple for safety
-    const row2 = [...LOGO_FILES.reverse(), ...LOGO_FILES, ...LOGO_FILES];
+    const row2 = [[...LOGO_FILES].reverse(), ...LOGO_FILES, ...LOGO_FILES].flat(); // Reverse a COPY, not the original
 
     return (
         <section className="py-20 bg-cream overflow-hidden w-full relative z-20">

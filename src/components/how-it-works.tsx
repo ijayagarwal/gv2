@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { MapPin, ShoppingBag, PackageCheck } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -59,9 +60,9 @@ export function HowItWorks() {
 
                     {/* Final CTA Button embedded at end of timeline */}
                     <div className="relative z-10 flex justify-center pt-8">
-                        <button className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-12 rounded-full text-lg shadow-lg hover:shadow-saffron/50 transition-all transform hover:-translate-y-1">
+                        <Link href="/maintenance" className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-12 rounded-full text-lg shadow-lg hover:shadow-saffron/50 transition-all transform hover:-translate-y-1 inline-block">
                             Sign Up Now, it&apos;s FREE
-                        </button>
+                        </Link>
                     </div>
                 </div>
             </div>

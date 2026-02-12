@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useScroll, useMotionValueEvent } from "framer-motion";
@@ -9,8 +10,7 @@ import { NotificationBar } from "@/components/notification-bar";
 
 const NAV_LINKS = [
     { name: "Home", href: "/" },
-    { name: "How It Works", href: "#how-it-works" },
-    { name: "Services", href: "#services" },
+    { name: "How It Works", href: "/how-it-works" },
     { name: "About Us", href: "/about" },
     { name: "Newsroom", href: "/newsroom" },
 ];
@@ -19,6 +19,9 @@ export function Header() {
     const [isScrolled, setIsScrolled] = useState(false);
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
     const { scrollY } = useScroll();
+
+    const pathname = usePathname();
+    const isHome = pathname === "/";
 
     useMotionValueEvent(scrollY, "change", (latest) => {
         setIsScrolled(latest > 50);
@@ -31,7 +34,7 @@ export function Header() {
                 <header
                     className={cn(
                         "transition-all duration-300 font-sans w-full",
-                        isScrolled
+                        isScrolled || !isHome
                             ? "bg-white/90 backdrop-blur-md shadow-sm py-3"
                             : "bg-transparent py-5"
                     )}

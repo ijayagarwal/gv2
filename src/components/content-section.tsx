@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export function ContentSection() {
@@ -34,9 +35,9 @@ export function ContentSection() {
                     <div className="relative z-10">
                         <h3 className="text-3xl font-serif mb-6">Ready to Experience Ganges?</h3>
                         <p className="text-xl mb-8 font-light">Join the revolution of ethical, premium sourcing.</p>
-                        <button className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full transition-all transform hover:scale-105 flex items-center gap-2 mx-auto">
+                        <Link href="/maintenance" className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full transition-all transform hover:scale-105 flex items-center justify-center gap-2 mx-auto inline-flex">
                             Explore Marketplace <ArrowRight className="w-5 h-5" />
-                        </button>
+                        </Link>
                     </div>
                 </div>
             </section>

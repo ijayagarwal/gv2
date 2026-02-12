@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { useScroll, useTransform, motion, useMotionValueEvent, MotionValue } from "framer-motion";
 
 const FRAME_COUNT = 240;
@@ -11,6 +13,7 @@ export function HeroSection() {
     const containerRef = useRef<HTMLDivElement>(null);
     const [images, setImages] = useState<HTMLImageElement[]>([]);
     const [isLoaded, setIsLoaded] = useState(false);
+    const [interactionsEnabled, setInteractionsEnabled] = useState(true);
 
     // Connect scroll to frame index
     const { scrollYProgress } = useScroll({
@@ -19,6 +22,15 @@ export function HeroSection() {
     });
 
     const frameIndex = useTransform(scrollYProgress, [0, 1], [1, FRAME_COUNT]);
+
+    // Fade out initial overlay quickly
+    const initialOverlayOpacity = useTransform(scrollYProgress, [0, 0.05], [1, 0]);
+    const initialOverlayY = useTransform(scrollYProgress, [0, 0.05], [0, -50]);
+
+    // Disable interactions on overlay when scrolled
+    useMotionValueEvent(scrollYProgress, "change", (latest) => {
+        setInteractionsEnabled(latest < 0.05);
+    });
 
     // Preload images with performance optimization
     useEffect(() => {
@@ -139,20 +151,76 @@ export function HeroSection() {
             <div className="sticky top-0 h-screen w-full overflow-hidden">
                 <canvas ref={canvasRef} className="absolute inset-0 h-full w-full object-cover" />
 
-                {/* Overlay Content */}
+                {/* Gradient Overlay for Readability */}
+                <div className="absolute inset-0 bg-gradient-to-b from-navy/30 via-transparent to-navy/60 pointer-events-none" />
+
+                {/* 1. INITIAL HERO MESSAGE (Visible on Load) */}
+                <motion.div
+                    style={{ opacity: initialOverlayOpacity, y: initialOverlayY }}
+                    className={`absolute inset-0 z-30 flex flex-col items-center justify-center text-center p-6 ${interactionsEnabled ? 'pointer-events-auto' : 'pointer-events-none'}`}
+                >
+                    <div className="max-w-5xl mx-auto space-y-8">
+                        <motion.h1
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 1, delay: 0.2 }}
+                            className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white leading-[1.1] tracking-tight drop-shadow-2xl"
+                        >
+                            Shop India. <br />
+                            <span className="text-saffron italic">Ship Globally.</span>
+                        </motion.h1>
+
+                        <motion.p
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            transition={{ duration: 1, delay: 0.6 }}
+                            className="text-lg md:text-2xl text-white/90 font-sans max-w-3xl mx-auto leading-relaxed font-light"
+                        >
+                            Enabling <strong>35 million+</strong> Indian diaspora and international buyers to purchase anything from local marketplaces of India.
+                            <span className="block mt-2 text-white/70 text-base md:text-xl">Whether single orders or bulk — we deliver authenticity to your doorstep.</span>
+                        </motion.p>
+
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.8, delay: 1 }}
+                        >
+                            <Link
+                                href="/maintenance"
+                                className="group inline-flex items-center gap-3 bg-saffron hover:bg-saffron-light text-navy text-lg md:text-xl font-bold py-4 px-10 rounded-full shadow-[0_0_30px_rgba(245,158,11,0.3)] hover:shadow-[0_0_50px_rgba(245,158,11,0.5)] transition-all duration-300 hover:-translate-y-1"
+                            >
+                                Start Global Shopping <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
+                            </Link>
+                        </motion.div>
+                    </div>
+
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ delay: 2, duration: 1 }}
+                        className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/40"
+                    >
+                        <span className="text-sm font-medium tracking-widest uppercase">Scroll to Explore</span>
+                        <div className="w-[1px] h-12 bg-gradient-to-b from-white/0 via-white/50 to-white/0" />
+                    </motion.div>
+                </motion.div>
+
+
+                {/* 2. SCROLL NARRATIVE (Visible on Scroll) - Z-Index lower than initial overlay */}
                 <div className="absolute inset-0 z-10 flex flex-col items-center justify-center pointer-events-none">
                     {/* Text Segments - Opacity controlled by scroll ranges */}
-                    <ScrollText y={scrollYProgress} range={[0.05, 0.15]} text="Sourced from the heart of India’s local marketplaces." />
-                    <ScrollText y={scrollYProgress} range={[0.25, 0.35]} text="Empowering local artisans with global visibility." />
-                    <ScrollText y={scrollYProgress} range={[0.55, 0.65]} text="Delivering heritage and quality to international doorsteps." />
-
-
+                    <ScrollText y={scrollYProgress} range={[0.10, 0.20]} text="Sourced from the heart of India’s local marketplaces." />
+                    <ScrollText y={scrollYProgress} range={[0.30, 0.40]} text="Empowering local artisans with global visibility." />
+                    <ScrollText y={scrollYProgress} range={[0.60, 0.70]} text="Delivering heritage and quality to international doorsteps." />
                 </div>
 
                 {/* Loading Indicator */}
                 {!isLoaded && (
                     <div className="absolute inset-0 flex items-center justify-center bg-navy z-50 text-white font-sans transition-opacity duration-1000" style={{ opacity: isLoaded ? 0 : 1 }}>
-                        <div className="animate-pulse">Loading Experience...</div>
+                        <div className="animate-pulse flex flex-col items-center gap-4">
+                            <div className="w-12 h-12 border-4 border-saffron border-t-transparent rounded-full animate-spin" />
+                            <span className="tracking-widest uppercase text-sm font-bold">Loading Experience...</span>
+                        </div>
                     </div>
                 )}
             </div>
