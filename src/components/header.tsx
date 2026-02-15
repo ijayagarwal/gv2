@@ -81,11 +81,11 @@ export function Header() {
 
                         {/* Auth Buttons - Visible on Mobile too */}
                         <div className="flex items-center gap-3 md:gap-6">
-                            <Link href="/maintenance" className="text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap">
+                            <Link href="https://dashboard.ganges.world" className="text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap">
                                 Sign In
                             </Link>
                             <Link
-                                href="/maintenance"
+                                href="https://dashboard.ganges.world"
                                 className="bg-saffron hover:bg-saffron-light text-navy font-bold py-1.5 px-3 md:py-2.5 md:px-6 rounded-full transition-transform hover:scale-105 shadow-md hover:shadow-lg text-xs md:text-sm whitespace-nowrap"
                             >
                                 Sign Up

@@ -186,7 +186,7 @@ export function HeroSection() {
                             transition={{ duration: 0.8, delay: 1 }}
                         >
                             <Link
-                                href="/maintenance"
+                                href="https://dashboard.ganges.world"
                                 className="group inline-flex items-center gap-3 bg-saffron hover:bg-saffron-light text-navy text-lg md:text-xl font-bold py-4 px-10 rounded-full shadow-[0_0_30px_rgba(245,158,11,0.3)] hover:shadow-[0_0_50px_rgba(245,158,11,0.5)] transition-all duration-300 hover:-translate-y-1"
                             >
                                 Start Global Shopping <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
