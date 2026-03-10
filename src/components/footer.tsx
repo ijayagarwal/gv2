@@ -46,8 +46,6 @@ export function Footer() {
                         <ul className="space-y-4">
                             <FooterLink href="/">Home</FooterLink>
                             <FooterLink href="/how-it-works">How It Works</FooterLink>
-                            <FooterLink href="/pricing">Pricing & Rates</FooterLink>
-                            <FooterLink href="/partners">For Partners</FooterLink>
                         </ul>
                     </div>
 
@@ -57,8 +55,7 @@ export function Footer() {
                         <ul className="space-y-4">
                             <FooterLink href="/about">About Us</FooterLink>
                             <FooterLink href="/newsroom">Newsroom</FooterLink>
-                            <FooterLink href="/careers">Careers</FooterLink>
-                            <FooterLink href="/contact">Contact</FooterLink>
+                            <FooterLink href="/about">Contact</FooterLink>
                         </ul>
                     </div>
 
@@ -69,7 +66,7 @@ export function Footer() {
                             <FooterLink href="/privacy">Privacy Policy</FooterLink>
                             <FooterLink href="/terms">Terms of Service</FooterLink>
                             <FooterLink href="/refund">Refund Policy</FooterLink>
-                            <FooterLink href="/shipping-policy">Shipping Policy</FooterLink>
+                            <FooterLink href="/prohibited-items">Prohibited Items</FooterLink>
                         </ul>
                     </div>
 
@@ -95,12 +92,8 @@ export function Footer() {
                 {/* Bottom Bar */}
                 <div className="flex flex-col md:flex-row justify-between items-center bg-white/5 rounded-2xl p-6 border border-white/5">
                     <p className="text-sm text-white/40 font-medium">
-                        © {new Date().getFullYear()} Ganges Logistics Pvt Ltd. All rights reserved.
+                        © {new Date().getFullYear()} Ganges. All rights reserved.
                     </p>
-                    <div className="flex items-center gap-2 mt-4 md:mt-0">
-                        <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-                        <span className="text-xs text-green-400 font-bold uppercase tracking-wider">Systems Operational</span>
-                    </div>
                 </div>
             </div>
         </footer>

@@ -48,7 +48,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased text-navy bg-white selection:bg-saffron selection:text-white`}>
+      <body className={`${inter.variable} ${playfair.variable} font-sans antialiased text-navy bg-white selection:bg-saffron selection:text-white overflow-x-hidden`}>
         <Header />
         {children}
         <Footer />

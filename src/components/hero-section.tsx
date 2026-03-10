@@ -1,242 +1,104 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState, useEffect } from "react";
+import { motion } from "framer-motion";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { useScroll, useTransform, motion, useMotionValueEvent, MotionValue } from "framer-motion";
+import { ArrowRight, Volume2, VolumeX } from "lucide-react";
 
-const FRAME_COUNT = 240;
-const FRAME_PATH = "/frames/ezgif-frame-";
 
 export function HeroSection() {
-    const canvasRef = useRef<HTMLCanvasElement>(null);
-    const containerRef = useRef<HTMLDivElement>(null);
-    const [images, setImages] = useState<HTMLImageElement[]>([]);
-    const [isLoaded, setIsLoaded] = useState(false);
-    const [interactionsEnabled, setInteractionsEnabled] = useState(true);
+    const [isMuted, setIsMuted] = useState(true);
+    const [isMounted, setIsMounted] = useState(false);
+    const [isPlaying, setIsPlaying] = useState(false);
 
-    // Connect scroll to frame index
-    const { scrollYProgress } = useScroll({
-        target: containerRef,
-        offset: ["start start", "end end"],
-    });
-
-    const frameIndex = useTransform(scrollYProgress, [0, 1], [1, FRAME_COUNT]);
-
-    // Fade out initial overlay quickly
-    const initialOverlayOpacity = useTransform(scrollYProgress, [0, 0.05], [1, 0]);
-    const initialOverlayY = useTransform(scrollYProgress, [0, 0.05], [0, -50]);
-
-    // Disable interactions on overlay when scrolled
-    useMotionValueEvent(scrollYProgress, "change", (latest) => {
-        setInteractionsEnabled(latest < 0.05);
-    });
-
-    // Preload images with performance optimization
     useEffect(() => {
-        let loadedCount = 0;
-        const imgArray: HTMLImageElement[] = [];
-        let isCancelled = false;
-
-        // Helper to load a single image
-        const loadFrame = (index: number) => {
-            return new Promise<void>((resolve) => {
-                const img = new Image();
-                const frameNumber = (index + 1).toString().padStart(3, "0");
-                img.src = `${FRAME_PATH}${frameNumber}.jpg`;
-                img.onload = () => {
-                    imgArray[index] = img;
-                    loadedCount++;
-                    if (loadedCount === FRAME_COUNT) setIsLoaded(true);
-                    resolve();
-                };
-                img.onerror = () => resolve(); // Skip error frames but continue
-            });
-        };
-
-        const loadAllFrames = async () => {
-            // 1. Load first frame immediately for LCP
-            await loadFrame(0);
-            setImages([...imgArray]); // Show first frame asap
-
-            // 2. Load the rest in chunks to avoid blocking main thread
-            const chunkSize = 10;
-            for (let i = 1; i < FRAME_COUNT; i += chunkSize) {
-                if (isCancelled) return;
-
-                const p = [];
-                for (let j = i; j < i + chunkSize && j < FRAME_COUNT; j++) {
-                    p.push(loadFrame(j));
-                }
-                await Promise.all(p);
-
-                // Update state occasionally to show progress if needed, 
-                // but here we just wait for final or let the loop fill the array ref
-                // We don't trigger re-renders for every frame to save perf
-            }
-            setImages(imgArray);
-        };
-
-        loadAllFrames();
-
-        return () => { isCancelled = true; };
+        setIsMounted(true);
+        setIsPlaying(true);
     }, []);
 
-    // Draw function
-    const renderFrame = (index: number) => {
-        const canvas = canvasRef.current;
-        if (!canvas || images.length === 0) return;
-
-        const ctx = canvas.getContext("2d");
-        if (!ctx) return;
-
-        const img = images[index];
-
-        if (img && img.complete) {
-            const canvasWidth = canvas.width;
-            const canvasHeight = canvas.height;
-            const imgRatio = img.width / img.height;
-            const canvasRatio = canvasWidth / canvasHeight;
-
-            let drawWidth, drawHeight, offsetX, offsetY;
-
-            if (imgRatio > canvasRatio) {
-                drawHeight = canvasHeight;
-                drawWidth = canvasHeight * imgRatio;
-                offsetX = (canvasWidth - drawWidth) / 2;
-                offsetY = 0;
-            } else {
-                drawWidth = canvasWidth;
-                drawHeight = canvasWidth / imgRatio;
-                offsetX = 0;
-                offsetY = (canvasHeight - drawHeight) / 2;
-            }
-
-            ctx.clearRect(0, 0, canvasWidth, canvasHeight);
-            ctx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
-        }
-    };
-
-    // Draw to canvas on scroll
-    useMotionValueEvent(frameIndex, "change", (latest) => {
-        const index = Math.min(FRAME_COUNT - 1, Math.max(0, Math.floor(latest) - 1));
-        renderFrame(index);
-    });
-
-    // Initial Render & Resize
-    useEffect(() => {
-        if (images.length > 0) {
-            requestAnimationFrame(() => renderFrame(0));
-        }
-
-        const handleResize = () => {
-            if (canvasRef.current) {
-                canvasRef.current.width = window.innerWidth;
-                canvasRef.current.height = window.innerHeight;
-                // Redraw current frame (approximate based on scroll)
-                const currentScroll = frameIndex.get();
-                const index = Math.min(FRAME_COUNT - 1, Math.max(0, Math.floor(currentScroll) - 1));
-                renderFrame(index);
-            }
-        };
-
-        window.addEventListener("resize", handleResize);
-        handleResize(); // Init size
-
-        return () => window.removeEventListener("resize", handleResize);
-    }, [images, frameIndex]);
-
     return (
-        <div ref={containerRef} className="relative h-[600vh] bg-navy">
-            <div className="sticky top-0 h-screen w-full overflow-hidden">
-                <canvas ref={canvasRef} className="absolute inset-0 h-full w-full object-cover" />
-
-                {/* Gradient Overlay for Readability */}
-                <div className="absolute inset-0 bg-gradient-to-b from-navy/30 via-transparent to-navy/60 pointer-events-none" />
-
-                {/* 1. INITIAL HERO MESSAGE (Visible on Load) */}
-                <motion.div
-                    style={{ opacity: initialOverlayOpacity, y: initialOverlayY }}
-                    className={`absolute inset-0 z-30 flex flex-col items-center justify-center text-center p-6 ${interactionsEnabled ? 'pointer-events-auto' : 'pointer-events-none'}`}
-                >
-                    <div className="max-w-5xl mx-auto space-y-8">
-                        <motion.h1
-                            initial={{ opacity: 0, y: 30 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 1, delay: 0.2 }}
-                            className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white leading-[1.1] tracking-tight drop-shadow-2xl"
-                        >
-                            Shop India. <br />
-                            <span className="text-saffron italic">Ship Globally.</span>
-                        </motion.h1>
-
-                        <motion.p
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            transition={{ duration: 1, delay: 0.6 }}
-                            className="text-lg md:text-2xl text-white/90 font-sans max-w-3xl mx-auto leading-relaxed font-light"
-                        >
-                            Enabling <strong>35 million+</strong> Indian diaspora and international buyers to purchase anything from local marketplaces of India.
-                            <span className="block mt-2 text-white/70 text-base md:text-xl">Whether single orders or bulk — we deliver authenticity to your doorstep.</span>
-                        </motion.p>
-
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.8, delay: 1 }}
-                        >
-                            <Link
-                                href="https://dashboard.ganges.world"
-                                className="group inline-flex items-center gap-3 bg-saffron hover:bg-saffron-light text-navy text-lg md:text-xl font-bold py-4 px-10 rounded-full shadow-[0_0_30px_rgba(245,158,11,0.3)] hover:shadow-[0_0_50px_rgba(245,158,11,0.5)] transition-all duration-300 hover:-translate-y-1"
-                            >
-                                Start Global Shopping <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
-                            </Link>
-                        </motion.div>
-                    </div>
-
-                    <motion.div
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        transition={{ delay: 2, duration: 1 }}
-                        className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/40"
-                    >
-                        <span className="text-sm font-medium tracking-widest uppercase">Scroll to Explore</span>
-                        <div className="w-[1px] h-12 bg-gradient-to-b from-white/0 via-white/50 to-white/0" />
-                    </motion.div>
-                </motion.div>
-
-
-                {/* 2. SCROLL NARRATIVE (Visible on Scroll) - Z-Index lower than initial overlay */}
-                <div className="absolute inset-0 z-10 flex flex-col items-center justify-center pointer-events-none">
-                    {/* Text Segments - Opacity controlled by scroll ranges */}
-                    <ScrollText y={scrollYProgress} range={[0.10, 0.20]} text="Sourced from the heart of India’s local marketplaces." />
-                    <ScrollText y={scrollYProgress} range={[0.30, 0.40]} text="Empowering local artisans with global visibility." />
-                    <ScrollText y={scrollYProgress} range={[0.60, 0.70]} text="Delivering heritage and quality to international doorsteps." />
-                </div>
-
-                {/* Loading Indicator */}
-                {!isLoaded && (
-                    <div className="absolute inset-0 flex items-center justify-center bg-navy z-50 text-white font-sans transition-opacity duration-1000" style={{ opacity: isLoaded ? 0 : 1 }}>
-                        <div className="animate-pulse flex flex-col items-center gap-4">
-                            <div className="w-12 h-12 border-4 border-saffron border-t-transparent rounded-full animate-spin" />
-                            <span className="tracking-widest uppercase text-sm font-bold">Loading Experience...</span>
-                        </div>
+        <section className="relative min-h-[100vh] flex items-center bg-navy overflow-hidden pt-20">
+            {/* Background Video */}
+            <div className="absolute top-0 left-0 w-full h-full z-0 overflow-hidden bg-navy pointer-events-none">
+                {isMounted && (
+                    <div className="absolute top-1/2 left-1/2 w-[100vw] h-[56.25vw] min-h-[100vh] min-w-[177.77vh] -translate-x-1/2 -translate-y-1/2">
+                        <iframe
+                            width="100%"
+                            height="100%"
+                            src={`https://www.youtube.com/embed/J6I8W_GX4P8?autoplay=1&mute=${isMuted ? 1 : 0}&loop=1&playlist=J6I8W_GX4P8&controls=0&showinfo=0&rel=0&modestbranding=1&disablekb=1&playsinline=1`}
+                            title="Ganges landing page"
+                            frameBorder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                            style={{ position: 'absolute', top: 0, left: 0, pointerEvents: 'none' }}
+                        ></iframe>
                     </div>
                 )}
             </div>
-        </div>
-    );
-}
 
-function ScrollText({ y, range, text }: { y: MotionValue<number>, range: [number, number], text: string }) {
-    const opacity = useTransform(y, [range[0], range[0] + 0.05, range[1] - 0.05, range[1]], [0, 1, 1, 0]);
-    const yVal = useTransform(y, [range[0], range[1]], [50, -50]);
+            {/* MyUS Style Gradient Overlay: Solid on left, fading to video on the right */}
+            <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-r from-navy via-navy/90 to-transparent md:bg-gradient-to-r md:from-navy md:via-navy/80 md:to-transparent lg:w-[150%]"></div>
 
-    return (
-        <motion.div style={{ opacity, y: yVal }} className="absolute text-center max-w-4xl px-4">
-            <h2 className="text-4xl md:text-6xl font-serif text-white leading-tight drop-shadow-lg">
-                {text}
-            </h2>
-        </motion.div>
+            {/* Unmute Button */}
+            <div className="absolute bottom-10 right-10 z-30">
+                <button
+                    onClick={() => setIsMuted(!isMuted)}
+                    className="p-4 bg-white/10 hover:bg-white/20 backdrop-blur-md rounded-full text-white transition-all border border-white/20 shadow-lg group cursor-pointer"
+                    aria-label={isMuted ? "Unmute video" : "Mute video"}
+                >
+                    {isMuted ? (
+                        <VolumeX className="w-6 h-6 text-white/80 group-hover:text-white" />
+                    ) : (
+                        <Volume2 className="w-6 h-6 text-saffron group-hover:text-saffron-light" />
+                    )}
+                </button>
+            </div>
+
+            <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-20 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-20">
+                {/* Text Content */}
+                <motion.div
+                    initial={{ opacity: 0, y: 30 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.8, ease: "easeOut" }}
+                    className="max-w-2xl"
+                >
+                    <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-saffron text-sm font-semibold tracking-wide mb-8 shadow-sm backdrop-blur-md">
+                        <span className="relative flex h-2.5 w-2.5">
+                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-saffron opacity-75"></span>
+                            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-saffron"></span>
+                        </span>
+                        Cross-Border E-Commerce Reimagined
+                    </div>
+
+                    <h1 className="text-5xl md:text-7xl font-serif font-bold text-white leading-[1.1] mb-6 drop-shadow-2xl">
+                        Shop like you <br />
+                        <span className="text-white/80">are in</span> <span className="text-saffron italic">India.</span>
+                    </h1>
+
+                    <p className="text-lg md:text-xl text-white/90 font-light leading-relaxed mb-10 max-w-xl text-shadow-sm">
+                        Access millions of products from domestic marketplaces and local artisans. We provide your <strong className="text-white font-medium">virtual Indian address</strong>, consolidate packages, and ship them globally. We handle the rest.
+                    </p>
+
+                    <div className="flex flex-col sm:flex-row gap-4">
+                        <Link
+                            href="https://dashboard.ganges.world"
+                            className="group inline-flex items-center justify-center gap-3 bg-saffron hover:bg-saffron-light text-navy text-lg font-bold py-4 px-10 rounded-full shadow-[0_0_40px_rgba(245,158,11,0.3)] hover:shadow-[0_0_60px_rgba(245,158,11,0.5)] transition-all duration-300 hover:-translate-y-1"
+                        >
+                            Start Global Shopping <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                        </Link>
+                        <Link
+                            href="/how-it-works"
+                            className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white text-lg font-medium py-4 px-8 rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 hover:-translate-y-1"
+                        >
+                            How it works
+                        </Link>
+                    </div>
+                </motion.div>
+
+                {/* Right side empty to let focus remain on video */}
+                <div className="hidden lg:block"></div>
+            </div>
+        </section>
     );
 }
