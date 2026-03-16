@@ -35,8 +35,8 @@ export function Header() {
                     className={cn(
                         "transition-all duration-300 font-sans w-full",
                         isScrolled || !isHome
-                            ? "bg-white/90 backdrop-blur-md shadow-sm py-3"
-                            : "bg-transparent py-5"
+                            ? "bg-white/95 backdrop-blur-md shadow-sm py-3"
+                            : "bg-white/40 backdrop-blur-md py-5 border-b border-white/20"
                     )}
                 >
                     <div className="max-w-7xl mx-auto px-4 md:px-6 flex items-center justify-between">
@@ -99,7 +99,7 @@ export function Header() {
             {/* Mobile Menu Sidebar Overlay */}
             <div
                 className={cn(
-                    "fixed inset-0 bg-black/50 z-[60] md:hidden transition-opacity duration-300",
+                    "fixed inset-0 bg-black/60 z-[110] md:hidden transition-opacity duration-300",
                     mobileMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
                 )}
                 onClick={() => setMobileMenuOpen(false)}
@@ -107,7 +107,7 @@ export function Header() {
 
             {/* Sidebar Drawer */}
             <div className={cn(
-                "fixed top-0 left-0 bottom-0 w-[80%] max-w-xs bg-white shadow-2xl z-[70] md:hidden transform transition-transform duration-300 ease-in-out flex flex-col p-6 gap-6",
+                "fixed top-0 left-0 bottom-0 w-[80%] max-w-xs bg-white shadow-2xl z-[120] md:hidden transform transition-transform duration-300 ease-in-out flex flex-col p-6 gap-6 overflow-y-auto",
                 mobileMenuOpen ? "translate-x-0" : "-translate-x-full"
             )}>
                 <div className="flex items-center justify-between mb-4">
