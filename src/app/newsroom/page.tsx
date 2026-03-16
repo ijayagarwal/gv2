@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, Calendar, Globe, Newspaper, Star, Zap, Briefcase } from "lucide-react";
-import { GANGES_UPDATES, TRADE_INSIGHTS, NewsArticle } from "@/lib/news-data";
+import { TRADE_INSIGHTS, NewsArticle } from "@/lib/news-data";
 
 export default function NewsroomPage() {
     // Current Date for "Live" feel
@@ -60,48 +60,19 @@ export default function NewsroomPage() {
                             Press & Updates
                         </span>
                         <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6">
-                            Ganges Newsroom
+                            Global Trade Insights
                         </h1>
                         <p className="text-xl text-white/60 max-w-3xl mx-auto leading-relaxed font-light">
-                            The latest updates from our network and global trade insights.
+                            The latest updates on India's export logistics, e-commerce policies, and cross-border trade trends.
                             <br className="hidden md:block" />
-                            Keeping you informed on the pulse of Indian logistics.
+                            Keeping you informed on the pulse of Indian commerce.
                         </p>
                     </motion.div>
                 </div>
             </section>
 
 
-            {/* 2. SECTION 1: Ganges Updates (Coming Soon) */}
-            <section className="bg-[#0f172a] text-white py-24 px-6 md:px-12 relative border-t border-white/5 overflow-hidden">
-                <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-saffron/5 rounded-full blur-[150px] pointer-events-none" />
-
-                <div className="max-w-4xl mx-auto text-center relative z-10">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-saffron text-xs font-bold uppercase tracking-widest mb-8">
-                        <span className="w-2 h-2 rounded-full bg-saffron animate-pulse" />
-                        In Development
-                    </div>
-
-                    <h2 className="text-4xl md:text-6xl font-serif font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-white/60">
-                        Ganges Corporate Updates
-                    </h2>
-
-                    <p className="text-xl text-white/50 leading-relaxed mb-12 max-w-2xl mx-auto">
-                        We are building a dedicated channel for our investors and community to track our journey.
-                        The official Ganges transparency portal is launching soon.
-                    </p>
-
-                    <div className="relative inline-block group">
-                        <div className="absolute -inset-1 bg-gradient-to-r from-saffron to-red-500 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-                        <button className="relative bg-[#0f172a] text-white font-bold py-4 px-10 rounded-xl border border-white/10 hover:border-saffron/50 transition-colors flex items-center gap-3">
-                            Notify Me <ArrowRight className="w-4 h-4 text-saffron" />
-                        </button>
-                    </div>
-                </div>
-            </section>
-
-
-            {/* 3. SECTION 2: Global Trade Insights (Editorial/Light Theme) */}
+            {/* 2. Global Trade Insights (Editorial/Light Theme) */}
             <section className="bg-[#f8f9fa] text-navy py-24 px-6 md:px-12 overflow-hidden">
                 <div className="max-w-[1920px] mx-auto">
                     <div className="flex items-center justify-center mb-16 text-center">
@@ -220,51 +191,6 @@ export default function NewsroomPage() {
 
 
 /* --- COMPONENTS --- */
-
-function CompanyNewsCard({ article, index }: { article: NewsArticle, index: number }) {
-    // Icons based on category
-    const getIcon = (cat: string) => {
-        if (cat === 'Milestone') return <Star className="w-3 h-3" />;
-        if (cat === 'Feature') return <Zap className="w-3 h-3" />;
-        if (cat === 'Service') return <Briefcase className="w-3 h-3" />;
-        return <Star className="w-3 h-3" />;
-    }
-
-    return (
-        <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: index * 0.1 }}
-            viewport={{ once: true }}
-            className="group flex flex-col bg-white/5 border border-white/5 rounded-2xl overflow-hidden hover:bg-white/10 transition-colors cursor-pointer"
-        >
-            <div className="aspect-[4/3] relative overflow-hidden">
-                <img
-                    src={article.imageUrl}
-                    alt={article.title}
-                    className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute top-4 left-4 bg-navy/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-saffron uppercase border border-white/10 flex items-center gap-1">
-                    {getIcon(article.category)} {article.category}
-                </div>
-            </div>
-            <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-4 text-xs text-white/40 mb-3 font-medium">
-                    <span className="flex items-center gap-1"><Calendar className="w-3 h-3" /> {article.date}</span>
-                </div>
-                <h3 className="text-xl font-bold font-serif text-white mb-3 group-hover:text-saffron transition-colors leading-tight">
-                    {article.title}
-                </h3>
-                <p className="text-white/60 text-sm leading-relaxed mb-4 line-clamp-3">
-                    {article.excerpt}
-                </p>
-                <div className="mt-auto pt-4 border-t border-white/5 text-xs font-bold text-saffron opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                    Read Update <ArrowRight className="w-3 h-3" />
-                </div>
-            </div>
-        </motion.div>
-    );
-}
 
 function FeaturedInsight({ article }: { article: NewsArticle }) {
     return (
