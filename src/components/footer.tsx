@@ -90,10 +90,17 @@ export function Footer() {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="flex flex-col md:flex-row justify-between items-center bg-white/5 rounded-2xl p-6 border border-white/5">
-                    <p className="text-sm text-white/40 font-medium">
+                <div className="flex flex-col md:flex-row justify-between items-center bg-white/5 rounded-2xl p-6 border border-white/5 gap-6 md:gap-4">
+                    <p className="text-sm text-white/40 font-medium text-center md:text-left">
                         © {new Date().getFullYear()} Ganges. All rights reserved.
                     </p>
+                    <a href="https://elevenlabs.io/startup-grants" target="_blank" rel="noopener noreferrer" className="opacity-80 hover:opacity-100 transition-opacity">
+                        <img
+                            src="https://eleven-public-cdn.elevenlabs.io/payloadcms/cy7rxce8uki-IIElevenLabsGrants%201.webp"
+                            alt="ElevenLabs"
+                            className="w-[200px] md:w-[250px]"
+                        />
+                    </a>
                 </div>
             </div>
         </footer>
