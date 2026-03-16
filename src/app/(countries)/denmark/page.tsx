@@ -69,7 +69,7 @@ export default function DenmarkPage() {
                         Shop favorites from Myntra, Amazon.in, and Flipkart—we consolidate and ship to your doorstep.
                     </p>
 
-                    <Link href="/maintenance" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                    <Link href="https://dashboard.ganges.world" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
                         Get Your Free Indian Address <ArrowRight className="w-5 h-5" />
                     </Link>
                 </div>

@@ -67,7 +67,7 @@ export default function HowItWorksPage() {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.3 }}
                     >
-                        <Link href="/maintenance" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
                             Get Your Free Address <ArrowRight className="w-5 h-5" />
                         </Link>
                     </motion.div>
@@ -241,7 +241,7 @@ export default function HowItWorksPage() {
                 <div className="max-w-4xl mx-auto text-center relative z-10">
                     <h2 className="text-3xl md:text-5xl font-serif font-bold text-navy mb-6">Ready to unbox India?</h2>
                     <p className="text-navy/80 text-xl mb-10 font-medium">Join thousands of global shoppers getting their favorite Indian brands delivered.</p>
-                    <Link href="/maintenance" className="inline-block bg-navy text-white font-bold text-lg py-4 px-10 rounded-full shadow-2xl hover:scale-105 hover:shadow-navy/20 transition-all">
+                    <Link href="https://dashboard.ganges.world" className="inline-block bg-navy text-white font-bold text-lg py-4 px-10 rounded-full shadow-2xl hover:scale-105 hover:shadow-navy/20 transition-all">
                         Get Started for Free
                     </Link>
                 </div>
