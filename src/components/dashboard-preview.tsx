@@ -23,18 +23,18 @@ import { cn } from "@/lib/utils";
 
 export function DashboardPreview() {
   return (
-    <section className="py-24 bg-cream relative overflow-hidden">
+    <section className="py-16 sm:py-20 md:py-24 bg-cream relative overflow-hidden">
       {/* Decorative Background Elements */}
       <div className="absolute top-1/4 left-0 w-96 h-96 bg-saffron/10 rounded-full blur-3xl pointer-events-none"></div>
       <div className="absolute bottom-1/4 right-0 w-[500px] h-[500px] bg-sky-200/30 rounded-full blur-3xl pointer-events-none"></div>
-      
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="text-center mb-16 px-4">
-          <motion.h2 
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="text-center mb-10 md:mb-16 px-2 sm:px-4">
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-serif text-navy mb-4"
+            className="text-3xl sm:text-4xl md:text-5xl font-serif text-navy mb-4"
           >
             A Dashboard Built for Control
           </motion.h2>
@@ -50,7 +50,7 @@ export function DashboardPreview() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}
-            className="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto font-sans"
+            className="text-gray-600 text-base sm:text-lg md:text-xl max-w-2xl mx-auto font-sans"
           >
             Experience complete visibility over your shipments. Track, consolidate, and save with our intuitive interface.
           </motion.p>
@@ -80,7 +80,7 @@ export function DashboardPreview() {
           </div>
 
           {/* Actual Dashboard UI Mock */}
-          <div className="flex bg-[#161c28] h-[600px] overflow-hidden rounded-b-xl font-sans text-sm pb-10">
+          <div className="flex bg-[#161c28] h-[520px] sm:h-[560px] md:h-[600px] overflow-hidden rounded-b-xl font-sans text-sm pb-10">
             {/* Minimal Sidebar */}
             <div className="w-56 bg-[#161c28] border-r border-gray-800 flex flex-col pt-4 overflow-y-auto hidden md:flex shrink-0 custom-scrollbar">
               <div className="px-5 mb-8 text-2xl font-serif font-bold text-white tracking-wide">
@@ -147,23 +147,23 @@ export function DashboardPreview() {
               </div>
 
               {/* Dashboard Content */}
-              <div className="flex-1 p-6 md:p-8 overflow-y-auto custom-scrollbar relative">
-                
+              <div className="flex-1 p-4 sm:p-6 md:p-8 overflow-y-auto custom-scrollbar relative">
+
                 {/* Welcome Card */}
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 15 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: 0.2 }}
-                  className="bg-white rounded-xl p-5 md:p-6 mb-8 flex flex-col md:flex-row justify-between items-start md:items-center shadow-lg mx-1"
+                  className="bg-white rounded-xl p-4 sm:p-5 md:p-6 mb-6 sm:mb-8 flex flex-col md:flex-row justify-between items-start md:items-center shadow-lg mx-1 gap-3 md:gap-0"
                 >
                   <div>
-                    <h2 className="text-2xl font-bold text-slate-800 mb-1">Hello gangescompany</h2>
-                    <p className="text-sm text-slate-500 font-medium">Your Locker ID: <span className="font-semibold text-slate-700">SF-27H21-451753</span></p>
+                    <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-800 mb-1">Hello gangescompany</h2>
+                    <p className="text-xs sm:text-sm text-slate-500 font-medium">Your Locker ID: <span className="font-semibold text-slate-700">SF-27H21-451753</span></p>
                   </div>
-                  <div className="mt-4 md:mt-0 text-right">
-                    <p className="text-xs text-slate-400 font-bold tracking-wider mb-1">WALLET BALANCE:</p>
-                    <p className="text-2xl font-bold text-slate-800">₹ 0</p>
+                  <div className="md:text-right">
+                    <p className="text-[10px] sm:text-xs text-slate-400 font-bold tracking-wider mb-1">WALLET BALANCE:</p>
+                    <p className="text-xl sm:text-2xl font-bold text-slate-800">₹ 0</p>
                   </div>
                 </motion.div>
 
@@ -186,13 +186,13 @@ export function DashboardPreview() {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.3, type: "spring" }}
-                    className="bg-gradient-to-br from-emerald-400 to-emerald-500 rounded-xl p-6 text-center shadow-lg relative overflow-hidden group hover:-translate-y-1 transition-transform"
+                    className="bg-gradient-to-br from-emerald-400 to-emerald-500 rounded-xl p-4 sm:p-6 text-center shadow-lg relative overflow-hidden group hover:-translate-y-1 transition-transform"
                   >
                     <div className="absolute top-0 right-0 p-4 opacity-20 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform">
                       <Package size={80} />
                     </div>
                     <Package size={36} className="text-white mx-auto mb-3 relative z-10" />
-                    <h4 className="text-4xl font-bold text-white mb-2 relative z-10">0</h4>
+                    <h4 className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</h4>
                     <p className="text-white/90 text-xs font-bold tracking-wider mb-5 relative z-10">PACKAGES IN LOCKER</p>
                     <button className="bg-black text-white text-xs font-bold py-2.5 px-6 rounded-md w-full hover:bg-gray-900 transition-colors relative z-10 shadow-md">
                       VIEW LOCKER
@@ -205,13 +205,13 @@ export function DashboardPreview() {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.4, type: "spring" }}
-                    className="bg-gradient-to-br from-orange-400 to-rose-400 rounded-xl p-6 text-center shadow-lg relative overflow-hidden group hover:-translate-y-1 transition-transform"
+                    className="bg-gradient-to-br from-orange-400 to-rose-400 rounded-xl p-4 sm:p-6 text-center shadow-lg relative overflow-hidden group hover:-translate-y-1 transition-transform"
                   >
                      <div className="absolute top-0 right-0 p-4 opacity-20 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform">
                       <Truck size={80} />
                     </div>
                     <Truck size={36} className="text-white mx-auto mb-3 relative z-10" />
-                    <h4 className="text-4xl font-bold text-white mb-2 relative z-10">0</h4>
+                    <h4 className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</h4>
                     <p className="text-white/90 text-xs font-bold tracking-wider mb-5 relative z-10">SHIPMENTS IN TRANSIT</p>
                     <button className="bg-black text-white text-xs font-bold py-2.5 px-6 rounded-md w-full hover:bg-gray-900 transition-colors relative z-10 shadow-md">
                       TRACK NOW
@@ -224,13 +224,13 @@ export function DashboardPreview() {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.5, type: "spring" }}
-                    className="bg-gradient-to-br from-sky-400 to-blue-500 rounded-xl p-6 text-center shadow-lg relative overflow-hidden group hover:-translate-y-1 transition-transform"
+                    className="bg-gradient-to-br from-sky-400 to-blue-500 rounded-xl p-4 sm:p-6 text-center shadow-lg relative overflow-hidden group hover:-translate-y-1 transition-transform"
                   >
                      <div className="absolute top-0 right-0 p-4 opacity-20 transform translate-x-4 -translate-y-4 group-hover:scale-110 transition-transform">
                       <ShoppingCart size={80} />
                     </div>
                     <ShoppingCart size={36} className="text-white mx-auto mb-3 relative z-10" />
-                    <h4 className="text-4xl font-bold text-white mb-2 relative z-10">0</h4>
+                    <h4 className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</h4>
                     <p className="text-white/90 text-xs font-bold tracking-wider mb-5 relative z-10">PERSONAL SHOPPER</p>
                     <button className="bg-black text-white text-xs font-bold py-2.5 px-6 rounded-md w-full hover:bg-gray-900 transition-colors relative z-10 shadow-md">
                       CREATE ORDER

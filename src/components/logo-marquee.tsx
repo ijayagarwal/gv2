@@ -28,15 +28,15 @@ export function LogoMarquee() {
     const row2 = [[...LOGO_FILES].reverse(), ...LOGO_FILES, ...LOGO_FILES].flat(); // Reverse a COPY, not the original
 
     return (
-        <section className="py-20 bg-cream overflow-hidden w-full relative z-20">
-            <div className="max-w-7xl mx-auto px-6 mb-12 text-center">
-                <h2 className="text-3xl md:text-4xl font-serif text-navy mb-4">
+        <section className="py-14 sm:py-16 md:py-20 bg-cream overflow-hidden w-full relative z-20">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-8 sm:mb-10 md:mb-12 text-center">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-navy mb-4 leading-snug">
                     Shop from the thousands of store from India, without any hurdle
                 </h2>
-                <div className="w-16 h-1 bg-saffron mx-auto rounded-full"></div>
+                <div className="w-14 md:w-16 h-1 bg-saffron mx-auto rounded-full"></div>
             </div>
 
-            <div className="flex flex-col gap-8">
+            <div className="flex flex-col gap-5 sm:gap-6 md:gap-8">
                 {/* Row 1: Left */}
                 <div className="relative w-full overflow-hidden">
                     {/* Gradient Masks */}
@@ -68,7 +68,7 @@ export function LogoMarquee() {
 
 function LogoCard({ filename }: { filename: string }) {
     return (
-        <div className="h-16 md:h-20 w-32 md:w-48 bg-white shadow-sm border border-gray-100/50 rounded-lg flex items-center justify-center p-4 transition-transform hover:scale-105">
+        <div className="h-14 sm:h-16 md:h-20 w-28 sm:w-32 md:w-48 bg-white shadow-sm border border-gray-100/50 rounded-lg flex items-center justify-center p-3 sm:p-4 transition-transform hover:scale-105 shrink-0">
             <img
                 src={`/images/marketplaces/${filename}`}
                 alt="Marketplace Logo"

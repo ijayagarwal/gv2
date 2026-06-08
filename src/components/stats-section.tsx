@@ -18,7 +18,7 @@ export function StatsSection() {
     }, [isInView, value]);
 
     return (
-        <section className="relative py-32 bg-navy overflow-hidden">
+        <section className="relative py-20 sm:py-24 md:py-32 bg-navy overflow-hidden">
             {/* Texture Overlay */}
             <div className="absolute inset-0 bg-noise opacity-20 pointer-events-none z-0"></div>
 
@@ -39,21 +39,21 @@ export function StatsSection() {
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,#121A36_100%)]"></div>
             </div>
 
-            <div ref={ref} className="relative max-w-7xl mx-auto px-6 text-center text-white z-10">
+            <div ref={ref} className="relative max-w-7xl mx-auto px-4 sm:px-6 text-center text-white z-10">
                 <div className="flex flex-col items-center justify-center gap-4">
                     {/* Animated Number */}
                     <div className="flex items-baseline">
                         <Counter value={springValue} />
-                        <span className="text-4xl md:text-6xl font-bold text-saffron ml-1">+</span>
+                        <span className="text-3xl sm:text-4xl md:text-6xl font-bold text-saffron ml-1">+</span>
                     </div>
 
                     {/* Main Label */}
-                    <h2 className="text-3xl md:text-4xl font-serif text-white mt-2 font-light tracking-wide">
+                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-white mt-2 font-light tracking-wide">
                         Parcels Delivered <span className="text-saffron italic">(B2B & B2C)</span>
                     </h2>
 
                     {/* Subtext */}
-                    <p className="text-white/70 text-base md:text-lg mt-4 font-sans max-w-2xl mx-auto leading-relaxed">
+                    <p className="text-white/70 text-sm sm:text-base md:text-lg mt-4 font-sans max-w-2xl mx-auto leading-relaxed">
                         Since Ganges inception in late 2025, we&apos;ve been bridging India with the world, one parcel at a time.
                     </p>
                 </div>
@@ -73,5 +73,5 @@ function Counter({ value }: { value: any }) {
         });
     }, [value]);
 
-    return <span ref={ref} className="text-6xl md:text-8xl font-bold font-sans tabular-nums tracking-tight leading-none" />;
+    return <span ref={ref} className="text-5xl sm:text-6xl md:text-8xl font-bold font-sans tabular-nums tracking-tight leading-none" />;
 }

@@ -86,7 +86,6 @@ export function TestimonialsSection() {
                 scale: 1,
                 zIndex: 50,
                 opacity: 1,
-                rotateY: 0,
                 bg: "bg-navy",
                 text: "text-white",
                 subtext: "text-white/70",
@@ -99,7 +98,6 @@ export function TestimonialsSection() {
                 scale: 0.85,
                 zIndex: 40,
                 opacity: 0.6,
-                rotateY: -15, // Slight tilt
                 bg: "bg-white",
                 text: "text-navy",
                 subtext: "text-navy/60",
@@ -112,7 +110,6 @@ export function TestimonialsSection() {
                 scale: 0.85,
                 zIndex: 40,
                 opacity: 0.6,
-                rotateY: 15, // Slight tilt
                 bg: "bg-white",
                 text: "text-navy",
                 subtext: "text-navy/60",
@@ -125,7 +122,6 @@ export function TestimonialsSection() {
                 scale: 0.7,
                 zIndex: 10,
                 opacity: 0,
-                rotateY: 0,
                 bg: "bg-white",
                 text: "text-navy",
                 subtext: "text-navy/60",
@@ -135,16 +131,16 @@ export function TestimonialsSection() {
     };
 
     return (
-        <section className="py-24 bg-cream relative overflow-hidden flex flex-col items-center min-h-[700px]">
+        <section className="py-16 sm:py-20 md:py-24 bg-cream relative overflow-hidden flex flex-col items-center min-h-[640px] sm:min-h-[700px]">
             {/* Texture Overlay */}
             <div className="absolute inset-0 bg-noise opacity-30 pointer-events-none"></div>
 
-            <div className="max-w-7xl mx-auto px-6 mb-16 w-full z-10 text-center">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-10 sm:mb-16 w-full z-10 text-center">
                 <motion.h2
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="text-4xl md:text-5xl font-serif text-navy mb-4 relative inline-block"
+                    className="text-3xl sm:text-4xl md:text-5xl font-serif text-navy mb-4 relative inline-block"
                 >
                     Trusted Globally
                     <span className="absolute -bottom-2 left-0 w-full h-1 bg-saffron rounded-full"></span>
@@ -153,7 +149,7 @@ export function TestimonialsSection() {
 
             {/* 3D Carousel Container */}
             <div
-                className="relative w-full max-w-5xl h-[400px] flex items-center justify-center perspective-1000"
+                className="relative w-full max-w-5xl h-[480px] sm:h-[440px] md:h-[400px] flex items-center justify-center px-4"
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
             >
@@ -170,24 +166,25 @@ export function TestimonialsSection() {
                                 scale: style.scale,
                                 zIndex: style.zIndex,
                                 opacity: style.opacity,
-                                rotateY: style.rotateY
                             }}
                             transition={{ duration: 0.6, ease: [0.32, 0.72, 0, 1] }}
                             className={cn(
-                                "absolute w-[350px] md:w-[500px] p-8 md:p-10 rounded-3xl shadow-2xl border flex flex-col items-center text-center backdrop-blur-sm cursor-pointer",
+                                "absolute w-[88vw] max-w-[420px] sm:w-[400px] md:w-[500px] p-6 sm:p-8 md:p-10 rounded-3xl shadow-2xl border flex flex-col items-center text-center cursor-pointer",
                                 style.bg,
-                                isActive ? "border-saffron/30" : "border-gray-100"
+                                isActive
+                                    ? "border-saffron/30 testimonial-card-active"
+                                    : "border-gray-100"
                             )}
                             onClick={() => setActiveIndex(index)}
                         >
-                            <Quote className={cn("w-10 h-10 mb-6 fill-current", style.accent)} />
+                            <Quote className={cn("w-8 h-8 sm:w-10 sm:h-10 mb-4 sm:mb-6 fill-current", style.accent)} />
 
-                            <p className={cn("font-serif text-lg md:text-xl italic leading-relaxed mb-6", style.text)}>
+                            <p className={cn("font-serif text-sm sm:text-base md:text-xl italic leading-relaxed mb-4 sm:mb-6 line-clamp-6 md:line-clamp-none", style.text)}>
                                 "{testimonial.text}"
                             </p>
 
                             <div className="mt-auto">
-                                <h4 className={cn("font-bold text-lg", style.text)}>{testimonial.name}</h4>
+                                <h4 className={cn("font-bold text-base sm:text-lg", style.text)}>{testimonial.name}</h4>
                                 {testimonial.role && <p className={cn("font-medium text-sm mt-1", style.accent)}>{testimonial.role}</p>}
                                 <p className={cn("text-xs mt-1", style.subtext)}>{testimonial.location}</p>
                             </div>

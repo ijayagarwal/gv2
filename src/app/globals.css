@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+html,
+body {
+  width: 100%;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 @theme {
   --color-navy: #1E2B58;
   --color-navy-light: #2A3C7A;
@@ -51,4 +59,15 @@
 
 .perspective-1000 {
   perspective: 1000px;
+}
+
+/* Keep text crisp inside the testimonial active card by ensuring
+   the GPU layer is pixel-aligned and uses grayscale AA. */
+.testimonial-card-active,
+.testimonial-card-active * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
