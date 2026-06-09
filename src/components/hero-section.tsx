@@ -61,7 +61,7 @@ export function HeroSection() {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
-                    className="w-full max-w-2xl mx-auto lg:mx-0 flex flex-col items-center text-center lg:items-start lg:text-left"
+                    className="w-full max-w-2xl flex flex-col items-start text-left"
                 >
                     <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-saffron text-xs sm:text-sm font-semibold tracking-wide mb-6 sm:mb-8 shadow-sm backdrop-blur-md">
                         <span className="relative flex h-2.5 w-2.5">
@@ -80,7 +80,7 @@ export function HeroSection() {
                         Access millions of products from domestic marketplaces and local artisans. We provide your <strong className="text-white font-medium">virtual Indian address</strong>, consolidate packages, and ship them globally. We handle the rest.
                     </p>
 
-                    <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-stretch sm:items-center">
+                    <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-stretch sm:items-center self-stretch sm:self-start">
                         <Link
                             href="https://dashboard.ganges.world"
                             className="group inline-flex items-center justify-center gap-3 bg-saffron hover:bg-saffron-light text-navy text-base sm:text-lg font-bold py-4 px-8 sm:px-10 rounded-full shadow-[0_0_40px_rgba(245,158,11,0.3)] hover:shadow-[0_0_60px_rgba(245,158,11,0.5)] transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto"
