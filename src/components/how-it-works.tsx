@@ -40,13 +40,13 @@ export function HowItWorks() {
                 </div>
 
                 <div ref={containerRef} className="relative flex flex-col gap-16 md:gap-32">
-                    {/* Vertical Line — hidden on mobile (cards stack vertically), shown on md+ */}
-                    <div className="hidden md:block absolute md:left-1/2 top-0 bottom-0 w-1 bg-white/10 md:transform md:-translate-x-1/2 rounded-full"></div>
+                    {/* Vertical Line Container — visible on mobile (left), centered on md+ */}
+                    <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-white/10 -ml-0.5 md:transform md:-translate-x-1/2 rounded-full"></div>
 
                     {/* Active Fill Line */}
                     <motion.div
                         style={{ scaleY: scrollYProgress }}
-                        className="hidden md:block absolute md:left-1/2 top-0 bottom-0 w-1 bg-saffron md:transform md:-translate-x-1/2 rounded-full origin-top"
+                        className="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-saffron -ml-0.5 md:transform md:-translate-x-1/2 rounded-full origin-top"
                     />
 
                     {STEPS.map((step, index) => (
@@ -75,11 +75,11 @@ function TimelineItem({ step, index, total }: { step: any, index: number, total:
 
     return (
         <div className={cn(
-            "relative flex flex-col items-center text-center md:items-start md:text-left md:flex-row md:gap-16",
+            "relative flex items-center gap-8 md:gap-16",
             isEven ? "md:flex-row" : "md:flex-row-reverse"
         )}>
-            {/* Icon: centered above on mobile, on the timeline center on md+ */}
-            <div className="relative md:absolute md:left-1/2 md:transform md:-translate-x-1/2 flex items-center justify-center mb-5 md:mb-0">
+            {/* Mobile: Icon is on left aligned with timeline. Desktop: Icon centered */}
+            <div className="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center">
                 <div className="w-14 h-14 sm:w-16 sm:h-16 bg-navy border-4 border-saffron rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(245,158,11,0.3)] z-20">
                     <step.icon className="w-7 h-7 sm:w-8 sm:h-8 text-white" />
                 </div>
@@ -87,7 +87,7 @@ function TimelineItem({ step, index, total }: { step: any, index: number, total:
 
             {/* Content Card */}
             <div className={cn(
-                "w-full md:w-1/2",
+                "w-full md:w-1/2 pl-20 sm:pl-24 md:pl-0",
                 isEven ? "md:pr-16 md:text-right" : "md:pl-16 md:text-left"
             )}>
                 <motion.div
@@ -96,10 +96,10 @@ function TimelineItem({ step, index, total }: { step: any, index: number, total:
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.5, delay: index * 0.2 }}
                 >
-                    <h3 className="text-xl sm:text-2xl md:text-3xl font-serif text-white mb-3 font-semibold">
+                    <h3 className="text-lg sm:text-xl md:text-3xl font-serif text-white mb-3 font-semibold">
                         {step.title}
                     </h3>
-                    <p className="text-gray-300 font-sans text-base sm:text-lg">
+                    <p className="text-gray-300 font-sans text-sm sm:text-base md:text-lg">
                         {step.description}
                     </p>
                 </motion.div>
