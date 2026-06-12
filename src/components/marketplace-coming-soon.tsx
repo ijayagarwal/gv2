@@ -36,7 +36,7 @@ export function MarketplaceComingSoon() {
                             className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-saffron/20 border border-saffron/40 text-saffron text-xs sm:text-sm font-semibold tracking-wide mb-5 sm:mb-6 backdrop-blur-md"
                         >
                             <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-                            Coming Soon
+                            Checkout Marketplace
                         </motion.div>
 
                         {/* Icon */}
@@ -66,10 +66,10 @@ export function MarketplaceComingSoon() {
                         {/* CTA */}
                         <motion.a
                             whileHover={{ y: -2 }}
-                            href="https://dashboard.ganges.world"
+                            href="https://haat.ganges.world"
                             className="group inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy text-sm sm:text-base font-bold py-3 sm:py-4 px-6 sm:px-8 rounded-full shadow-[0_0_30px_rgba(245,158,11,0.35)] transition-all w-full sm:w-auto max-w-xs"
                         >
-                            Notify Me at Launch
+                            Checkout Marketplace Now
                             <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                         </motion.a>
                     </div>
