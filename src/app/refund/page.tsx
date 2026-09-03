@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { WhatsAppHelpCard } from "@/components/whatsapp-help-card";
 
 export const metadata: Metadata = {
     title: "Refund & Cancellation Policy | Ganges",
@@ -69,6 +70,8 @@ export default function RefundPolicyPage() {
                         The Member also is responsible for informing the seller that any merchandise purchased and sent to Ganges.com's facility ultimately will be exported out of India.
                     </p>
                 </div>
+
+                <WhatsAppHelpCard />
             </div>
         </div>
     );

@@ -2,6 +2,13 @@
 
 import Link from "next/link";
 import { Facebook, Instagram, Linkedin, Twitter, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
+import {
+    SUPPORT_EMAIL,
+    WHATSAPP_DISPLAY,
+    WHATSAPP_MESSAGES,
+    whatsappLink,
+} from "@/lib/site-config";
 
 export function Footer() {
     return (
@@ -22,17 +29,31 @@ export function Footer() {
                             <span className="text-2xl font-serif font-bold tracking-tight text-white">Ganges</span>
                         </Link>
                         <p className="text-base sm:text-lg text-white/60 leading-relaxed">
-                            Bridging the gap between India's finest marketplaces and the global diaspora. We consolidate, store, and ship your joy.
+                            Bridging the gap between India's finest marketplaces and the global diaspora. We consolidate, store, and ship your joy — and we source and craft anything you need from India.
                         </p>
                     </div>
 
                     <div className="w-full lg:w-auto">
                         <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">Stay Connected</h4>
+
+                        {/* Primary WhatsApp CTA — reachable from the footer of every page */}
+                        <a
+                            href={whatsappLink(WHATSAPP_MESSAGES.general)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#1EBE5B] text-white font-bold py-3 px-6 rounded-full shadow-lg transition-all hover:-translate-y-0.5 mb-5"
+                        >
+                            <WhatsAppIcon className="w-5 h-5" />
+                            <span>Chat on WhatsApp</span>
+                            <ArrowRight className="w-4 h-4" />
+                        </a>
+
                         <div className="flex gap-3 sm:gap-4">
-                            <SocialIcon href="https://instagram.com/gangesofficial" icon={<Instagram className="w-5 h-5" />} />
-                            <SocialIcon href="https://linkedin.com/company/gangesofficial" icon={<Linkedin className="w-5 h-5" />} />
-                            <SocialIcon href="https://x.com/Gangesofficial" icon={<Twitter className="w-5 h-5" />} />
-                            <SocialIcon href="https://facebook.com/people/Ganges/61583564062540/" icon={<Facebook className="w-5 h-5" />} />
+                            <SocialIcon href={whatsappLink(WHATSAPP_MESSAGES.general)} label="WhatsApp" icon={<WhatsAppIcon className="w-5 h-5" />} />
+                            <SocialIcon href="https://instagram.com/gangesofficial" label="Instagram" icon={<Instagram className="w-5 h-5" />} />
+                            <SocialIcon href="https://linkedin.com/company/gangesofficial" label="LinkedIn" icon={<Linkedin className="w-5 h-5" />} />
+                            <SocialIcon href="https://x.com/Gangesofficial" label="X" icon={<Twitter className="w-5 h-5" />} />
+                            <SocialIcon href="https://facebook.com/people/Ganges/61583564062540/" label="Facebook" icon={<Facebook className="w-5 h-5" />} />
                         </div>
                     </div>
                 </div>
@@ -46,6 +67,7 @@ export function Footer() {
                         <ul className="space-y-4">
                             <FooterLink href="/">Home</FooterLink>
                             <FooterLink href="/how-it-works">How It Works</FooterLink>
+                            <FooterLink href="/sourcing">Sourcing Agent</FooterLink>
                         </ul>
                     </div>
 
@@ -75,8 +97,25 @@ export function Footer() {
                         <h4 className="text-white font-serif font-bold text-base sm:text-lg mb-4 sm:mb-6">Contact</h4>
                         <ul className="space-y-6">
                             <li className="flex items-start gap-3">
+                                <WhatsAppIcon className="w-5 h-5 text-[#25D366] mt-1 shrink-0" />
+                                <a
+                                    href={whatsappLink(WHATSAPP_MESSAGES.general)}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:text-white transition-colors"
+                                >
+                                    WhatsApp {WHATSAPP_DISPLAY}
+                                </a>
+                            </li>
+                            <li className="flex items-start gap-3">
+                                <Phone className="w-5 h-5 text-saffron mt-1 shrink-0" />
+                                <a href="tel:+918209893843" className="hover:text-white transition-colors">
+                                    {WHATSAPP_DISPLAY}
+                                </a>
+                            </li>
+                            <li className="flex items-start gap-3">
                                 <Mail className="w-5 h-5 text-saffron mt-1 shrink-0" />
-                                <a href="mailto:support@ganges.world" className="hover:text-white transition-colors">support@ganges.world</a>
+                                <a href={`mailto:${SUPPORT_EMAIL}`} className="hover:text-white transition-colors">{SUPPORT_EMAIL}</a>
                             </li>
                             <li className="flex items-start gap-3">
                                 <MapPin className="w-5 h-5 text-saffron mt-1 shrink-0" />
@@ -117,12 +156,14 @@ function FooterLink({ href, children }: { href: string, children: React.ReactNod
     );
 }
 
-function SocialIcon({ href, icon }: { href: string, icon: React.ReactNode }) {
+function SocialIcon({ href, icon, label }: { href: string, icon: React.ReactNode, label?: string }) {
     return (
         <a
             href={href}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={label}
+            title={label}
             className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-saffron hover:text-navy transition-all duration-300 hover:-translate-y-1"
         >
             {icon}

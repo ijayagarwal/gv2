@@ -5,6 +5,8 @@ import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { MapPin, ShoppingBag, PackageCheck } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 
 const STEPS = [
     {
@@ -58,11 +60,18 @@ export function HowItWorks() {
                         />
                     ))}
 
-                    {/* Final CTA Button embedded at end of timeline */}
-                    <div className="relative z-10 flex justify-center pt-4 md:pt-8">
-                        <Link href="https://dashboard.ganges.world" className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 sm:px-12 rounded-full text-base sm:text-lg shadow-lg hover:shadow-saffron/50 transition-all transform hover:-translate-y-1 inline-block w-full sm:w-auto text-center max-w-sm">
+                    {/* Final CTA Buttons embedded at end of timeline */}
+                    <div className="relative z-10 flex flex-col sm:flex-row justify-center items-stretch sm:items-center gap-4 pt-4 md:pt-8">
+                        <Link href="https://dashboard.ganges.world" className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 sm:px-12 rounded-full text-base sm:text-lg shadow-lg hover:shadow-saffron/50 transition-all transform hover:-translate-y-1 inline-block w-full sm:w-auto text-center max-w-sm mx-auto sm:mx-0">
                             Sign Up Now, it&apos;s FREE
                         </Link>
+                        <WhatsAppButton
+                            message={WHATSAPP_MESSAGES.general}
+                            size="lg"
+                            className="w-full sm:w-auto max-w-sm mx-auto sm:mx-0"
+                        >
+                            Ask Us on WhatsApp
+                        </WhatsAppButton>
                     </div>
                 </div>
             </div>

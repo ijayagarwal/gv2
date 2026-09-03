@@ -17,9 +17,12 @@ import {
     TrendingUp,
     ShieldCheck,
     Truck,
-    MessageCircle
+    Factory
 } from "lucide-react";
 import Link from "next/link";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
+import { SourcingBanner } from "@/components/sourcing-banner";
 
 export default function AboutPage() {
     return (
@@ -144,7 +147,7 @@ export default function AboutPage() {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {/* Card 1 */}
                         <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group">
                             <div className="w-14 h-14 bg-navy/5 rounded-full flex items-center justify-center mb-8 group-hover:bg-navy group-hover:text-white transition-colors">
@@ -178,9 +181,23 @@ export default function AboutPage() {
                                 We are committed to contributing to India’s export growth by streamlining the logistics and trust barriers.
                             </p>
                         </div>
+
+                        {/* Card 4 */}
+                        <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group">
+                            <div className="w-14 h-14 bg-navy/5 rounded-full flex items-center justify-center mb-8 group-hover:bg-navy group-hover:text-white transition-colors">
+                                <Factory className="w-6 h-6 text-navy group-hover:text-white" />
+                            </div>
+                            <h3 className="text-2xl font-bold text-navy mb-4 font-serif">Sourcing Agent</h3>
+                            <p className="text-gray-600 leading-relaxed">
+                                Beyond the proxy shopping platform, we are your trusted sourcing agent in India — whatever you want, we find it, get it crafted to your spec and ship it.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </section>
+
+            {/* 3b. SOURCING SERVICE */}
+            <SourcingBanner />
 
             {/* 4. VISION: Interactive Section */}
             <section className="py-24 px-6 md:px-12 bg-navy text-white relative overflow-hidden">
@@ -265,16 +282,15 @@ export default function AboutPage() {
                             </div>
 
                             {/* WhatsApp CTA */}
-                            <div className="mb-16">
-                                <a
-                                    href="https://wa.me/918209893843"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center gap-3 bg-[#25D366] text-white font-bold py-4 px-8 rounded-full hover:bg-[#128C7E] transition-all shadow-lg hover:shadow-xl hover:-translate-y-1"
-                                >
-                                    <MessageCircle className="w-6 h-6" />
-                                    <span>Chat with us on WhatsApp</span>
-                                </a>
+                            <div className="mb-16 flex flex-col items-center">
+                                <div className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                                    <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg">
+                                        Chat with us on WhatsApp
+                                    </WhatsAppButton>
+                                    <WhatsAppButton message={WHATSAPP_MESSAGES.sourcing} size="lg" variant="outline">
+                                        Send a Sourcing Request
+                                    </WhatsAppButton>
+                                </div>
                                 <p className="text-gray-400 text-sm mt-4">Available Mon-Fri, 9am - 6pm IST</p>
                             </div>
 

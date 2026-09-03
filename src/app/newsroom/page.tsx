@@ -5,6 +5,8 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, Calendar, Globe, Newspaper, Star, Zap, Briefcase } from "lucide-react";
 import { TRADE_INSIGHTS, NewsArticle } from "@/lib/news-data";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export default function NewsroomPage() {
     // Current Date for "Live" feel
@@ -182,6 +184,16 @@ export default function NewsroomPage() {
                         </button>
                     </form>
                     <p className="text-navy/50 text-xs mt-4">We respect your privacy. Unsubscribe at any time.</p>
+
+                    <div className="mt-8 pt-8 border-t border-navy/10">
+                        <p className="text-navy/70 font-medium mb-4">
+                            Prefer to talk? Message our team on WhatsApp — for shipping, or to have
+                            something sourced and crafted in India.
+                        </p>
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg" variant="light">
+                            Chat on WhatsApp
+                        </WhatsAppButton>
+                    </div>
                 </div>
             </section>
 

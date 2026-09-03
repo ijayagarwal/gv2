@@ -7,10 +7,13 @@ import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useScroll, useMotionValueEvent } from "framer-motion";
 import { NotificationBar } from "@/components/notification-bar";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
+import { WHATSAPP_DISPLAY, WHATSAPP_MESSAGES, whatsappLink } from "@/lib/site-config";
 
 const NAV_LINKS = [
     { name: "Home", href: "/" },
     { name: "How It Works", href: "/how-it-works" },
+    { name: "Sourcing", href: "/sourcing" },
     { name: "About Us", href: "/about" },
     { name: "Newsroom", href: "/newsroom" },
 ];
@@ -80,8 +83,20 @@ export function Header() {
                         </nav>
 
                         {/* Auth Buttons - Visible on Mobile too */}
-                        <div className="flex items-center gap-3 md:gap-6">
-                            <Link href="https://dashboard.ganges.world" className="text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap">
+                        <div className="flex items-center gap-2.5 md:gap-5">
+                            {/* One-tap WhatsApp — always visible, on every page */}
+                            <a
+                                href={whatsappLink(WHATSAPP_MESSAGES.general)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`Chat with Ganges on WhatsApp at ${WHATSAPP_DISPLAY}`}
+                                title="Chat with us on WhatsApp"
+                                className="inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white font-bold px-2.5 py-2 md:px-4 md:py-2.5 text-xs md:text-sm shadow-md hover:bg-[#1EBE5B] hover:shadow-lg transition-all hover:scale-105 whitespace-nowrap"
+                            >
+                                <WhatsAppIcon className="w-4 h-4 md:w-[18px] md:h-[18px]" />
+                                <span className="hidden lg:inline">WhatsApp</span>
+                            </a>
+                            <Link href="https://dashboard.ganges.world" className="hidden sm:inline text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap">
                                 Sign In
                             </Link>
                             <Link
@@ -130,8 +145,32 @@ export function Header() {
                     ))}
                 </div>
 
+                {/* WhatsApp + Auth CTAs inside the drawer */}
+                <div className="flex flex-col gap-3">
+                    <a
+                        href={whatsappLink(WHATSAPP_MESSAGES.general)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => setMobileMenuOpen(false)}
+                        className="flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1EBE5B] text-white font-bold py-3.5 px-5 rounded-full shadow-lg transition-colors"
+                    >
+                        <WhatsAppIcon className="w-5 h-5" />
+                        Chat on WhatsApp
+                    </a>
+                    <Link
+                        href="https://dashboard.ganges.world"
+                        onClick={() => setMobileMenuOpen(false)}
+                        className="flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-3.5 px-5 rounded-full transition-colors"
+                    >
+                        Sign In / Sign Up
+                    </Link>
+                </div>
+
                 <div className="mt-auto">
-                    <p className="text-xs text-gray-400 text-center">© 2026 Ganges Platform</p>
+                    <p className="text-xs text-gray-400 text-center">
+                        {WHATSAPP_DISPLAY}
+                    </p>
+                    <p className="text-xs text-gray-400 text-center mt-1">© 2026 Ganges Platform</p>
                 </div>
             </div>
         </>

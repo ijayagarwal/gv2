@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { WhatsAppHelpCard } from "@/components/whatsapp-help-card";
 
 export const metadata: Metadata = {
     title: "Terms and Conditions | Ganges",
@@ -145,6 +146,8 @@ export default function TermsAndConditionsPage() {
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">16. Conflict of Laws</h2>
                     <p>These Terms and all disputes concerning these Terms shall be governed by the applicable law and the applicable regulations of India and by the applicable regulations of any agency of India, without applying conflict of law principles that would result in applying any state law or state regulation other than those of Rajasthan. The parties, in all disputes between them, consent and submit to the exclusive jurisdiction and the exclusive venue of India courts and the parties waive all claims that such jurisdiction and venue is improper or inconvenient. In all lawsuits to enforce or interpret these Terms, the parties waive all rights to a jury trial, and in such actions the prevailing party shall recover from the other party the prevailing party's costs and expenses, including the prevailing party's attorneys, experts and consultants. Notwithstanding the foregoing jurisdiction, and venue restrictions, the party in whose favour a judgment with respect to these Terms is entered shall be entitled to enforce that judgment in any jurisdiction in any venue.</p>
                 </div>
+
+                <WhatsAppHelpCard />
             </div>
         </div>
     );

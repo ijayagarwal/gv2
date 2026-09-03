@@ -1,5 +1,7 @@
 import { Metadata } from "next";
-import { XCircle, MessageCircle, Mail } from "lucide-react";
+import { XCircle, Mail } from "lucide-react";
+import { SUPPORT_EMAIL, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export const metadata: Metadata = {
     title: "Prohibited Items | Ganges",
@@ -277,10 +279,10 @@ export default function ProhibitedItemsPage() {
                         If you are unsure whether your item is prohibited or restricted, our support team is available 24/7 to assist you.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <a href="https://wa.me/918209893843" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-full transition-transform transform hover:-translate-y-1">
-                            <MessageCircle className="w-5 h-5" /> WhatsApp Us
-                        </a>
-                        <a href="mailto:support@ganges.world" className="flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold py-4 px-8 rounded-full transition-transform transform hover:-translate-y-1">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.support} size="lg">
+                            WhatsApp Us
+                        </WhatsAppButton>
+                        <a href={`mailto:${SUPPORT_EMAIL}`} className="flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold py-4 px-8 rounded-full transition-transform transform hover:-translate-y-1">
                             <Mail className="w-5 h-5" /> Email Support
                         </a>
                     </div>

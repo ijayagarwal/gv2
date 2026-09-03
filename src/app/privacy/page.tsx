@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { WhatsAppHelpCard } from "@/components/whatsapp-help-card";
 
 export const metadata: Metadata = {
     title: "Privacy Policy | Ganges",
@@ -101,6 +102,8 @@ export default function PrivacyPolicyPage() {
                     </div>
 
                 </div>
+
+                <WhatsAppHelpCard />
             </div>
         </div>
     );

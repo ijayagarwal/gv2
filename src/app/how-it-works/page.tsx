@@ -14,6 +14,9 @@ import {
     ArrowRight
 } from "lucide-react";
 import { COUNTRIES } from "@/lib/country-data";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
+import { SourcingBanner } from "@/components/sourcing-banner";
 
 export default function HowItWorksPage() {
     return (
@@ -66,10 +69,14 @@ export default function HowItWorksPage() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.3 }}
+                        className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center"
                     >
-                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
                             Get Your Free Address <ArrowRight className="w-5 h-5" />
                         </Link>
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg">
+                            Chat on WhatsApp
+                        </WhatsAppButton>
                     </motion.div>
                 </div>
             </section>
@@ -211,6 +218,9 @@ export default function HowItWorksPage() {
                 </div>
             </section>
 
+            {/* 4b. Sourcing Agent Service */}
+            <SourcingBanner />
+
             {/* 5. Global Shipping Grid */}
             <section className="py-20 px-6 bg-navy text-white">
                 <div className="max-w-7xl mx-auto">
@@ -241,9 +251,14 @@ export default function HowItWorksPage() {
                 <div className="max-w-4xl mx-auto text-center relative z-10">
                     <h2 className="text-3xl md:text-5xl font-serif font-bold text-navy mb-6">Ready to unbox India?</h2>
                     <p className="text-navy/80 text-xl mb-10 font-medium">Join thousands of global shoppers getting their favorite Indian brands delivered.</p>
-                    <Link href="https://dashboard.ganges.world" className="inline-block bg-navy text-white font-bold text-lg py-4 px-10 rounded-full shadow-2xl hover:scale-105 hover:shadow-navy/20 transition-all">
-                        Get Started for Free
-                    </Link>
+                    <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
+                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center bg-navy text-white font-bold text-lg py-4 px-10 rounded-full shadow-2xl hover:scale-105 hover:shadow-navy/20 transition-all">
+                            Get Started for Free
+                        </Link>
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg" variant="light">
+                            Talk to Us on WhatsApp
+                        </WhatsAppButton>
+                    </div>
                 </div>
             </section>
         </main>

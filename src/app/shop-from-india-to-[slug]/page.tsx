@@ -4,6 +4,9 @@ import Link from "next/link";
 import { useParams, notFound } from "next/navigation";
 import { motion } from "framer-motion";
 import { COUNTRIES } from "@/lib/country-data";
+import { SourcingBanner } from "@/components/sourcing-banner";
+import { WhatsAppButton } from "@/components/whatsapp-button";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
 import {
     MapPin,
     ShoppingBag,
@@ -68,11 +71,18 @@ export default function CountryPage() {
                         We enable the <strong>Indian diaspora</strong> and international buyers in <strong>{country.name}</strong> to purchase anything from domestic marketplaces of India.
                         <br className="hidden md:block" />
                         Shop favorites from Myntra, Amazon.in, and Flipkart—we consolidate and ship to your doorstep.
+                        <br className="hidden md:block" />
+                        Not sold online? We are also your <strong>trusted sourcing agent in India</strong> — we source it, craft it to your spec, and ship it.
                     </p>
 
-                    <Link href="https://dashboard.ganges.world" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
-                        Get Your Free Indian Address <ArrowRight className="w-5 h-5" />
-                    </Link>
+                    <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
+                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                            Get Your Free Indian Address <ArrowRight className="w-5 h-5" />
+                        </Link>
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.country(country.name)} size="lg">
+                            Chat on WhatsApp
+                        </WhatsAppButton>
+                    </div>
                 </div>
             </section>
 
@@ -130,6 +140,9 @@ export default function CountryPage() {
                     <BenefitList />
                 </div>
             </section>
+
+            {/* 4b. Sourcing Agent Service */}
+            <SourcingBanner countryName={country.name} />
 
             {/* 5. Stores Marquee */}
             <section className="py-12 bg-gray-50 overflow-hidden">

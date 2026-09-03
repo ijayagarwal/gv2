@@ -5,8 +5,11 @@ import { cn } from "@/lib/utils";
 const OFFERS = [
     "❤️ from India to the World",
     "Save up to 80% on International Shipping",
+    "Your Trusted Sourcing Agent in India",
     "Shop Single Items or Bulk B2B",
+    "Custom-Crafted Products, Made to Your Spec",
     "30-Day Free Storage in Our India Warehouse",
+    "WhatsApp Us: +91 82098 93843",
     "Festive Discounts Now Live!",
 ];
 

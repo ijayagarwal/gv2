@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export function ContentSection() {
     return (
@@ -17,7 +19,7 @@ export function ContentSection() {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 md:gap-8 mb-16 md:mb-24">
                     <FeatureCard
                         title="Sourced Locally"
-                        description="Direct partnerships with 500+ master artisans across 12 states."
+                        description="Direct partnerships with 500+ master artisans across 12 states — and a sourcing team that finds or crafts whatever else you need."
                     />
                     <FeatureCard
                         title="Verified Quality"
@@ -34,10 +36,17 @@ export function ContentSection() {
                     <div className="absolute inset-0 opacity-10 bg-[url('/images/Ganges_logo.png')] bg-center bg-no-repeat bg-contain transform scale-150"></div>
                     <div className="relative z-10">
                         <h3 className="text-2xl sm:text-3xl font-serif mb-4 sm:mb-6">Ready to Experience Ganges?</h3>
-                        <p className="text-base sm:text-lg md:text-xl mb-6 sm:mb-8 font-light">Join the revolution of ethical, premium sourcing.</p>
-                        <Link href="https://dashboard.ganges.world" className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-6 sm:px-8 rounded-full transition-all transform hover:scale-105 flex items-center justify-center gap-2 mx-auto inline-flex w-full sm:w-auto max-w-sm">
-                            Explore Marketplace <ArrowRight className="w-5 h-5" />
-                        </Link>
+                        <p className="text-base sm:text-lg md:text-xl mb-6 sm:mb-8 font-light">
+                            Shop India yourself, or let us source it for you. Either way, we are one message away.
+                        </p>
+                        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-stretch sm:items-center">
+                            <Link href="https://dashboard.ganges.world" className="bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-6 sm:px-8 rounded-full transition-all transform hover:scale-105 inline-flex items-center justify-center gap-2 w-full sm:w-auto">
+                                Explore Marketplace <ArrowRight className="w-5 h-5" />
+                            </Link>
+                            <WhatsAppButton message={WHATSAPP_MESSAGES.sourcing} size="lg" className="w-full sm:w-auto">
+                                Source From India
+                            </WhatsAppButton>
+                        </div>
                     </div>
                 </div>
             </section>

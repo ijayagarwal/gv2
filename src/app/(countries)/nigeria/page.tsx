@@ -18,6 +18,9 @@ import {
 } from "lucide-react";
 import { COUNTRIES } from "@/lib/country-data";
 import { LogoMarquee } from "@/components/logo-marquee";
+import { SourcingBanner } from "@/components/sourcing-banner";
+import { WhatsAppButton } from "@/components/whatsapp-button";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
 
 // Explicit Nigeria Page as requested
 const COUNTRY_DATA = {
@@ -67,11 +70,18 @@ export default function NigeriaPage() {
                         We enable the <strong>Indian diaspora</strong> and international buyers in <strong>{COUNTRY_DATA.name}</strong> to purchase anything from domestic marketplaces of India.
                         <br className="hidden md:block" />
                         Shop favorites from Myntra, Amazon.in, and Flipkart—we consolidate and ship to your doorstep.
+                        <br className="hidden md:block" />
+                        Not sold online? We are also your <strong>trusted sourcing agent in India</strong> — we source it, craft it to your spec, and ship it.
                     </p>
 
-                    <Link href="https://dashboard.ganges.world" className="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
-                        Get Your Free Indian Address <ArrowRight className="w-5 h-5" />
-                    </Link>
+                    <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
+                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                            Get Your Free Indian Address <ArrowRight className="w-5 h-5" />
+                        </Link>
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.country(COUNTRY_DATA.name)} size="lg">
+                            Chat on WhatsApp
+                        </WhatsAppButton>
+                    </div>
                 </div>
             </section>
 
@@ -129,6 +139,9 @@ export default function NigeriaPage() {
                     <BenefitList />
                 </div>
             </section>
+
+            {/* 4b. Sourcing Agent Service */}
+            <SourcingBanner countryName={COUNTRY_DATA.name} />
 
             {/* 5. Stores Marquee */}
             <LogoMarquee />

@@ -4,6 +4,8 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, Volume2, VolumeX } from "lucide-react";
+import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 
 
 export function HeroSection() {
@@ -40,8 +42,8 @@ export function HeroSection() {
             {/* MyUS Style Gradient Overlay: Solid on left, fading to video on the right */}
             <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-r from-navy via-navy/90 to-transparent md:bg-gradient-to-r md:from-navy md:via-navy/80 md:to-transparent lg:w-[150%]"></div>
 
-            {/* Unmute Button */}
-            <div className="absolute bottom-4 right-4 sm:bottom-10 sm:right-10 z-30">
+            {/* Unmute Button — sits above the site-wide floating WhatsApp button */}
+            <div className="absolute bottom-24 right-4 sm:bottom-28 sm:right-6 z-30">
                 <button
                     onClick={() => setIsMuted(!isMuted)}
                     className="p-3 sm:p-4 bg-white/10 hover:bg-white/20 backdrop-blur-md rounded-full text-white transition-all border border-white/20 shadow-lg group cursor-pointer"
@@ -76,8 +78,12 @@ export function HeroSection() {
                         <span className="text-white/80">are in</span> <span className="text-saffron italic">India.</span>
                     </h1>
 
-                    <p className="text-base sm:text-lg md:text-xl text-white/90 font-light leading-relaxed mb-8 sm:mb-10 max-w-xl text-shadow-sm">
+                    <p className="text-base sm:text-lg md:text-xl text-white/90 font-light leading-relaxed mb-5 sm:mb-6 max-w-xl text-shadow-sm">
                         Access millions of products from domestic marketplaces and local artisans. We provide your <strong className="text-white font-medium">virtual Indian address</strong>, consolidate packages, and ship them globally. We handle the rest.
+                    </p>
+
+                    <p className="text-sm sm:text-base text-white/70 font-light leading-relaxed mb-8 sm:mb-10 max-w-xl border-l-2 border-saffron pl-4">
+                        And beyond proxy shopping, we are your <strong className="text-saffron font-semibold">trusted sourcing agent in India</strong> — whatever you want from India, we help you source it and get it crafted your way.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-stretch sm:items-center self-stretch sm:self-start">
@@ -87,6 +93,13 @@ export function HeroSection() {
                         >
                             Start Global Shopping <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </Link>
+                        <WhatsAppButton
+                            message={WHATSAPP_MESSAGES.general}
+                            size="lg"
+                            className="w-full sm:w-auto"
+                        >
+                            Chat on WhatsApp
+                        </WhatsAppButton>
                         <Link
                             href="/how-it-works"
                             className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white text-base sm:text-lg font-medium py-4 px-8 rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto"

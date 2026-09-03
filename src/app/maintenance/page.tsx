@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, MessageCircle, AlertCircle, Clock, ShieldCheck } from "lucide-react";
+import { ArrowRight, AlertCircle, Clock, ShieldCheck } from "lucide-react";
+import { WHATSAPP_MESSAGES, whatsappLink } from "@/lib/site-config";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { motion } from "framer-motion";
 
 export default function MaintenancePage() {
@@ -65,12 +67,12 @@ export default function MaintenancePage() {
                 {/* CTAs */}
                 <div className="flex flex-col gap-4">
                     <a
-                        href="https://wa.me/918209893843"
+                        href={whatsappLink(WHATSAPP_MESSAGES.support)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group w-full flex items-center justify-center gap-3 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-saffron/20 transition-all hover:-translate-y-1"
+                        className="group w-full flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1EBE5B] text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-[#25D366]/30 transition-all hover:-translate-y-1"
                     >
-                        <MessageCircle className="w-5 h-5" />
+                        <WhatsAppIcon className="w-5 h-5" />
                         Chat with Support on WhatsApp
                     </a>
 
