@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Sparkles, Store, ArrowRight } from "lucide-react";
+import { BadgeCheck, Store, ArrowRight } from "lucide-react";
 
 export function MarketplaceComingSoon() {
     return (
@@ -35,8 +35,11 @@ export function MarketplaceComingSoon() {
                             transition={{ delay: 0.2 }}
                             className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-saffron/20 border border-saffron/40 text-saffron text-xs sm:text-sm font-semibold tracking-wide mb-5 sm:mb-6 backdrop-blur-md"
                         >
-                            <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-                            Checkout Marketplace
+                            <span className="relative flex h-2 w-2">
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-400"></span>
+                            </span>
+                            Now Live · Ganges Haat
                         </motion.div>
 
                         {/* Icon */}
@@ -52,16 +55,26 @@ export function MarketplaceComingSoon() {
 
                         {/* Heading */}
                         <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif text-white font-bold mb-3 sm:mb-4 leading-tight">
-                            A New Marketplace<br className="hidden sm:block" />
-                            <span className="text-saffron italic"> Is Coming Soon</span>
+                            Shop Haat:<br className="hidden sm:block" />
+                            <span className="text-saffron italic"> Verified Indian Sellers &amp; Artisans</span>
                         </h2>
 
                         {/* Sub-copy */}
-                        <p className="text-sm sm:text-base md:text-lg text-white/70 font-sans max-w-xl mx-auto leading-relaxed mb-7 sm:mb-9">
-                            We&apos;re curating a brand-new shopping destination, exclusive to Ganges
-                            customers. Hand-picked Indian sellers, transparent pricing, and one-click
-                            international shipping — all in one place.
+                        <p className="text-sm sm:text-base md:text-lg text-white/70 font-sans max-w-xl mx-auto leading-relaxed mb-6 sm:mb-7">
+                            Handcrafted textiles, décor, jewellery and more — straight from verified
+                            makers across India. Transparent pricing and one-click international
+                            shipping to your door.
                         </p>
+
+                        {/* Trust points */}
+                        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mb-7 sm:mb-9 text-xs sm:text-sm text-white/80 font-medium">
+                            {["Verified sellers", "Authentic handmade", "Ships worldwide"].map((item) => (
+                                <span key={item} className="inline-flex items-center gap-1.5">
+                                    <BadgeCheck className="w-4 h-4 text-saffron" />
+                                    {item}
+                                </span>
+                            ))}
+                        </div>
 
                         {/* CTA */}
                         <motion.a
@@ -69,7 +82,7 @@ export function MarketplaceComingSoon() {
                             href="https://haat.ganges.world"
                             className="group inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy text-sm sm:text-base font-bold py-3 sm:py-4 px-6 sm:px-8 rounded-full shadow-[0_0_30px_rgba(245,158,11,0.35)] transition-all w-full sm:w-auto max-w-xs"
                         >
-                            Checkout Marketplace Now
+                            Shop Haat Now
                             <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                         </motion.a>
                     </div>
