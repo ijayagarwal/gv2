@@ -79,7 +79,7 @@ export function MarketplaceComingSoon() {
                         {/* CTA */}
                         <motion.a
                             whileHover={{ y: -2 }}
-                            href="https://haat.ganges.world"
+                            href="https://haatglobal.com/"
                             className="group inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy text-sm sm:text-base font-bold py-3 sm:py-4 px-6 sm:px-8 rounded-full shadow-[0_0_30px_rgba(245,158,11,0.35)] transition-all w-full sm:w-auto max-w-xs"
                         >
                             Shop Haat Now
