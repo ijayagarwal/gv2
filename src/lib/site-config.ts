@@ -4,6 +4,9 @@
  * updates the header, footer, floating button and every CTA on the site.
  */
 
+/** Canonical production origin (www is the primary host; apex 308-redirects here). */
+export const SITE_URL = "https://www.ganges.world";
+
 export const WHATSAPP_NUMBER = "918209893843";
 export const WHATSAPP_DISPLAY = "+91 82098 93843";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;

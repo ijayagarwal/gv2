@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site-config";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -14,7 +15,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ganges-web.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Ganges | India Goes Global",
     template: "%s | Ganges",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://ganges-web.vercel.app",
+    url: "/",
     title: "Ganges | India Goes Global",
     description: "Shop from thousands of Indian stores and ship internationally with ease — or let our sourcing agents find and craft any product you need in India.",
     siteName: "Ganges",

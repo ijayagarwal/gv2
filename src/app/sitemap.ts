@@ -1,7 +1,8 @@
 import { MetadataRoute } from "next";
 import { COUNTRIES } from "@/lib/country-data";
+import { SITE_URL } from "@/lib/site-config";
 
-const BASE_URL = "https://ganges-web.vercel.app";
+const BASE_URL = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const lastModified = new Date();

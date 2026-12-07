@@ -16,7 +16,7 @@ export const metadata: Metadata = {
         title: "Your Trusted Sourcing Agent from India | Ganges",
         description:
             "Whatever you want from India, we will help you source the products and craft them accordingly.",
-        url: "https://ganges-web.vercel.app/sourcing",
+        url: "/sourcing",
         type: "website",
     },
 };
