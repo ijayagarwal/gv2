@@ -19,7 +19,8 @@ import { WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { SourcingBanner } from "@/components/sourcing-banner";
 
-export default function HowItWorksPage() {
+/** `children` is server-rendered explainer/FAQ content, placed before the closing CTA. */
+export default function HowItWorksPage({ children }: { children?: React.ReactNode }) {
     return (
         <main className="min-h-screen bg-cream overflow-hidden">
             {/* 1. Hero Section */}
@@ -157,8 +158,8 @@ export default function HowItWorksPage() {
                         {/* 2. Free Storage */}
                         <BenefitCard
                             icon={<Package className="text-blue-500" />}
-                            title="30-Day Free Storage"
-                            desc="Shop as much as you want from India; we'll store them in your locker for FREE for 30 days!"
+                            title="20-Day Free Storage"
+                            desc="Shop as much as you want from India; we'll store them in your locker for FREE for 20 days!"
                             delay={0.2}
                         />
 
@@ -250,6 +251,8 @@ export default function HowItWorksPage() {
                     </div>
                 </div>
             </section>
+
+            {children}
 
             {/* 6. CTA Footer Banner */}
             <section className="py-20 px-6 bg-saffron relative overflow-hidden">

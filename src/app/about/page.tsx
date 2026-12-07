@@ -1,5 +1,6 @@
 import AboutPage from "@/components/pages/about-page";
 import { JsonLd } from "@/components/seo/json-ld";
+import { CompanyFacts } from "@/components/content/company-facts";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
@@ -25,7 +26,9 @@ export default function Page() {
                     breadcrumbSchema([{ name: "About Us", path: PATH }]),
                 ]}
             />
-            <AboutPage />
+            <AboutPage>
+                <CompanyFacts />
+            </AboutPage>
         </>
     );
 }

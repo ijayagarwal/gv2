@@ -21,7 +21,7 @@ const STEPS = [
     },
     {
         title: "Combine packages and save up to 90% of your shipping cost",
-        description: "We store your items for free for 30 days. Consolidate multiple purchases into one box to slash international shipping rates.",
+        description: "We store your items for free for 20 days. Consolidate multiple purchases into one box to slash international shipping rates.",
         icon: PackageCheck,
     },
 ];

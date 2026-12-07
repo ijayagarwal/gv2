@@ -15,6 +15,8 @@ const POPULAR_COUNTRIES = ["usa", "uk", "canada", "australia", "uae", "germany"]
 const LINKS = [
     { href: "/how-it-works", label: "How shopping from India works" },
     { href: "/sourcing", label: "Sourcing agent in India" },
+    { href: "/faq", label: "Frequently asked questions" },
+    { href: "/glossary", label: "Shipping & sourcing glossary" },
     { href: "/prohibited-items", label: "Prohibited items" },
     { href: "/about", label: "About Ganges" },
 ];

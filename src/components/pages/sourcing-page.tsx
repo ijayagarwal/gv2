@@ -25,55 +25,26 @@ import { COUNTRIES, flagAt } from "@/lib/country-data";
 import { WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { LogoMarquee } from "@/components/logo-marquee";
+import { SOURCING_ASSURANCES, SOURCING_CATEGORIES, SOURCING_PROCESS } from "@/content/sourcing";
 
-const PROCESS = [
-    {
-        number: "01",
-        title: "Share Your Requirement",
-        desc: "Send us a photo, a link, a sketch or just a description on WhatsApp. Quantity, budget and target date help us move faster.",
-        icon: MessageSquareText,
-        color: "bg-blue-600",
-    },
-    {
-        number: "02",
-        title: "We Source & Quote",
-        desc: "Our team shortlists verified makers across India, negotiates local pricing, and sends you a transparent quote with samples where needed.",
-        icon: PackageSearch,
-        color: "bg-purple-600",
-    },
-    {
-        number: "03",
-        title: "We Craft & Inspect",
-        desc: "Production runs to your specification — material, size, finish, branding and packaging. We inspect every batch and share photos before dispatch.",
-        icon: Hammer,
-        color: "bg-orange-500",
-    },
-    {
-        number: "04",
-        title: "We Consolidate & Ship",
-        desc: "Multiple suppliers become one consolidated shipment, with export paperwork handled and door-to-door delivery worldwide.",
-        icon: Plane,
-        color: "bg-green-600",
-    },
-];
+const PROCESS = SOURCING_PROCESS.map((step, i) => ({
+    ...step,
+    icon: [MessageSquareText, PackageSearch, Hammer, Plane][i],
+    color: ["bg-blue-600", "bg-purple-600", "bg-orange-500", "bg-green-600"][i],
+}));
 
-const CATEGORIES = [
-    { icon: Shirt, title: "Textiles & Apparel", desc: "Cotton, silk, khadi, block prints, ethnic wear, uniforms, private-label clothing." },
-    { icon: Gem, title: "Jewellery & Accessories", desc: "Silver, kundan, imitation, beadwork and made-to-order bridal sets." },
-    { icon: Sofa, title: "Home, Decor & Furniture", desc: "Carpets, brassware, marble inlay, solid-wood and wrought-iron furniture." },
-    { icon: Leaf, title: "Spices, Food & Ayurveda", desc: "Spices, teas, herbal and ayurvedic products from certified suppliers." },
-    { icon: Wrench, title: "Industrial & Auto Parts", desc: "Machinery spares, hardware, fittings and OEM components on drawing." },
-    { icon: Boxes, title: "Bulk & Private Label", desc: "Wholesale consignments, custom packaging and your brand on the product." },
-];
+const CATEGORIES = SOURCING_CATEGORIES.map((cat, i) => ({
+    ...cat,
+    icon: [Shirt, Gem, Sofa, Leaf, Wrench, Boxes][i],
+}));
 
-const ASSURANCES = [
-    { icon: Handshake, title: "Local Price, Not Export Price", desc: "We buy in rupees at the same price a local buyer pays, and show you the invoice." },
-    { icon: ClipboardList, title: "Sample Before Scale", desc: "Approve a sample before we commit to a full production run." },
-    { icon: ShieldCheck, title: "Inspected Before Dispatch", desc: "Photo and video quality checks on every order, no exceptions." },
-    { icon: Package, title: "One Consolidated Shipment", desc: "Many suppliers, one box, one tracking number, up to 80% off shipping." },
-];
+const ASSURANCES = SOURCING_ASSURANCES.map((item, i) => ({
+    ...item,
+    icon: [Handshake, ClipboardList, ShieldCheck, Package][i],
+}));
 
-export default function SourcingPage() {
+/** `children` is server-rendered explainer/FAQ content, placed before the closing CTA. */
+export default function SourcingPage({ children }: { children?: React.ReactNode }) {
     return (
         <main className="min-h-screen bg-cream overflow-hidden">
             {/* 1. Hero */}
@@ -330,6 +301,8 @@ export default function SourcingPage() {
                     </div>
                 </div>
             </section>
+
+            {children}
 
             {/* 8. Final CTA */}
             <section className="py-20 px-4 sm:px-6 bg-saffron relative overflow-hidden">

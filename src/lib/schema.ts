@@ -3,13 +3,13 @@
  * the site. Render them with <JsonLd /> from src/components/seo/json-ld.tsx.
  *
  * Deliberately NOT included until the owner confirms the facts:
- * - legalName (the Terms name "JAY PARAS AGENCIES"; /maintenance names "Ganges Logistics Pvt Ltd")
  * - opening hours (three different support-hours claims on the site)
  * - Review / AggregateRating (testimonials have no verifiable public source)
  */
 import {
     BRAND_DESCRIPTION,
     FOUNDING_YEAR,
+    LEGAL_NAME,
     LOCATION,
     SITE_NAME,
     SITE_URL,
@@ -30,6 +30,7 @@ export function organizationSchema(): SchemaNode {
         "@type": "Organization",
         "@id": ORGANIZATION_ID,
         name: SITE_NAME,
+        legalName: LEGAL_NAME,
         url: SITE_URL,
         logo: {
             "@type": "ImageObject",
@@ -40,6 +41,7 @@ export function organizationSchema(): SchemaNode {
         email: SUPPORT_EMAIL,
         address: {
             "@type": "PostalAddress",
+            streetAddress: LOCATION.street,
             addressLocality: LOCATION.city,
             addressRegion: LOCATION.region,
             addressCountry: LOCATION.countryCode,
@@ -195,5 +197,35 @@ export function webPageSchema({
         isPartOf: { "@id": WEBSITE_ID },
         about: { "@id": ORGANIZATION_ID },
         inLanguage: "en",
+    };
+}
+
+/** Glossary page: a DefinedTermSet whose terms link to their anchors. */
+export function definedTermSetSchema({
+    name,
+    description,
+    path,
+    terms,
+}: {
+    name: string;
+    description: string;
+    path: string;
+    terms: { slug: string; term: string; definition: string }[];
+}): SchemaNode {
+    const url = abs(path);
+    return {
+        "@type": "DefinedTermSet",
+        "@id": `${url}#terms`,
+        name,
+        description,
+        url,
+        hasDefinedTerm: terms.map((t) => ({
+            "@type": "DefinedTerm",
+            "@id": `${url}#${t.slug}`,
+            name: t.term,
+            description: t.definition,
+            url: `${url}#${t.slug}`,
+            inDefinedTermSet: `${url}#terms`,
+        })),
     };
 }

@@ -123,7 +123,7 @@ export function CountryPage({ country }: { country: CountryData }) {
                     <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <StepCard number="01" title="Get Address" desc="Sign up and get your FREE virtual Indian shipping address instantly." />
                         <StepCard number="02" title="Shop Online" desc="Shop from Amazon.in, Myntra, etc. and ship to your Ganges address." />
-                        <StepCard number="03" title="We Receive" desc="We receive, inspect, and store your packages for up to 30 days FREE." />
+                        <StepCard number="03" title="We Receive" desc="We receive, inspect, and store your packages for up to 20 days FREE." />
                         <StepCard number="04" title="We Ship" desc={`We consolidate and ship to ${place} in 3-6 days.`} />
                     </ol>
                 </div>
@@ -137,7 +137,7 @@ export function CountryPage({ country }: { country: CountryData }) {
                 </div>
                 <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
                     <BenefitItem icon={<ShoppingBag />} title="Consolidation" desc="Combine packages, save up to 80%." />
-                    <BenefitItem icon={<Clock />} title="30-Day Storage" desc="Store for free, shop at your pace." />
+                    <BenefitItem icon={<Clock />} title="20-Day Free Storage" desc="Store for free, shop at your pace." />
                     <BenefitItem icon={<Plane />} title="Fast Shipping" desc="Global delivery in 3-6 days." />
                     <BenefitItem icon={<MapPin />} title="Virtual Address" desc="Your own locker in India." />
                     <BenefitItem icon={<ShieldCheck />} title="Photo Updates" desc="See items before we ship." />

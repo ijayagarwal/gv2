@@ -14,10 +14,12 @@ export interface SiteRoute {
 }
 
 export const STATIC_ROUTES: SiteRoute[] = [
-    { path: "/", lastModified: "2026-12-07", changeFrequency: "weekly", priority: 1 },
-    { path: "/how-it-works", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.9 },
-    { path: "/sourcing", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.9 },
-    { path: "/about", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/", lastModified: "2026-12-08", changeFrequency: "weekly", priority: 1 },
+    { path: "/how-it-works", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.9 },
+    { path: "/sourcing", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.9 },
+    { path: "/about", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/faq", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/glossary", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.6 },
     { path: "/newsroom", lastModified: "2026-12-07", changeFrequency: "weekly", priority: 0.5 },
     { path: "/prohibited-items", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.6 },
     { path: "/privacy", lastModified: "2026-12-07", changeFrequency: "yearly", priority: 0.2 },

@@ -8,6 +8,7 @@ import { SourcingSection } from "@/components/sourcing-section";
 import { StatsSection } from "@/components/stats-section";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { JsonLd } from "@/components/seo/json-ld";
+import { HomeKnowledge } from "@/components/content/knowledge-sections";
 import { buildMetadata } from "@/lib/seo";
 import { CORE_SERVICES, serviceSchema, webPageSchema, websiteSchema } from "@/lib/schema";
 
@@ -41,6 +42,7 @@ export default function Home() {
             <SourcingSection />
             <StatsSection />
             <TestimonialsSection />
+            <HomeKnowledge />
             <ContentSection />
         </main>
     );

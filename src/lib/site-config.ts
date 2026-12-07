@@ -30,14 +30,24 @@ export const SOCIAL_PROFILES = {
     facebook: "https://facebook.com/people/Ganges/61583564062540/",
 } as const;
 
+/** Legal operator of the Ganges brand (owner-confirmed 2026-12-08; stated in /terms). */
+export const LEGAL_NAME = "JAY PARAS AGENCIES";
+export const LEGAL_FORM = "sole proprietorship";
+
 export const LOCATION = {
+    street: "Agra Road",
     city: "Jaipur",
     region: "Rajasthan",
+    country: "India",
     countryCode: "IN",
 } as const;
 
 // TODO(owner): confirm founding month — the site only says "late 2025".
 export const FOUNDING_YEAR = "2025";
+export const FOUNDED_DISPLAY = "late 2025";
+
+/** Free storage period in the India warehouse (owner-confirmed 2026-12-08; matches /refund). */
+export const FREE_STORAGE_DAYS = 20;
 
 // TODO(owner): confirm the current figure and the date it was counted.
 export const PARCELS_DELIVERED = 197;

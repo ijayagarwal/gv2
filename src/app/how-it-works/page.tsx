@@ -1,5 +1,7 @@
 import HowItWorksPage from "@/components/pages/how-it-works-page";
 import { JsonLd } from "@/components/seo/json-ld";
+import { ShippingKnowledge } from "@/components/content/knowledge-sections";
+import { SHIPPING_STEPS } from "@/content/shipping";
 import { buildMetadata } from "@/lib/seo";
 import { CORE_SERVICES, breadcrumbSchema, howToSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 
@@ -16,14 +18,6 @@ export const metadata = buildMetadata({
     ogEyebrow: "4 simple steps",
 });
 
-// Step wording mirrors the visible steps on the page (numbers that conflict
-// elsewhere on the site, like savings % and transit days, are left out).
-const STEPS = [
-    { name: "Sign up", text: "Create a free Ganges account and instantly get your own unique virtual Indian address with a locker number." },
-    { name: "Shop", text: "Shop from Myntra, Amazon.in, Flipkart or any Indian store and use your Ganges address at checkout." },
-    { name: "Store and consolidate", text: "Ganges receives your packages, inspects them and combines multiple boxes into one shipment to cut shipping cost." },
-    { name: "Ship worldwide", text: "Choose your carrier and Ganges ships the consolidated parcel to your doorstep." },
-];
 
 export default function Page() {
     return (
@@ -36,12 +30,14 @@ export default function Page() {
                         name: "How to shop from India and ship internationally with Ganges",
                         description: DESCRIPTION,
                         path: PATH,
-                        steps: STEPS,
+                        steps: [...SHIPPING_STEPS],
                     }),
                     ...CORE_SERVICES.filter((s) => s.path === PATH).map(serviceSchema),
                 ]}
             />
-            <HowItWorksPage />
+            <HowItWorksPage>
+                <ShippingKnowledge />
+            </HowItWorksPage>
         </>
     );
 }

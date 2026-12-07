@@ -21,7 +21,8 @@ import { WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { SourcingBanner } from "@/components/sourcing-banner";
 
-export default function AboutPage() {
+/** `children` is server-rendered content (company facts), placed before the contact section. */
+export default function AboutPage({ children }: { children?: React.ReactNode }) {
     return (
         <main className="min-h-screen bg-white">
 
@@ -234,6 +235,8 @@ export default function AboutPage() {
                     </div>
                 </div>
             </section>
+
+            {children}
 
             {/* 5. CONTACT & FOOTER */}
             <section id="contact" className="py-24 px-6 md:px-12 bg-white scroll-mt-32">
