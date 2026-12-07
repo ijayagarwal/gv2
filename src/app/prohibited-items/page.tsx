@@ -1,12 +1,25 @@
-import { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/seo/json-ld";
 import { XCircle, Mail } from "lucide-react";
 import { SUPPORT_EMAIL, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
-export const metadata: Metadata = {
-    title: "Prohibited Items | Ganges",
-    description: "List of items that cannot be shipped internationally via Ganges.",
-};
+const PAGE_TITLE = "Prohibited Items: What You Can't Ship from India | Ganges";
+const PAGE_DESCRIPTION = "The items Ganges cannot ship from India, including controlled goods, certain foods, medicines, chemicals, jewellery and precious metals. Check before you shop.";
+
+export const metadata = buildMetadata({
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    path: "/prohibited-items",
+    ogEyebrow: "Ganges policies",
+    ogHeadline: "Prohibited Items",
+});
+
+const pageSchema = [
+    webPageSchema({ name: PAGE_TITLE, description: PAGE_DESCRIPTION, path: "/prohibited-items" }),
+    breadcrumbSchema([{ name: "Prohibited Items", path: "/prohibited-items" }]),
+];
 
 const PROHIBITED_CATEGORIES = [
     {
@@ -217,6 +230,7 @@ const PROHIBITED_CATEGORIES = [
 export default function ProhibitedItemsPage() {
     return (
         <div className="min-h-screen bg-gray-50 pt-32 pb-24">
+            <JsonLd data={pageSchema} />
             <div className="max-w-5xl mx-auto px-6 lg:px-12">
 
                 <div className="text-center mb-16">

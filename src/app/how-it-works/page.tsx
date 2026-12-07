@@ -1,303 +1,47 @@
-"use client";
+import HowItWorksPage from "@/components/pages/how-it-works-page";
+import { JsonLd } from "@/components/seo/json-ld";
+import { buildMetadata } from "@/lib/seo";
+import { CORE_SERVICES, breadcrumbSchema, howToSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 
-import Link from "next/link";
-import { motion } from "framer-motion";
-import {
-    MapPin,
-    ShoppingBag,
-    Package,
-    Plane,
-    Globe,
-    CreditCard,
-    Clock,
-    ShieldCheck,
-    ArrowRight
-} from "lucide-react";
-import { COUNTRIES } from "@/lib/country-data";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
-import { WhatsAppButton } from "@/components/whatsapp-button";
-import { SourcingBanner } from "@/components/sourcing-banner";
+const PATH = "/how-it-works";
+const TITLE = "How Ganges Works: Shop Indian Stores, Ship Worldwide";
+const DESCRIPTION =
+    "Get a free virtual Indian address, shop any Indian store, and Ganges receives, inspects and consolidates your parcels, then ships them to your door worldwide.";
 
-export default function HowItWorksPage() {
+export const metadata = buildMetadata({
+    title: TITLE,
+    description: DESCRIPTION,
+    path: PATH,
+    ogHeadline: "How shopping from India works with Ganges",
+    ogEyebrow: "4 simple steps",
+});
+
+// Step wording mirrors the visible steps on the page (numbers that conflict
+// elsewhere on the site, like savings % and transit days, are left out).
+const STEPS = [
+    { name: "Sign up", text: "Create a free Ganges account and instantly get your own unique virtual Indian address with a locker number." },
+    { name: "Shop", text: "Shop from Myntra, Amazon.in, Flipkart or any Indian store and use your Ganges address at checkout." },
+    { name: "Store and consolidate", text: "Ganges receives your packages, inspects them and combines multiple boxes into one shipment to cut shipping cost." },
+    { name: "Ship worldwide", text: "Choose your carrier and Ganges ships the consolidated parcel to your doorstep." },
+];
+
+export default function Page() {
     return (
-        <main className="min-h-screen bg-cream overflow-hidden">
-            {/* 1. Hero Section */}
-            <section className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
-                {/* Background Noise & Gradients */}
-                <div className="absolute inset-0 opacity-20 bg-noise pointer-events-none"></div>
-                <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-saffron/10 rounded-full blur-[120px]" />
-                <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-sky-500/10 rounded-full blur-[100px]" />
-
-                <div className="max-w-7xl mx-auto relative z-10 text-center">
-                    <motion.span
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        className="inline-block py-1 px-3 rounded-full bg-white/10 border border-white/20 text-saffron text-sm font-semibold tracking-wide mb-6 backdrop-blur-md"
-                    >
-                        SIMPLE 4-STEP PROCESS
-                    </motion.span>
-
-                    <motion.h1
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.1 }}
-                        className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold mb-6 leading-tight flex flex-col items-center gap-4"
-                    >
-                        <span>Your Gateway to</span>
-                        <div className="flex items-center gap-4">
-                            <img
-                                src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg"
-                                alt="Indian Flag"
-                                className="h-12 md:h-20 w-auto rounded shadow-lg"
-                            />
-                            <span className="text-white">
-                                Indian Shopping
-                            </span>
-                        </div>
-                    </motion.h1>
-
-                    <motion.p
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.2 }}
-                        className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed"
-                    >
-                        Shop from any Indian store. We receive, consolidate, and ship it to your global doorstep. It's that simple.
-                    </motion.p>
-
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.3 }}
-                        className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center"
-                    >
-                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
-                            Get Your Free Address <ArrowRight className="w-5 h-5" />
-                        </Link>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg">
-                            Chat on WhatsApp
-                        </WhatsAppButton>
-                    </motion.div>
-                </div>
-            </section>
-
-            {/* 2. The 4 Steps Process */}
-            <section className="py-24 px-6 md:px-12 relative">
-                <div className="max-w-7xl mx-auto">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                        {/* Step 1 */}
-                        <StepCard
-                            number="01"
-                            title="Sign Up"
-                            description="Create a free account and instantly get your own unique Indian virtual address."
-                            icon={<MapPin className="w-8 h-8 text-white" />}
-                            color="bg-blue-600"
-                            delay={0.1}
-                        />
-
-                        {/* Step 2 */}
-                        <StepCard
-                            number="02"
-                            title="Shop"
-                            description="Shop from Myntra, Amazon.in, Flipkart, or any Indian store. Use your Ganges address at checkout."
-                            icon={<ShoppingBag className="w-8 h-8 text-white" />}
-                            color="bg-purple-600"
-                            delay={0.2}
-                        />
-
-                        {/* Step 3 */}
-                        <StepCard
-                            number="03"
-                            title="Store & Consolidate"
-                            description="We receive your packages, inspect them, and combine multiple boxes into one to save up to 80% on shipping."
-                            icon={<Package className="w-8 h-8 text-white" />}
-                            color="bg-orange-500"
-                            delay={0.3}
-                        />
-
-                        {/* Step 4 */}
-                        <StepCard
-                            number="04"
-                            title="Ship Global"
-                            description="Choose your carrier and we ship your consolidated parcel to your doorstep in 3-5 days."
-                            icon={<Plane className="w-8 h-8 text-white" />}
-                            color="bg-green-600"
-                            delay={0.4}
-                        />
-                    </div>
-                </div>
-            </section>
-
-            {/* 3. Why Choose Ganges (Exclusive Benefits) */}
-            <section className="py-20 px-6 md:px-12 bg-white relative">
-                <div className="absolute inset-0 bg-noise opacity-5 pointer-events-none"></div>
-
-                <div className="max-w-7xl mx-auto">
-                    <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-5xl font-serif font-bold text-navy mb-4">Why Global Shoppers Choose Us</h2>
-                        <p className="text-navy/60 text-lg max-w-3xl mx-auto">
-                            More than just shipping. We are your India enablers to purchase anything from domestic marketplaces of India.
-                            <br />
-                            <span className="text-saffron font-bold text-base mt-2 block uppercase tracking-wider">Exclusive Benefits Provided by Ganges</span>
-                        </p>
-                    </div>
-
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {/* 1. Virtual Address */}
-                        <BenefitCard
-                            icon={<MapPin className="text-saffron" />}
-                            title="Virtual Indian Address"
-                            desc="Register with us & get a Free Indian Virtual Address with a unique locker number."
-                            delay={0.1}
-                        />
-
-                        {/* 2. Free Storage */}
-                        <BenefitCard
-                            icon={<Package className="text-blue-500" />}
-                            title="30-Day Free Storage"
-                            desc="Shop as much as you want from India; we'll store them in your locker for FREE for 30 days!"
-                            delay={0.2}
-                        />
-
-                        {/* 3. Consolidation */}
-                        <BenefitCard
-                            icon={<ShoppingBag className="text-purple-500" />}
-                            title="Consolidation"
-                            desc="Combine your packages from multiple stores to one tracking number, save upto 60-80% on shipping rates!"
-                            delay={0.3}
-                        />
-
-                        {/* 4. Re-Packaging */}
-                        <BenefitCard
-                            icon={<Package className="text-orange-500" />}
-                            title="Re-Packaging Service"
-                            desc="We’ll repack and consolidate your items into one shipment saving 60-80% on your shipping cost."
-                            delay={0.4}
-                        />
-
-                        {/* 5. Affordable Rates */}
-                        <BenefitCard
-                            icon={<CreditCard className="text-green-600" />}
-                            title="Most Affordable Rates"
-                            desc="Ganges provides the cheapest international shipping rates in the market."
-                            delay={0.5}
-                        />
-
-                        {/* 6. Photo Updates */}
-                        <BenefitCard
-                            icon={<ShieldCheck className="text-teal-500" />}
-                            title="Photo Updates"
-                            desc="We take a photo of each individual item on request so that you can see it before getting it delivered to you."
-                            delay={0.6}
-                        />
-
-                        {/* 7. Door to Door */}
-                        <BenefitCard
-                            icon={<Globe className="text-indigo-500" />}
-                            title="Door to Door Delivery"
-                            desc="Reliable, cost effective and hassle free door to door service, Worldwide delivery in 3-6 days."
-                            delay={0.7}
-                        />
-
-                        {/* 8. Online Support */}
-                        <BenefitCard
-                            icon={<Clock className="text-rose-500" />}
-                            title="Online Support"
-                            desc="Ganges helps you with shopping, shipping, packaging & more. Our support is available from 8-23 IST."
-                            delay={0.8}
-                        />
-
-                        {/* 9. Country Discounts */}
-                        <BenefitCard
-                            icon={<Plane className="text-sky-500" />}
-                            title="Country Discounts"
-                            desc="Special Country Discounts + Seasonal Offers + 5% Extra Discount* on select shipments."
-                            delay={0.9}
-                        />
-                    </div>
-                </div>
-            </section>
-
-            {/* 4b. Sourcing Agent Service */}
-            <SourcingBanner />
-
-            {/* 5. Global Shipping Grid */}
-            <section className="py-20 px-6 bg-navy text-white">
-                <div className="max-w-7xl mx-auto">
-                    <h2 className="text-3xl font-serif font-bold text-center mb-10">International Online Shopping from India</h2>
-
-                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-                        {COUNTRIES.map((country) => (
-                            <Link
-                                key={country.slug}
-                                href={`/${country.slug}`}
-                                className="flex items-center gap-3 p-3 rounded-lg hover:bg-white/10 transition-colors group"
-                            >
-                                <img
-                                    src={country.flagUrl}
-                                    alt={country.name}
-                                    className="w-6 h-auto rounded-sm opacity-80 group-hover:opacity-100 shadow-sm object-cover"
-                                />
-                                <span className="text-sm font-medium text-white/80 group-hover:text-white truncate">Shop to {country.name}</span>
-                            </Link>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* 6. CTA Footer Banner */}
-            <section className="py-20 px-6 bg-saffron relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
-                <div className="max-w-4xl mx-auto text-center relative z-10">
-                    <h2 className="text-3xl md:text-5xl font-serif font-bold text-navy mb-6">Ready to unbox India?</h2>
-                    <p className="text-navy/80 text-xl mb-10 font-medium">Join thousands of global shoppers getting their favorite Indian brands delivered.</p>
-                    <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
-                        <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center bg-navy text-white font-bold text-lg py-4 px-10 rounded-full shadow-2xl hover:scale-105 hover:shadow-navy/20 transition-all">
-                            Get Started for Free
-                        </Link>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg" variant="light">
-                            Talk to Us on WhatsApp
-                        </WhatsAppButton>
-                    </div>
-                </div>
-            </section>
-        </main>
+        <>
+            <JsonLd
+                data={[
+                    webPageSchema({ name: TITLE, description: DESCRIPTION, path: PATH }),
+                    breadcrumbSchema([{ name: "How It Works", path: PATH }]),
+                    howToSchema({
+                        name: "How to shop from India and ship internationally with Ganges",
+                        description: DESCRIPTION,
+                        path: PATH,
+                        steps: STEPS,
+                    }),
+                    ...CORE_SERVICES.filter((s) => s.path === PATH).map(serviceSchema),
+                ]}
+            />
+            <HowItWorksPage />
+        </>
     );
-}
-
-function StepCard({ number, title, description, icon, color, delay }: { number: string, title: string, description: string, icon: React.ReactNode, color: string, delay: number }) {
-    return (
-        <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay, duration: 0.5 }}
-            className={`relative p-8 rounded-3xl ${color} text-white shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 h-full flex flex-col`}
-        >
-            <div className="text-white/20 text-6xl font-bold absolute top-4 right-6 pointer-events-none">
-                {number}
-            </div>
-            <div className="bg-white/20 w-16 h-16 rounded-2xl flex items-center justify-center backdrop-blur-sm mb-6 border border-white/10">
-                {icon}
-            </div>
-            <h3 className="text-2xl font-bold mb-3">{title}</h3>
-            <p className="text-white/80 leading-relaxed text-sm md:text-base">{description}</p>
-        </motion.div>
-    )
-}
-
-function BenefitCard({ icon, title, desc, delay = 0 }: { icon: React.ReactNode, title: string, desc: string, delay?: number }) {
-    return (
-        <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay, duration: 0.5 }}
-            className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
-        >
-            <div className="mb-4 [&>svg]:w-10 [&>svg]:h-10 p-4 bg-gray-50 rounded-full group-hover:bg-navy/5 transition-colors">{icon}</div>
-            <h4 className="font-bold text-navy text-xl mb-3">{title}</h4>
-            <p className="text-sm text-gray-500 leading-relaxed">{desc}</p>
-        </motion.div>
-    )
 }

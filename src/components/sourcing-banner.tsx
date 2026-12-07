@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Hammer, PackageSearch, ShieldCheck } from "lucide-react";
 import { WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
@@ -58,10 +59,12 @@ export function SourcingBanner({ countryName }: { countryName?: string }) {
 
                         {/* Visual */}
                         <div className="lg:col-span-2 relative min-h-[220px] bg-navy">
-                            <img
+                            <Image
                                 src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1600&auto=format&fit=crop"
                                 alt="Indian artisan crafting a product"
-                                className="absolute inset-0 w-full h-full object-cover opacity-70"
+                                fill
+                                sizes="(min-width: 1024px) 40vw, 100vw"
+                                className="object-cover opacity-70"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-navy/90 via-navy/40 to-transparent" />
                             <div className="absolute bottom-6 left-6 right-6 text-white">

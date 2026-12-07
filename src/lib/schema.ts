@@ -1,0 +1,199 @@
+/**
+ * schema.org JSON-LD builders. Every node uses only facts already stated on
+ * the site. Render them with <JsonLd /> from src/components/seo/json-ld.tsx.
+ *
+ * Deliberately NOT included until the owner confirms the facts:
+ * - legalName (the Terms name "JAY PARAS AGENCIES"; /maintenance names "Ganges Logistics Pvt Ltd")
+ * - opening hours (three different support-hours claims on the site)
+ * - Review / AggregateRating (testimonials have no verifiable public source)
+ */
+import {
+    BRAND_DESCRIPTION,
+    FOUNDING_YEAR,
+    LOCATION,
+    SITE_NAME,
+    SITE_URL,
+    SOCIAL_PROFILES,
+    SUPPORT_EMAIL,
+    WHATSAPP_URL,
+} from "@/lib/site-config";
+
+export type SchemaNode = Record<string, unknown>;
+
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+
+const abs = (path: string) => (path === "/" ? SITE_URL : `${SITE_URL}${path}`);
+
+export function organizationSchema(): SchemaNode {
+    return {
+        "@type": "Organization",
+        "@id": ORGANIZATION_ID,
+        name: SITE_NAME,
+        url: SITE_URL,
+        logo: {
+            "@type": "ImageObject",
+            url: `${SITE_URL}/images/Ganges_logo.png`,
+        },
+        description: BRAND_DESCRIPTION,
+        foundingDate: FOUNDING_YEAR,
+        email: SUPPORT_EMAIL,
+        address: {
+            "@type": "PostalAddress",
+            addressLocality: LOCATION.city,
+            addressRegion: LOCATION.region,
+            addressCountry: LOCATION.countryCode,
+        },
+        sameAs: Object.values(SOCIAL_PROFILES),
+        contactPoint: [
+            {
+                "@type": "ContactPoint",
+                contactType: "customer support",
+                telephone: "+91-82098-93843",
+                email: SUPPORT_EMAIL,
+                url: WHATSAPP_URL,
+                availableLanguage: ["English"],
+                areaServed: "Worldwide",
+            },
+        ],
+    };
+}
+
+export function websiteSchema(): SchemaNode {
+    return {
+        "@type": "WebSite",
+        "@id": WEBSITE_ID,
+        url: SITE_URL,
+        name: SITE_NAME,
+        description: BRAND_DESCRIPTION,
+        inLanguage: "en",
+        publisher: { "@id": ORGANIZATION_ID },
+    };
+}
+
+interface ServiceInput {
+    name: string;
+    serviceType: string;
+    description: string;
+    path: string;
+    /** A country name, or omit for worldwide. */
+    areaServed?: string;
+}
+
+export function serviceSchema({ name, serviceType, description, path, areaServed }: ServiceInput): SchemaNode {
+    return {
+        "@type": "Service",
+        "@id": `${abs(path)}#service-${serviceType.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
+        name,
+        serviceType,
+        description,
+        url: abs(path),
+        provider: { "@id": ORGANIZATION_ID },
+        areaServed: areaServed ? { "@type": "Country", name: areaServed } : "Worldwide",
+    };
+}
+
+/** The four core services, as described on the home, how-it-works and sourcing pages. */
+export const CORE_SERVICES: ServiceInput[] = [
+    {
+        name: "Package forwarding from India",
+        serviceType: "Package forwarding",
+        description:
+            "A free virtual Indian address with a unique locker number. Ganges receives parcels from Indian stores, inspects them and ships them to the customer's door worldwide.",
+        path: "/how-it-works",
+    },
+    {
+        name: "Parcel consolidation",
+        serviceType: "Parcel consolidation",
+        description:
+            "Ganges stores parcels in its India warehouse and combines purchases from multiple stores into one shipment with one tracking number to reduce international shipping cost.",
+        path: "/how-it-works",
+    },
+    {
+        name: "Sourcing agent in India",
+        serviceType: "Sourcing agent",
+        description:
+            "Ganges finds verified makers across India, negotiates local prices, gets products custom-made to specification, inspects every order and exports it worldwide.",
+        path: "/sourcing",
+    },
+    {
+        name: "Bulk and B2B sourcing from India",
+        serviceType: "Bulk sourcing",
+        description:
+            "Wholesale consignments, private-label and custom-packaged products sourced from Indian manufacturers, artisans and wholesale markets, consolidated and shipped worldwide.",
+        path: "/sourcing",
+    },
+];
+
+export function breadcrumbSchema(items: { name: string; path: string }[]): SchemaNode {
+    const trail = [{ name: "Home", path: "/" }, ...items];
+    return {
+        "@type": "BreadcrumbList",
+        itemListElement: trail.map((item, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: item.name,
+            item: abs(item.path),
+        })),
+    };
+}
+
+export function howToSchema({
+    name,
+    description,
+    path,
+    steps,
+}: {
+    name: string;
+    description: string;
+    path: string;
+    steps: { name: string; text: string }[];
+}): SchemaNode {
+    return {
+        "@type": "HowTo",
+        name,
+        description,
+        url: abs(path),
+        step: steps.map((s, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: s.name,
+            text: s.text,
+        })),
+    };
+}
+
+/** Only use when the same questions and answers are visible on the page. */
+export function faqSchema(items: { question: string; answer: string }[]): SchemaNode {
+    return {
+        "@type": "FAQPage",
+        mainEntity: items.map((q) => ({
+            "@type": "Question",
+            name: q.question,
+            acceptedAnswer: { "@type": "Answer", text: q.answer },
+        })),
+    };
+}
+
+export function webPageSchema({
+    name,
+    description,
+    path,
+    type = "WebPage",
+}: {
+    name: string;
+    description: string;
+    path: string;
+    type?: "WebPage" | "AboutPage" | "ContactPage" | "CollectionPage";
+}): SchemaNode {
+    return {
+        "@type": type,
+        "@id": `${abs(path)}#webpage`,
+        url: abs(path),
+        name,
+        description,
+        isPartOf: { "@id": WEBSITE_ID },
+        about: { "@id": ORGANIZATION_ID },
+        inLanguage: "en",
+    };
+}

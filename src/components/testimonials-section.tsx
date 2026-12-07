@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { Star, Quote, ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -180,7 +180,7 @@ export function TestimonialsSection() {
                             <Quote className={cn("w-8 h-8 sm:w-10 sm:h-10 mb-4 sm:mb-6 fill-current", style.accent)} />
 
                             <p className={cn("font-serif text-sm sm:text-base md:text-xl italic leading-relaxed mb-4 sm:mb-6 line-clamp-6 md:line-clamp-none", style.text)}>
-                                "{testimonial.text}"
+                                &quot;{testimonial.text}&quot;
                             </p>
 
                             <div className="mt-auto">

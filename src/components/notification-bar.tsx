@@ -1,6 +1,6 @@
 "use client";
 
-import { cn } from "@/lib/utils";
+
 
 const OFFERS = [
     "❤️ from India to the World",

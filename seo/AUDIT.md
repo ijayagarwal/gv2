@@ -195,7 +195,13 @@ None found (0 `application/ld+json` blocks in the live homepage or any built pag
 2. **Company facts** — legal entity name (is it "Ganges Logistics Pvt Ltd"?), founder names and roles, founding month/year (site says "late 2025"), registered address, GST/IEC if you want them shown.
 3. **Numbers** — savings % (80 vs 90), delivery days (3–5 vs 3–6), support hours, number of countries served, parcels delivered (and as-of date), artisan network size, the ₹1400 rate.
 4. **Pricing logic** — how shipping is priced (per 0.5 kg slab? volumetric divisor 5000?), consolidation/repacking fees, storage after 30 days, sourcing service fee. Needed for cost guides and llms-full.txt; I will not invent these.
-5. **Dashboard** — `dashboard.ganges.world` is a separate codebase (not in this repo). Its public pages should either be `noindex` or canonicalise to the matching www page. I can write the exact changes, but someone with that repo has to apply them.
+5. **Conflicts found inside the legal pages (Phase 1):**
+   - **Free storage:** `/refund` says "store their merchandise for up to **20 days** at no charge"; every marketing page says **30 days**. One of them must change.
+   - **Legal entity:** `/terms` says "JAY PARAS AGENCIES is a sole proprietorship operating as Ganges, whose registered office is at Agra road, Jaipur"; `/maintenance` says "Ganges Logistics Pvt Ltd". `legalName` stays out of the schema until this is settled.
+   - **Brand domain:** `/terms` and `/refund` call the company "Ganges.com" throughout; the site is ganges.world.
+   - **Who may use the service:** `/terms` §3 says the website is "for commercial use only, and not for personal use" and that access ends if the member is a "consumer" under the Consumer Protection Act — but the marketing site sells to individual shoppers. Worth a review by whoever drafted the terms.
+   - Pricing facts that *are* stated in `/refund` (usable in content once confirmed current): shipping is charged on the greater of actual or dimensional weight; insurance costs INR 120 per INR 6,000 of insured value; loss/damage claims take at least 8 weeks to review.
+6. **Dashboard** — `dashboard.ganges.world` is a separate codebase (not in this repo). Its public pages should either be `noindex` or canonicalise to the matching www page. I can write the exact changes, but someone with that repo has to apply them.
 
 ---
 

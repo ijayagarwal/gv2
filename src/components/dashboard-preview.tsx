@@ -1,25 +1,23 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { 
-  Bell, 
-  MapPin, 
-  Package, 
-  ShoppingCart, 
-  Users, 
-  BookOpen, 
-  Wallet, 
-  Gift, 
-  Store, 
-  Tag, 
-  Ticket, 
+import {
+  Bell,
+  MapPin,
+  Package,
+  ShoppingCart,
+  Wallet,
+  Gift,
+  Store,
+  Tag,
+  Ticket,
   MessageSquare,
   LayoutDashboard,
   Truck,
   Bot,
   Box
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+
 
 export function DashboardPreview() {
   return (

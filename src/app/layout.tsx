@@ -2,64 +2,73 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import { SITE_URL } from "@/lib/site-config";
+import { SITE_NAME, SITE_URL } from "@/lib/site-config";
+import { ogImagePath } from "@/lib/seo";
+import { organizationSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/seo/json-ld";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { WhatsAppFloat } from "@/components/whatsapp-float";
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
   viewportFit: "cover",
+  themeColor: "#1E2B58",
 };
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair", display: "swap" });
 
+const DEFAULT_TITLE = "Ganges: Shop from India, Ship Worldwide & Source in India";
+const DEFAULT_DESCRIPTION =
+  "Ganges gives you a free Indian address to shop Indian stores, consolidates your parcels and ships them worldwide, and works as your sourcing agent in India.";
+
+/**
+ * Site-wide defaults. Every route sets its own title, description, canonical
+ * and social image via buildMetadata() in src/lib/seo.ts; these only apply
+ * to routes that don't (e.g. error pages).
+ * No canonical here on purpose — a root canonical would be inherited by
+ * every page and point them all at the homepage.
+ */
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Ganges | India Goes Global",
-    template: "%s | Ganges",
+    default: DEFAULT_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
-  description: "Bridging the gap between India's local marketplaces and international buyers. Shop from India, ship to the world — and use us as your trusted sourcing agent in India for anything you need made or found.",
+  description: DEFAULT_DESCRIPTION,
+  applicationName: SITE_NAME,
   keywords: [
-    "India shopping",
-    "International shipping",
-    "Indian marketplaces",
-    "Cross-border logistics",
-    "India sourcing agent",
-    "Sourcing from India",
-    "Custom manufacturing India",
+    "shop from India",
+    "ship from India",
+    "package forwarding India",
+    "virtual Indian address",
+    "parcel consolidation India",
+    "sourcing agent India",
     "Ganges",
   ],
-  authors: [{ name: "Ganges Team" }],
-  creator: "Ganges Platform",
+  authors: [{ name: "Ganges", url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  formatDetection: { telephone: false, email: false, address: false },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "/",
-    title: "Ganges | India Goes Global",
-    description: "Shop from thousands of Indian stores and ship internationally with ease — or let our sourcing agents find and craft any product you need in India.",
-    siteName: "Ganges",
-    images: [
-      {
-        url: "/images/og-image.jpg", // Needs to be added or handled
-        width: 1200,
-        height: 630,
-        alt: "Ganges Platform Hero",
-      },
-    ],
+    siteName: SITE_NAME,
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+    images: [{ url: ogImagePath("Shop from India. Ship worldwide."), width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ganges | India Goes Global",
-    description: "The bridge between Indian artisans and the world. Proxy shopping and trusted sourcing from India.",
-    images: ["/images/og-image.jpg"],
+    site: "@Gangesofficial",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+    images: [ogImagePath("Shop from India. Ship worldwide.")],
   },
 };
-
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
-import { WhatsAppFloat } from "@/components/whatsapp-float";
 
 export default function RootLayout({
   children,
@@ -82,6 +91,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body className={`${inter.variable} ${playfair.variable} font-sans antialiased text-navy bg-white selection:bg-saffron selection:text-white overflow-x-hidden`}>
+        <JsonLd data={organizationSchema()} />
         <Header />
         {children}
         <Footer />

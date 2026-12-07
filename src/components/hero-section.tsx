@@ -11,11 +11,34 @@ import { WhatsAppButton } from "@/components/whatsapp-button";
 export function HeroSection() {
     const [isMuted, setIsMuted] = useState(true);
     const [isMounted, setIsMounted] = useState(false);
-    const [isPlaying, setIsPlaying] = useState(false);
 
+    // The YouTube player is the heaviest thing on the site. Mount it only
+    // after the page has loaded and the browser is idle, so it never
+    // competes with the headline and CTAs. Skip it entirely for visitors who
+    // asked for less data or less motion — they get the navy backdrop.
     useEffect(() => {
-        setIsMounted(true);
-        setIsPlaying(true);
+        const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (connection?.saveData || reduceMotion) return;
+
+        let idleId: number | undefined;
+        let timeoutId: ReturnType<typeof setTimeout> | undefined;
+        const mount = () => {
+            if ("requestIdleCallback" in window) {
+                idleId = window.requestIdleCallback(() => setIsMounted(true), { timeout: 2500 });
+            } else {
+                timeoutId = setTimeout(() => setIsMounted(true), 1500);
+            }
+        };
+
+        if (document.readyState === "complete") mount();
+        else window.addEventListener("load", mount, { once: true });
+
+        return () => {
+            window.removeEventListener("load", mount);
+            if (idleId !== undefined) window.cancelIdleCallback(idleId);
+            if (timeoutId !== undefined) clearTimeout(timeoutId);
+        };
     }, []);
 
     return (

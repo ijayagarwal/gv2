@@ -1,14 +1,28 @@
-import { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/seo/json-ld";
 import { WhatsAppHelpCard } from "@/components/whatsapp-help-card";
 
-export const metadata: Metadata = {
-    title: "Privacy Policy | Ganges",
-    description: "Privacy Policy and data handling practices for Ganges.",
-};
+const PAGE_TITLE = "Privacy Policy: How Ganges Handles Your Personal Data";
+const PAGE_DESCRIPTION = "How Ganges collects, stores, uses and shares your personal information when you use our India shopping, shipping and sourcing services, and the choices you have.";
+
+export const metadata = buildMetadata({
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    path: "/privacy",
+    ogEyebrow: "Ganges policies",
+    ogHeadline: "Privacy Policy",
+});
+
+const pageSchema = [
+    webPageSchema({ name: PAGE_TITLE, description: PAGE_DESCRIPTION, path: "/privacy" }),
+    breadcrumbSchema([{ name: "Privacy Policy", path: "/privacy" }]),
+];
 
 export default function PrivacyPolicyPage() {
     return (
         <div className="min-h-screen bg-gray-50 pt-32 pb-24">
+            <JsonLd data={pageSchema} />
             <div className="max-w-4xl mx-auto px-6 lg:px-12 bg-white rounded-2xl shadow-sm border border-gray-100 p-8 md:p-12">
                 <h1 className="text-4xl font-serif font-bold text-navy mb-8 border-b border-gray-100 pb-6">Privacy Policy</h1>
 

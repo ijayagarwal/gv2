@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, AlertCircle, Clock, ShieldCheck } from "lucide-react";
+import { Clock, ShieldCheck } from "lucide-react";
 import { WHATSAPP_MESSAGES, whatsappLink } from "@/lib/site-config";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { motion } from "framer-motion";

@@ -6,6 +6,41 @@
 
 /** Canonical production origin (www is the primary host; apex 308-redirects here). */
 export const SITE_URL = "https://www.ganges.world";
+export const SITE_NAME = "Ganges";
+export const DASHBOARD_URL = "https://dashboard.ganges.world";
+export const HAAT_URL = "https://haatglobal.com/";
+
+/**
+ * The one-sentence "entity" description of Ganges. Reused verbatim in
+ * schema.org markup, llms.txt and page copy so search engines and AI
+ * assistants see a single consistent description of the company.
+ * Every claim here is already stated elsewhere on the site.
+ */
+export const BRAND_DESCRIPTION =
+    "Ganges is an India-to-world cross-border shopping and sourcing service based in Jaipur, India. " +
+    "It gives international customers a free virtual Indian address to shop Indian online stores, " +
+    "receives and consolidates their parcels, and ships them worldwide — and acts as a sourcing agent " +
+    "that finds, custom-makes, inspects and exports products from Indian makers.";
+
+/** Official social profiles (used in the footer and Organization `sameAs`). */
+export const SOCIAL_PROFILES = {
+    instagram: "https://instagram.com/gangesofficial",
+    linkedin: "https://linkedin.com/company/gangesofficial",
+    x: "https://x.com/Gangesofficial",
+    facebook: "https://facebook.com/people/Ganges/61583564062540/",
+} as const;
+
+export const LOCATION = {
+    city: "Jaipur",
+    region: "Rajasthan",
+    countryCode: "IN",
+} as const;
+
+// TODO(owner): confirm founding month — the site only says "late 2025".
+export const FOUNDING_YEAR = "2025";
+
+// TODO(owner): confirm the current figure and the date it was counted.
+export const PARCELS_DELIVERED = 197;
 
 export const WHATSAPP_NUMBER = "918209893843";
 export const WHATSAPP_DISPLAY = "+91 82098 93843";
