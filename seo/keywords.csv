@@ -1,0 +1,233 @@
+keyword,intent,cluster,target_url,priority,difficulty_guess,volume_guess,status,notes
+ganges world,navigational,Brand,/,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+ganges shipping india,navigational,Brand,/,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+ganges indian address,navigational,Brand,/how-it-works,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+ganges sourcing agent,navigational,Brand,/sourcing,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+ganges haat,navigational,Brand,https://haatglobal.com/,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+ganges.world login,navigational,Brand,https://dashboard.ganges.world,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+ganges jaipur shipping,navigational,Brand,/about,P1,Low,low (est.),live,"Own brand; check the SERP shows ganges.world sitelinks, not the river"
+package forwarding india,commercial,Core: forwarding & address,/how-it-works,P1,High,high (est.),optimise,Shoppre ranks strongly; answer block added Phase 2
+package forwarding service from india,commercial,Core: forwarding & address,/how-it-works,P1,High,medium (est.),optimise,
+parcel forwarding from india,commercial,Core: forwarding & address,/how-it-works,P1,High,medium (est.),optimise,
+india freight forwarder for individuals,commercial,Core: forwarding & address,/blog/shipping-from-india-guide,P2,Medium,low (est.),planned-blog,Most SERP results are B2B freight forwarders; gap for individuals
+virtual indian address,transactional,Core: forwarding & address,/how-it-works,P1,High,medium (est.),optimise,Shoppre's 'ultimate guide to virtual address' ranks; ShipIndiasey and Indiadel also offer one
+free indian address for online shopping,transactional,Core: forwarding & address,/how-it-works,P1,Medium,medium (est.),optimise,FAQ: is-address-free
+indian shipping address for foreigners,transactional,Core: forwarding & address,/how-it-works,P2,Medium,low (est.),optimise,
+indian address for nri shopping,transactional,Core: forwarding & address,/how-it-works,P2,Medium,low (est.),optimise,
+proxy shopping india,commercial,Core: forwarding & address,/blog/proxy-shopping-india-guide,P1,Medium,low (est.),planned-blog,Pillar
+personal shopper india international shipping,transactional,Core: forwarding & address,/blog/proxy-shopping-india-guide,P2,Medium,low (est.),owner-blocked,Personal Shopper details unconfirmed (AUDIT §12)
+parcel consolidation india,commercial,Core: forwarding & address,/how-it-works,P1,Medium,low (est.),optimise,Answer block + comparison table added Phase 2
+consolidate packages from india,commercial,Core: forwarding & address,/how-it-works,P2,Medium,low (est.),optimise,
+india warehouse storage for parcels,commercial,Core: forwarding & address,/how-it-works,P2,Low,low (est.),optimise,20 days free (owner-confirmed)
+shop from india ship worldwide,commercial,Core: forwarding & address,/,P1,High,medium (est.),optimise,
+buy from indian websites ship internationally,commercial,Core: forwarding & address,/blog/proxy-shopping-india-guide,P1,High,medium (est.),planned-blog,
+indian online stores that ship internationally,informational,Core: forwarding & address,/blog/proxy-shopping-india-guide,P2,Medium,medium (est.),planned-blog,Mention stores that ship direct (e.g. Fabindia) honestly
+how to shop from india and ship abroad,informational,Core: forwarding & address,/blog/proxy-shopping-india-guide,P1,Medium,medium (est.),planned-blog,
+international shipping from india,commercial,Core: forwarding & address,/blog/shipping-from-india-guide,P1,High,high (est.),planned-blog,"Pillar; dominated by Shiprocket, DHL, ShipGlobal"
+cheapest way to ship from india,commercial,Core: forwarding & address,/blog/courier-vs-consolidation,P2,High,medium (est.),planned-blog,No 'cheapest' claim until pricing is published
+best package forwarding service india,commercial,Core: forwarding & address,/blog/best-package-forwarding-services-india,P1,Medium,low (est.),planned-blog,Honest list incl. competitors; disclose that Ganges wrote it
+ship from india to usa,transactional,Core: country,/usa,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to usa,transactional,Core: country,/usa,P1,Medium,low (est.),optimise,
+courier from india to usa,commercial,Core: country,/usa,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to usa,informational,Core: country (guide),/blog/ship-from-india-to-usa-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /usa. Cite official customs sources"
+ship from india to uk,transactional,Core: country,/uk,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to uk,transactional,Core: country,/uk,P1,Medium,low (est.),optimise,
+courier from india to uk,commercial,Core: country,/uk,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to uk,informational,Core: country (guide),/blog/ship-from-india-to-uk-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /uk. Cite official customs sources"
+ship from india to australia,transactional,Core: country,/australia,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to australia,transactional,Core: country,/australia,P1,Medium,low (est.),optimise,
+courier from india to australia,commercial,Core: country,/australia,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to australia,informational,Core: country (guide),/blog/ship-from-india-to-australia-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /australia. Cite official customs sources"
+ship from india to canada,transactional,Core: country,/canada,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to canada,transactional,Core: country,/canada,P1,Medium,low (est.),optimise,
+courier from india to canada,commercial,Core: country,/canada,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to canada,informational,Core: country (guide),/blog/ship-from-india-to-canada-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /canada. Cite official customs sources"
+ship from india to uae,transactional,Core: country,/uae,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to uae,transactional,Core: country,/uae,P1,Medium,low (est.),optimise,
+courier from india to uae,commercial,Core: country,/uae,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to uae,informational,Core: country (guide),/blog/ship-from-india-to-uae-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /uae. Cite official customs sources"
+ship from india to singapore,transactional,Core: country,/singapore,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to singapore,transactional,Core: country,/singapore,P1,Medium,low (est.),optimise,
+courier from india to singapore,commercial,Core: country,/singapore,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to singapore,informational,Core: country (guide),/blog/ship-from-india-to-singapore-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /singapore. Cite official customs sources"
+ship from india to germany,transactional,Core: country,/germany,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to germany,transactional,Core: country,/germany,P1,Medium,low (est.),optimise,
+courier from india to germany,commercial,Core: country,/germany,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to germany,informational,Core: country (guide),/blog/ship-from-india-to-germany-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /germany. Cite official customs sources"
+ship from india to new zealand,transactional,Core: country,/new-zealand,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to new zealand,transactional,Core: country,/new-zealand,P1,Medium,low (est.),optimise,
+courier from india to new zealand,commercial,Core: country,/new-zealand,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to new zealand,informational,Core: country (guide),/blog/ship-from-india-to-new-zealand-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /new-zealand. Cite official customs sources"
+ship from india to saudi arabia,transactional,Core: country,/saudi-arabia,P1,High,high (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to saudi arabia,transactional,Core: country,/saudi-arabia,P1,Medium,low (est.),optimise,
+courier from india to saudi arabia,commercial,Core: country,/saudi-arabia,P2,High,high (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to saudi arabia,informational,Core: country (guide),/blog/ship-from-india-to-saudi-arabia-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /saudi-arabia. Cite official customs sources"
+ship from india to kuwait,transactional,Core: country,/kuwait,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to kuwait,transactional,Core: country,/kuwait,P2,Medium,low (est.),optimise,
+courier from india to kuwait,commercial,Core: country,/kuwait,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to qatar,transactional,Core: country,/qatar,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to qatar,transactional,Core: country,/qatar,P2,Medium,low (est.),optimise,
+courier from india to qatar,commercial,Core: country,/qatar,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to oman,transactional,Core: country,/oman,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to oman,transactional,Core: country,/oman,P2,Medium,low (est.),optimise,
+courier from india to oman,commercial,Core: country,/oman,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to bahrain,transactional,Core: country,/bahrain,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to bahrain,transactional,Core: country,/bahrain,P2,Medium,low (est.),optimise,
+courier from india to bahrain,commercial,Core: country,/bahrain,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to malaysia,transactional,Core: country,/malaysia,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to malaysia,transactional,Core: country,/malaysia,P2,Medium,low (est.),optimise,
+courier from india to malaysia,commercial,Core: country,/malaysia,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to thailand,transactional,Core: country,/thailand,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to japan,transactional,Core: country,/japan,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to japan,transactional,Core: country,/japan,P2,Medium,low (est.),optimise,
+courier from india to japan,commercial,Core: country,/japan,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to south korea,transactional,Core: country,/south-korea,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to france,transactional,Core: country,/france,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to france,transactional,Core: country,/france,P2,Medium,low (est.),optimise,
+courier from india to france,commercial,Core: country,/france,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to italy,transactional,Core: country,/italy,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to italy,transactional,Core: country,/italy,P2,Medium,low (est.),optimise,
+courier from india to italy,commercial,Core: country,/italy,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+customs rules shipping from india to italy,informational,Core: country (guide),/blog/ship-from-india-to-italy-guide,P2,Low,low (est.),planned-blog,"Guide, not landing page; links up to /italy. Cite official customs sources"
+ship from india to spain,transactional,Core: country,/spain,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to netherlands,transactional,Core: country,/netherlands,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to netherlands,transactional,Core: country,/netherlands,P2,Medium,low (est.),optimise,
+courier from india to netherlands,commercial,Core: country,/netherlands,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to switzerland,transactional,Core: country,/switzerland,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to sweden,transactional,Core: country,/sweden,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to denmark,transactional,Core: country,/denmark,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to norway,transactional,Core: country,/norway,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to ireland,transactional,Core: country,/ireland,P2,Medium,medium (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+shop from india and ship to ireland,transactional,Core: country,/ireland,P2,Medium,low (est.),optimise,
+courier from india to ireland,commercial,Core: country,/ireland,P3,High,medium (est.),optimise,"Courier SERPs favour Shiprocket, DHL, Bombino; consolidation angle differentiates"
+ship from india to sri lanka,transactional,Core: country,/sri-lanka,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to nigeria,transactional,Core: country,/nigeria,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to south africa,transactional,Core: country,/south-africa,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to brazil,transactional,Core: country,/brazil,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to hong kong,transactional,Core: country,/hong-kong,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to philippines,transactional,Core: country,/philippines,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to maldives,transactional,Core: country,/maldives,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to seychelles,transactional,Core: country,/seychelles,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to mauritius,transactional,Core: country,/mauritius,P3,Medium,low (est.),optimise,Country page exists (Phase 1); needs unique per-country content in Phase 4
+ship from india to israel,transactional,Core: country,/blog/ship-from-india-to-israel-guide,P2,Medium,low (est.),owner-blocked,No /israel page yet; confirm Ganges ships to Israel before publishing
+india to israel air shipping,commercial,Core: country,/blog/ship-from-india-to-israel-guide,P2,Medium,low (est.),owner-blocked,From brief; confirm service
+buy from amazon india ship internationally,transactional,Core: marketplace,/shop-india/amazon-india,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+amazon.in international shipping,transactional,Core: marketplace,/shop-india/amazon-india,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+amazon india to usa,transactional,Core: marketplace,/shop-india/amazon-india,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+flipkart international shipping,transactional,Core: marketplace,/shop-india/flipkart,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+order from flipkart from abroad,transactional,Core: marketplace,/shop-india/flipkart,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+myntra international shipping,transactional,Core: marketplace,/shop-india/myntra,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+myntra ship to usa,transactional,Core: marketplace,/shop-india/myntra,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+nykaa international shipping,transactional,Core: marketplace,/shop-india/nykaa,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+buy nykaa products abroad,transactional,Core: marketplace,/shop-india/nykaa,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+meesho international shipping,transactional,Core: marketplace,/shop-india/meesho,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+order from meesho from abroad,transactional,Core: marketplace,/shop-india/meesho,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+ajio international shipping,transactional,Core: marketplace,/shop-india/ajio,P1,Medium,medium (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+shop blinkit from abroad,transactional,Core: marketplace,/shop-india/blinkit,P3,Low,low (est.),owner-blocked,Quick-commerce: only works if the Ganges address is in the app's delivery area; confirm with owner
+blinkit international delivery,transactional,Core: marketplace,/shop-india/blinkit,P3,Low,low (est.),owner-blocked,Quick-commerce: only works if the Ganges address is in the app's delivery area; confirm with owner
+shop zepto from abroad,transactional,Core: marketplace,/shop-india/zepto,P3,Low,low (est.),owner-blocked,Quick-commerce: only works if the Ganges address is in the app's delivery area; confirm with owner
+firstcry international shipping,transactional,Core: marketplace,/shop-india/firstcry,P3,Low,low (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+jiomart international shipping,transactional,Core: marketplace,/shop-india/jiomart,P3,Low,low (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+pepperfry international shipping,transactional,Core: marketplace,/shop-india/pepperfry,P3,Low,low (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+purplle international shipping,transactional,Core: marketplace,/shop-india/purplle,P3,Low,low (est.),planned-page,"Programmatic store page: needs unique store-specific steps (payment, OTP, sizes, return rules) or don't publish"
+sourcing agent india,commercial,Sourcing / B2B,/sourcing,P1,High,medium (est.),optimise,"SERP: IndiaMART, Clutch, Fiverr, Indian Sourcing Agent; few direct service sites"
+sourcing agent in india,commercial,Sourcing / B2B,/sourcing,P1,High,medium (est.),optimise,
+buying agent india,commercial,Sourcing / B2B,/sourcing,P1,Medium,medium (est.),optimise,"Source One, SmallWorld, Vanguard rank in lists"
+buying agent in india for handicrafts,commercial,Sourcing / B2B,/blog/buying-handicrafts-textiles-from-india,P2,Low,low (est.),planned-blog,
+custom manufacturing india,commercial,Sourcing / B2B,/sourcing,P1,High,medium (est.),optimise,
+custom made products from india,commercial,Sourcing / B2B,/sourcing,P2,Medium,low (est.),optimise,
+private label manufacturing india,commercial,Sourcing / B2B,/blog/private-label-manufacturing-india,P2,Medium,medium (est.),planned-blog,
+bulk sourcing from india,commercial,Sourcing / B2B,/sourcing,P1,Medium,low (est.),optimise,
+wholesale from india to usa,commercial,Sourcing / B2B,/blog/sourcing-agent-india-guide,P2,Medium,medium (est.),planned-blog,
+export agent india,commercial,Sourcing / B2B,/sourcing,P2,Medium,low (est.),optimise,
+handicrafts sourcing india,commercial,Sourcing / B2B,/blog/buying-handicrafts-textiles-from-india,P2,Medium,low (est.),planned-blog,Pillar
+textile sourcing india,commercial,Sourcing / B2B,/blog/buying-handicrafts-textiles-from-india,P2,Medium,medium (est.),planned-blog,
+jewellery sourcing india,commercial,Sourcing / B2B,/sourcing,P2,Medium,low (est.),optimise,Category listed on /sourcing
+furniture sourcing india,commercial,Sourcing / B2B,/sourcing,P3,Medium,low (est.),optimise,
+spices sourcing from india,commercial,Sourcing / B2B,/sourcing,P3,Medium,low (est.),optimise,Food imports have destination rules; cite them
+low moq manufacturers india,commercial,Sourcing / B2B,/blog/moq-negotiation-india-suppliers,P1,Medium,low (est.),planned-blog,Indian Sourcing Agent targets this; Ganges: no minimum for most categories
+small quantity sourcing from india,commercial,Sourcing / B2B,/sourcing,P1,Low,low (est.),optimise,FAQ: minimum-order
+how to find a reliable manufacturer in india,informational,Sourcing / B2B,/blog/find-reliable-manufacturer-india,P2,Medium,low (est.),planned-blog,
+quality inspection before shipping india,informational,Sourcing / B2B,/blog/quality-inspection-before-shipping-india,P2,Low,low (est.),planned-blog,
+safe payment to indian suppliers,informational,Sourcing / B2B,/blog/safe-payment-indian-suppliers,P3,Low,low (est.),planned-blog,
+india export scams how to avoid,informational,Sourcing / B2B,/blog/avoid-export-scams-india,P3,Low,low (est.),planned-blog,
+sourcing agent vs indiamart,commercial,Sourcing / B2B,/blog/sourcing-agent-vs-indiamart,P2,Low,low (est.),planned-blog,Factual comparison; IndiaMART is a B2B marketplace (verified)
+sourcing agent india guide,informational,Sourcing / B2B,/blog/sourcing-agent-india-guide,P1,Medium,low (est.),planned-blog,Pillar
+what does a sourcing agent do,informational,Sourcing / B2B,/sourcing,P2,Low,low (est.),live,Answer block (Phase 2)
+sourcing agent fees india,informational,Sourcing / B2B,/blog/sourcing-agent-india-guide,P2,Low,low (est.),owner-blocked,Ganges sourcing fee unconfirmed
+send gifts from india to usa,transactional,Diaspora & gifting,/blog/send-diwali-gifts-from-india,P2,High,medium (est.),planned-blog,"SERP: FNP, IGP, gift shops; Ganges angle = buy from any store, consolidate"
+send diwali gifts from india abroad,transactional,Diaspora & gifting,/blog/send-diwali-gifts-from-india,P2,Medium,medium (est.),planned-blog,Seasonal: publish by Sept
+send rakhi abroad from india,transactional,Diaspora & gifting,/blog/send-rakhi-abroad-from-india,P2,Medium,medium (est.),planned-blog,"Seasonal: publish by June; SERP: Shiprocket, Trackon, FNP"
+festive shipping from india,commercial,Diaspora & gifting,/blog/send-diwali-gifts-from-india,P3,Low,low (est.),planned-blog,
+indian wedding shopping from abroad,commercial,Diaspora & gifting,/blog/indian-wedding-shopping-from-abroad,P2,Low,low (est.),planned-blog,
+buy lehenga from india ship to usa,transactional,Diaspora & gifting,/blog/indian-wedding-shopping-from-abroad,P2,Medium,low (est.),planned-blog,Shoppre has a lehenga post
+indian ethnic wear online international shipping,commercial,Diaspora & gifting,/blog/indian-ethnic-wear-abroad,P2,Medium,medium (est.),planned-blog,
+ship indian groceries abroad,commercial,Diaspora & gifting,/blog/ship-spices-food-from-india-rules,P2,Medium,medium (est.),planned-blog,Food rules vary; cite destination customs
+can i send homemade food from india to usa,informational,Diaspora & gifting,/blog/ship-spices-food-from-india-rules,P2,Low,medium (est.),planned-blog,Cite USDA/CBP; flag for fact-check
+nri shopping from india,commercial,Diaspora & gifting,/blog/proxy-shopping-india-guide,P2,Medium,low (est.),planned-blog,
+send things from india to abroad,commercial,Diaspora & gifting,/blog/shipping-from-india-guide,P2,Medium,medium (est.),planned-blog,Ganges forwards store orders; personal-parcel pickup not confirmed
+send gifts to india from abroad,transactional,Diaspora & gifting,https://haatglobal.com/,P3,High,high (est.),owner-blocked,Opposite direction; only relevant if Haat delivers within India
+shoppre alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P1,Low,low (est.),planned-blog,Honest comparison only; never disparage
+shoppre vs ganges,commercial,Competitor,/blog/ganges-vs-shoppre,P1,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+shoppre review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+shoppre reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+shipindiasey alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P1,Low,low (est.),planned-blog,Honest comparison only; never disparage
+shipindiasey vs ganges,commercial,Competitor,/blog/ganges-vs-shipindiasey,P1,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+shipindiasey review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+shipindiasey reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+indiadel alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P2,Low,low (est.),planned-blog,Honest comparison only; never disparage
+indiadel vs ganges,commercial,Competitor,/blog/best-package-forwarding-services-india,P2,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+indiadel review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+indiadel reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+indianmailbox alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P2,Low,low (est.),planned-blog,Honest comparison only; never disparage
+indianmailbox vs ganges,commercial,Competitor,/blog/best-package-forwarding-services-india,P2,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+indianmailbox review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+indianmailbox reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+forwardbuy alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P3,Low,low (est.),planned-blog,Honest comparison only; never disparage
+forwardbuy vs ganges,commercial,Competitor,/blog/best-package-forwarding-services-india,P3,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+forwardbuy review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+forwardbuy reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+shiprocket x alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P2,Low,low (est.),planned-blog,Honest comparison only; never disparage
+shiprocket x vs ganges,commercial,Competitor,/blog/best-package-forwarding-services-india,P2,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+shiprocket x review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+shiprocket x reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+shipglobal alternative,commercial,Competitor,/blog/best-package-forwarding-services-india,P3,Low,low (est.),planned-blog,Honest comparison only; never disparage
+shipglobal vs ganges,commercial,Competitor,/blog/best-package-forwarding-services-india,P3,Low,low (est.),planned-blog,Feature table from each site's own pages; date-stamp and cite
+shipglobal review,commercial,Competitor,—,P3,Low,low (est.),avoid,Don't target: reviewing a competitor reads as biased. Win via comparison posts + own reviews
+shipglobal reviews and pricing,commercial,Competitor,—,P3,Low,low (est.),avoid,Same as above; we can't state competitor prices reliably
+indiamart alternative for buyers abroad,commercial,Competitor,/blog/sourcing-agent-vs-indiamart,P2,Low,low (est.),planned-blog,
+dhl vs fedex from india,commercial,Competitor,/blog/courier-vs-consolidation,P3,High,medium (est.),planned-blog,Carriers are partners not rivals; position consolidation as the cost lever
+india post international parcel vs courier,informational,Competitor,/blog/courier-vs-consolidation,P3,Medium,medium (est.),planned-blog,
+courier vs consolidation which is cheaper,informational,Competitor,/blog/courier-vs-consolidation,P2,Low,low (est.),planned-blog,
+how is international shipping from india priced,informational,Cost & how-to,/blog/how-international-shipping-from-india-is-priced,P2,Low,low (est.),planned-blog,
+volumetric weight calculation,informational,Cost & how-to,/glossary#volumetric-weight,P2,High,high (est.),live,Glossary term; blog adds worked examples
+volumetric weight explained,informational,Cost & how-to,/blog/volumetric-weight-explained,P2,Medium,medium (est.),planned-blog,
+chargeable weight vs actual weight,informational,Cost & how-to,/glossary#chargeable-weight,P3,Medium,medium (est.),live,
+how to save on international shipping from india,informational,Cost & how-to,/blog/save-with-parcel-consolidation,P2,Medium,medium (est.),planned-blog,No % claim until savings figure confirmed
+what is parcel consolidation,informational,Cost & how-to,/glossary#parcel-consolidation,P2,Medium,medium (est.),live,
+what is a package forwarder,informational,Cost & how-to,/glossary#package-forwarding,P2,Medium,medium (est.),live,
+hs code for indian handicrafts,informational,Cost & how-to,/glossary#hs-code,P3,Medium,low (est.),live,
+can i ship lithium batteries from india,informational,Cost & how-to,/prohibited-items,P3,Low,low (est.),live,
+items prohibited to ship from india,informational,Cost & how-to,/prohibited-items,P2,Medium,medium (est.),live,
+how much does it cost to ship 5 kg from india to usa,informational,Long-tail question,/usa,P2,Low,low (est.),owner-blocked,Needs published Ganges rate card or calculator output
+how long does shipping from india to usa take,informational,Long-tail question,/usa,P2,Low,medium (est.),owner-blocked,Transit days disputed on site (3–5 vs 3–6)
+how much does it cost to ship 5 kg from india to uk,informational,Long-tail question,/uk,P2,Low,low (est.),owner-blocked,Needs published Ganges rate card or calculator output
+how long does shipping from india to uk take,informational,Long-tail question,/uk,P2,Low,medium (est.),owner-blocked,Transit days disputed on site (3–5 vs 3–6)
+how much does it cost to ship 5 kg from india to canada,informational,Long-tail question,/canada,P2,Low,low (est.),owner-blocked,Needs published Ganges rate card or calculator output
+how long does shipping from india to canada take,informational,Long-tail question,/canada,P2,Low,medium (est.),owner-blocked,Transit days disputed on site (3–5 vs 3–6)
+how much does it cost to ship 5 kg from india to australia,informational,Long-tail question,/australia,P2,Low,low (est.),owner-blocked,Needs published Ganges rate card or calculator output
+how long does shipping from india to australia take,informational,Long-tail question,/australia,P2,Low,medium (est.),owner-blocked,Transit days disputed on site (3–5 vs 3–6)
+how much does it cost to ship 5 kg from india to uae,informational,Long-tail question,/uae,P2,Low,low (est.),owner-blocked,Needs published Ganges rate card or calculator output
+how long does shipping from india to uae take,informational,Long-tail question,/uae,P2,Low,medium (est.),owner-blocked,Transit days disputed on site (3–5 vs 3–6)
+can i ship pickles from india to usa,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+can i ship ghee from india to usa,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+can i send spices from india to uk,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+can i ship ayurvedic medicine from india,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+can i ship gold jewellery from india,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+is it legal to export antiques from india,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+customs duty on clothes from india to uk,informational,Long-tail question,/blog/ship-from-india-to-uk-guide,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+customs duty on gifts from india to canada,informational,Long-tail question,/blog/ship-from-india-to-canada-guide,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+australia customs indian food items,informational,Long-tail question,/blog/ship-from-india-to-australia-guide,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+usa de minimis indian packages,informational,Long-tail question,/blog/ship-from-india-to-usa-guide,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+customs duty on indian goods by country,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
+do i pay customs on parcels from india,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),planned-blog,Cite official customs/agri sources; flag for owner fact-check before publishing
