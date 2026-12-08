@@ -104,6 +104,7 @@ export function Footer() {
                         <h2 className="text-white font-serif font-bold text-base sm:text-lg mb-4 sm:mb-6">Company</h2>
                         <ul className="space-y-4">
                             <FooterLink href="/about">About Us</FooterLink>
+                            <FooterLink href="/blog">Blog &amp; Guides</FooterLink>
                             <FooterLink href="/faq">FAQ</FooterLink>
                             <FooterLink href="/glossary">Shipping Glossary</FooterLink>
                             <FooterLink href="/newsroom">Newsroom</FooterLink>

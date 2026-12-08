@@ -229,3 +229,46 @@ export function definedTermSetSchema({
         })),
     };
 }
+
+/** A blog post. Author and publisher are the Ganges organisation (no named authors yet). */
+export function blogPostingSchema({
+    title,
+    description,
+    path,
+    published,
+    updated,
+    image,
+    keywords,
+    section,
+    wordCount,
+}: {
+    title: string;
+    description: string;
+    path: string;
+    published: string;
+    updated: string;
+    image: string;
+    keywords: string[];
+    section: string;
+    wordCount: number;
+}): SchemaNode {
+    const url = abs(path);
+    return {
+        "@type": "BlogPosting",
+        "@id": `${url}#article`,
+        headline: title,
+        description,
+        url,
+        mainEntityOfPage: url,
+        datePublished: published,
+        dateModified: updated,
+        image: `${SITE_URL}${image}`,
+        author: { "@id": ORGANIZATION_ID },
+        publisher: { "@id": ORGANIZATION_ID },
+        isPartOf: { "@id": WEBSITE_ID },
+        keywords: keywords.join(", "),
+        articleSection: section,
+        wordCount,
+        inLanguage: "en",
+    };
+}

@@ -15,6 +15,8 @@ import { SHIPPING_CONTENT_REVIEWED, SHIPPING_FACTS, SHIPPING_STEPS } from "@/con
 import { SOURCING_ASSURANCES, SOURCING_CATEGORIES, SOURCING_PROCESS } from "@/content/sourcing";
 import { COUNTRIES, countryInSentence } from "@/lib/country-data";
 import { CORE_SERVICES } from "@/lib/schema";
+import { getAllPosts } from "@/lib/blog";
+import { SHOP_INDIA_STORES } from "@/content/shop-india/stores";
 import {
     BRAND_DESCRIPTION,
     DASHBOARD_URL,
@@ -94,6 +96,14 @@ export function buildLlmsTxt(): string {
         "## Ship from India to",
         "",
         ...COUNTRIES.map((c) => `- [${c.name}](${abs(`/${c.slug}`)}): Shopping Indian stores and shipping to ${countryInSentence(c)}.`),
+        "",
+        "## Shop Indian stores from abroad",
+        "",
+        ...SHOP_INDIA_STORES.map((st) => `- [${st.name}](${abs(`/shop-india/${st.slug}`)}): How to buy from ${st.domain} and ship it internationally.`),
+        "",
+        "## Guides",
+        "",
+        ...getAllPosts().map((p) => `- [${p.title}](${abs(`/blog/${p.slug}`)}): ${p.description}`),
         "",
         "## Policies",
         "",
@@ -198,6 +208,10 @@ export function buildLlmsFullTxt(): string {
         "## Glossary",
         "",
         ...GLOSSARY.map((t) => `- ${t.term}${t.aka?.length ? ` (also: ${t.aka.join(", ")})` : ""}: ${t.definition}`),
+        "",
+        "## Guides (blog)",
+        "",
+        ...getAllPosts().map((p) => `- ${p.title} (${abs(`/blog/${p.slug}`)}, updated ${p.updated}): ${p.description}`),
         "",
         "## Contact",
         "",

@@ -16,7 +16,7 @@ const NAV_LINKS = [
     { name: "How It Works", href: "/how-it-works" },
     { name: "Sourcing", href: "/sourcing" },
     { name: "About Us", href: "/about" },
-    { name: "Newsroom", href: "/newsroom" },
+    { name: "Blog", href: "/blog" },
 ];
 
 export function Header() {
