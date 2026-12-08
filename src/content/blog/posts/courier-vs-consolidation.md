@@ -85,6 +85,45 @@ India Post's international parcel services are often the cheapest per parcel for
 4. **Insure the consolidated box** if it contains anything valuable. With Ganges, insurance is INR 120 per INR 6,000 of insured value.
 5. **Check your duty threshold.** One bigger parcel can cross a value threshold that several small ones wouldn't. Our [customs guide](/blog/customs-duties-indian-goods-by-country) lists them by country.
 
+## How long should you wait to consolidate?
+
+Consolidation trades a little time for a lot of money. A simple rule:
+
+- **Waiting for one more order** that's already on its way: usually worth it.
+- **Waiting for orders you haven't placed yet:** set a shopping deadline and stick to it.
+- **Something urgent in the cart:** ship that item alone and consolidate the rest.
+
+With Ganges, each parcel is stored free for **20 days** after it arrives, so you have a comfortable window to finish shopping without paying storage.
+
+## Consolidation and customs duty
+
+Consolidating changes how duty works, in both directions:
+
+| Effect | When it helps | When it hurts |
+|---|---|---|
+| One clearance fee instead of several | Always | Never |
+| One declaration with all items listed | Clearer, faster clearance | Mixed goods need careful item-by-item descriptions |
+| Total value crosses a threshold | | A consolidated parcel over £135 (UK), AED 1,000 (UAE) or A$1,000 (Australia) is treated differently from smaller ones |
+| Flat per-category duty (EU, from July 2026) | Many items of one type count as one category | Many different product types each add €3 |
+
+Never split shipments artificially to stay under a threshold; several customs authorities treat that as evasion. But it is sensible to **plan genuinely separate shipments**, such as gifts for different people or orders weeks apart, so they travel separately.
+
+## Packing tips that make consolidation work
+
+- **Ask for a repack**, so store boxes, shoe boxes and air pillows come out.
+- **Keep fragile items in the middle**, cushioned by soft goods such as clothes and textiles.
+- **Seal liquids twice**: pickles, oils and cosmetics in zip bags, then padded.
+- **Keep original retail packaging** only for items you'll gift or resell.
+- **Photograph the contents** before the box is sealed. Ganges can photograph items on request, which helps with any claim.
+
+## A decision checklist
+
+- [ ] Do I have **two or more orders** heading to the same address? → Consolidate.
+- [ ] Is one item **urgent**? → Ship it separately.
+- [ ] Is anything **bulky but light**? → Ask about repacking or compression first.
+- [ ] Will the combined value cross my country's **duty threshold**? → Check the [customs guide](/blog/customs-duties-indian-goods-by-country).
+- [ ] Is everything **allowed**? → Check the [prohibited items list](/prohibited-items).
+
 ## The verdict
 
 For shoppers abroad buying from more than one Indian store, **consolidation wins** on cost, convenience and paperwork. Use a direct courier when speed matters more than price, or when you're sending something you already have in India.

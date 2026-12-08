@@ -14,6 +14,8 @@ faq:
     a: "Couriers clear goods through CBSA on your behalf and charge for it. The fee is separate from duty and tax. Consolidating several orders into one shipment means you pay one brokerage fee instead of several."
   - q: "Can I send Indian sweets and spices to Canada?"
     a: "Commercially packaged spices, tea and many snacks are generally allowed in reasonable personal quantities. Meat products, many dairy items, fresh fruit and vegetables and seeds are restricted by the CFIA. Check its import reference system for the specific product."
+  - q: "Can I avoid brokerage fees on parcels from India?"
+    a: "Not entirely if duty or tax is due, but you can reduce how often you pay them. Consolidating several orders into one shipment means one clearance and one brokerage fee instead of one per parcel. Postal services may charge a different, often smaller, handling fee."
 sources:
   - label: "CBSA: Importing casual goods by courier"
     url: "https://www.cbsa-asfc.gc.ca/import/courier/lvs-efv/prsn-eng.html"
@@ -89,6 +91,40 @@ Also check the [Ganges prohibited items list](/prohibited-items).
 3. **Declare clothing accurately** by fibre and type ("women's cotton kurta"), so the correct duty is applied first time.
 4. **Plan winter deliveries.** Weather can slow last-mile delivery in December and January.
 5. **Insure valuable consolidated boxes.** With Ganges, INR 120 per INR 6,000 of insured value.
+
+## Step by step: your first order from India to Canada
+
+1. **Get your Indian address** from Ganges, including the locker number.
+2. **Shop several stores** and pay online. Keep order confirmations as proof of value.
+3. **Let orders collect** at the warehouse (free storage for 20 days).
+4. **Consolidate and repack** into one parcel. In Canada this matters more than anywhere, because each shipment attracts its own brokerage fee.
+5. **Declare each item** by type and material, with its real value.
+6. **Pay duty, tax and brokerage** when the courier asks, usually before delivery.
+7. **Check and photograph** the parcel on arrival.
+
+## Worked example: what a parcel from India costs at the Canadian border
+
+Canada's federal GST is **5%**. Provinces either add PST separately or use a single harmonized sales tax (HST). As an illustration of the **structure** (rates vary by product and province):
+
+| Line | How it's calculated |
+|---|---|
+| Value for duty | The goods' value, converted to CAD |
+| Customs duty | Value × the rate for each product's tariff item (many clothes carry duty; many books are duty-free) |
+| GST or HST | Applied to the value **plus** duty |
+| PST (some provinces) | Collected according to provincial rules |
+| Brokerage fee | Charged by the courier for clearing the parcel |
+
+Above CAD 20 there's no low-value relief for goods from India, so even a small parcel can attract tax and a brokerage fee. Combining three small orders into one parcel means one brokerage fee instead of three.
+
+## Common reasons parcels from India get held in Canada
+
+- **Food, plant or animal products** that need CFIA review
+- **Wood or natural-material handicrafts** that look untreated
+- **Health products** in larger-than-personal quantities
+- **Unpaid brokerage or tax invoices**
+- **Vague descriptions** that need clarification
+
+Clear, specific declarations and leaving out restricted items solve most of these.
 
 ## Checklist: shipping from India to Canada
 

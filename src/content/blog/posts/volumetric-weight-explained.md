@@ -14,6 +14,8 @@ faq:
     a: "Aircraft fill up by space as well as weight. A large, light box uses capacity that could carry heavier paying cargo, so carriers price by the space a parcel occupies whenever that exceeds its real weight."
   - q: "How can I reduce volumetric weight?"
     a: "Use the smallest box that protects the items, remove the original retail packaging where it's safe to, combine items into one well-packed box rather than several, and avoid shipping bulky, light items like pillows unless they can be compressed."
+  - q: "Is volumetric weight the same for all carriers?"
+    a: "The principle is the same, but the divisor can differ: 5,000 is common for express services, while some services use 6,000, which gives a lower volumetric weight for the same box. Check the divisor your carrier or forwarder uses."
 sources:
   - label: "Ganges Refund & Cancellation Policy (charging basis)"
     url: "https://www.ganges.world/refund"
@@ -88,6 +90,42 @@ An aircraft hold fills up by **space** before it fills up by weight. If carriers
 5. **Avoid shipping bulk you can buy locally.** If an item is mostly air, compare the shipping cost with buying a similar item at home.
 
 Ganges consolidates parcels from different stores into one shipment and repacks to cut wasted space, and charges on the greater of actual and volumetric weight. Ask for a repack when you request consolidation.
+
+## Volumetric weight in inches and pounds
+
+If your carrier works in imperial units, the formula is the same idea with a different divisor:
+
+> **Volumetric weight (lb) = Length (in) × Width (in) × Height (in) ÷ divisor**
+
+A common divisor for express services is **139**, which corresponds to the 5,000 cm³/kg standard. Always check which unit and divisor your carrier uses, because mixing them gives nonsense results.
+
+## How rounding affects your bill
+
+Carriers usually **round up**:
+
+- **Dimensions** to the next whole centimetre (or inch)
+- **Chargeable weight** to the next price step, often the next 0.5 kg
+
+So a box that works out at 2.04 kg may be billed as 2.5 kg. When you're close to a step, trimming a centimetre from one side of the box can drop the parcel into the lower band.
+
+## Common volumetric traps when shopping from India
+
+| Item | Why it's expensive to ship | What to do |
+|---|---|---|
+| Shoes in their boxes | Shoe boxes are mostly air | Ship shoes without boxes unless you need them |
+| Pressure cookers and kadhais | Round shapes waste box space | Nest smaller items inside them |
+| Lampshades and baskets | Rigid, hollow shapes | Consider whether they can be flat-packed |
+| Cushions and quilts | Light but large | Ship covers only, or ask about compression |
+| Boxed toys | Retail packaging is oversized | Remove outer packaging if the toy isn't a gift |
+| Gift hampers | Decorative boxes and filler | Ship contents, pack the hamper locally |
+
+## Does volumetric weight apply to every service?
+
+Most **express couriers** and many **economy services** apply volumetric pricing. Some postal services price small parcels mainly by actual weight within strict size limits. Whichever service you use, the principle holds: **smaller boxes are cheaper to ship**, and one well-packed box beats several half-empty ones.
+
+## Try it yourself
+
+Before you buy something bulky from India, measure a similar item at home (or check the product dimensions), add a few centimetres for packaging, and run the formula. If the volumetric weight is far higher than the actual weight, compare the total landed cost with buying locally.
 
 ## Quick checklist
 

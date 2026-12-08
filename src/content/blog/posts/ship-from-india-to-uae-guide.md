@@ -14,6 +14,8 @@ faq:
     a: "The UAE's VAT rate is 5%. Sources disagree on whether it's charged on shipments under the AED 1,000 duty threshold, and some carriers apply it to all non-document shipments. Ask your carrier before shipping."
   - q: "Can I send medicines from India to the UAE?"
     a: "Only with care. The UAE strictly controls medicines, and some common in India are controlled substances there. Prescription medicines need a prescription and may need prior approval from the health authority. Check before sending any medicine."
+  - q: "Do I need a UAE phone number to receive a parcel from India?"
+    a: "In practice, yes. Most UAE addresses have no postcode, so couriers call or message to confirm the location and time, and to send any payment request for duty or VAT. Make sure the number on your Ganges delivery details is reachable."
 sources:
   - label: "Dubai Customs notice CN16/2026"
     url: "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Notices/CN16_2026.pdf"
@@ -80,6 +82,53 @@ Commercially packaged Indian food (spices, snacks, sweets, pickles, tea) general
 3. **Consolidate.** One shipment means one clearance, and one VAT assessment if it applies.
 4. **Use the 20 days of free storage** to gather orders from several stores.
 5. **Plan around Ramadan and Eid**, when demand and transit volumes rise.
+
+## Step by step: your first order from India to the UAE
+
+1. **Get your Indian address** from Ganges and save it with your locker number.
+2. **Check medicines and supplements** against UAE rules before buying anything health-related.
+3. **Shop and pay online.** Keep the order confirmations.
+4. **Let orders collect** at the warehouse (free storage for 20 days).
+5. **Consolidate and repack** into one parcel.
+6. **Declare each item** specifically, with real values.
+7. **Pay VAT or duty** if the carrier requests it.
+8. **Check on arrival** and photograph any damage.
+
+## Worked example: duty and VAT in the UAE
+
+| Parcel | Customs duty | VAT (5%) |
+|---|---|---|
+| Clothes and books worth AED 600 | None (under AED 1,000) | May apply; depends on the carrier's practice |
+| Clothes and décor worth AED 1,800 | Generally 5% of the CIF value | 5% on the value including duty |
+| Electronic cigarettes (any value) | No duty exemption | Restrictions apply |
+
+Above AED 1,000 the calculation is **duty on the CIF value** (goods plus shipping plus insurance), then **VAT on the value plus duty**. That's why consolidating doesn't always reduce tax: one parcel over AED 1,000 is dutiable where two parcels under it might not be. But splitting shipments artificially to avoid duty isn't permitted, so declare what you're actually sending.
+
+## Common reasons parcels from India are held in the UAE
+
+- **Medicines**, including some sold over the counter in India
+- **Poppy seeds** in spice mixes or food
+- **Vague declarations** on mixed parcels
+- **Publications or media** needing content review
+- **Unpaid duty or VAT**
+
+## Getting your delivery address right in the UAE
+
+The UAE doesn't use postcodes for most addresses, so couriers rely on detail and phone contact:
+
+- **A reachable UAE mobile number** is essential. Couriers call or message to confirm the location and time.
+- **Building name, flat or villa number, street and area** (e.g. "Al Barsha 1"), plus a nearby landmark.
+- **Makani number** (Dubai) or a map pin, if you have one, helps drivers find you.
+- **Office deliveries:** include the company name, floor and reception hours.
+
+## Choosing a service for the UAE
+
+| Option | Good for | Watch for |
+|---|---|---|
+| Express courier | Fast, tracked, door delivery; smooth duty and VAT collection | Higher cost |
+| Postal/economy service | Low-value, non-urgent parcels | Slower; may need collection |
+
+With a large Indian community and frequent flights, the UAE is one of the best-connected destinations from India.
 
 ## Checklist: shipping from India to the UAE
 

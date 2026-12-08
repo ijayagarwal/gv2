@@ -14,6 +14,10 @@ faq:
     a: "Use the supplier's existing materials or designs, reduce the number of colours and sizes, accept a higher unit price for a small first run, combine your order with a sourcing agent's other orders, or choose artisan workshops rather than large factories."
   - q: "Is it normal to negotiate prices with Indian suppliers?"
     a: "Yes. Negotiation is expected, but it works best on the whole package (quantity, payment terms, timeline and packaging) rather than squeezing the unit price alone. A fair price keeps quality consistent; pushing too hard can lead to cheaper materials."
+  - q: "What is a typical MOQ for custom clothing in India?"
+    a: "It varies widely. Using a maker's existing fabric, small units may accept low quantities per style; custom-dyed or custom-printed fabric usually needs larger runs per colour because of dye lots and print set-up. Ask each supplier for their MOQ per style, per colour and per size."
+  - q: "Should I negotiate in rupees or my own currency?"
+    a: "Either works. Quoting in rupees often gets you the local price and avoids the supplier building a currency buffer into the quote, but you take the exchange-rate risk. Quoting in USD, EUR or GBP fixes your cost. Agree the currency on the purchase order."
 sources: []
 factCheck: []
 ---
@@ -78,6 +82,56 @@ Avoid 100% advance to new suppliers. See [paying Indian suppliers safely](/blog/
 ## Timelines and seasons
 
 Factor in Indian festivals: around **Diwali** many workshops close for a week or more, and **wedding season** strains textile and jewellery capacity. Plan production outside those peaks or add buffer.
+
+## Sample negotiation scripts
+
+Clear, polite and specific works best. Some examples you can adapt:
+
+**Asking for a lower MOQ**
+
+> "We're a small brand launching this design. Your MOQ is 500; could you do 200 in two colours at a higher unit price for the first order? If it sells, we expect to reorder 500+ per quarter."
+
+**Asking for better payment terms**
+
+> "We'd like to work long-term. Could we do 30% deposit with the order and 70% after a passed pre-shipment inspection?"
+
+**Asking for a price break at volume**
+
+> "What would the unit price be at 300, 500 and 1,000 units, with the same specification and packaging?"
+
+**Asking to credit sample costs**
+
+> "If we place the production order within 30 days, can the sample charge be credited against it?"
+
+## What suppliers value besides price
+
+| What you offer | Why it matters to the supplier |
+|---|---|
+| Clear specifications | Fewer mistakes, less rework |
+| Realistic timelines | Easier planning, no overtime |
+| Prompt payments | Cash flow for materials and wages |
+| Repeat orders | Predictable work |
+| Off-season orders | Fills capacity when it's quiet |
+| Honest feedback | Helps them improve |
+
+Offering these often gets you better terms than hard bargaining on price alone.
+
+## When to walk away
+
+- The supplier agrees to an **unrealistically low price** without changing anything else; quality will likely suffer.
+- They **won't put terms in writing**.
+- They demand **100% advance** for a first order with no flexibility.
+- Their **samples don't match** the specification after several rounds.
+
+There are many capable makers in India; it's better to keep looking than to force a poor fit.
+
+## MOQs for packaging and labels
+
+Don't forget that **packaging** has its own minimums. Printed boxes, woven labels and custom tags often have MOQs separate from (and sometimes larger than) the product. Ways around it:
+
+- Use **stock boxes** with a printed sticker or sleeve
+- Use **printed labels** instead of woven ones at first
+- **Share designs** across products so one label or box order covers several items
 
 ## Get it in writing
 

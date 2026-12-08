@@ -14,6 +14,8 @@ faq:
     a: "If the carrier can't clear a parcel electronically, usually because the invoice or description is missing or unclear, it's sent to your local customs office (Zollamt) and you collect it there with proof of value. Clear descriptions and an invoice in the parcel avoid this."
   - q: "Can I send Indian sweets and ghee to Germany?"
     a: "Not as personal imports from outside the EU if they contain meat or milk. EU rules ban personal imports of meat and dairy products, including ghee, paneer and most milk sweets, from non-EU countries. Packaged spices, tea and vegetarian snacks are generally fine."
+  - q: "What is IOSS and does it affect parcels from India?"
+    a: "IOSS is the EU's scheme for sellers to collect VAT at checkout on low-value goods. If an Indian seller is registered and charged you VAT, the parcel clears without VAT on import. Most small Indian sellers aren't registered, so VAT is usually collected on import."
 sources:
   - label: "European Commission: temporary €3 flat duty on low-value imports"
     url: "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
@@ -98,6 +100,36 @@ See the [Ganges prohibited items list](/prohibited-items).
 3. **Include invoices** to avoid the Zollamt.
 4. **Skip the dairy sweets.** They will be destroyed at the border.
 5. **Consolidate** within the 20-day free-storage window.
+
+## Step by step: your first order from India to Germany
+
+1. **Get your Indian address** from Ganges and save it with your locker number.
+2. **Shop and pay online.** Keep invoices and order confirmations.
+3. **Let orders collect** at the warehouse (free storage for 20 days).
+4. **Consolidate and repack** into one parcel.
+5. **Make sure an invoice or detailed declaration** travels with the parcel.
+6. **Pay import VAT and the €3 duty** when the carrier asks (usually online, or on delivery).
+7. **If you get a Zollamt notice**, take the invoice and proof of payment to the customs office.
+8. **Check the parcel on arrival.**
+
+## Worked examples: VAT and the €3 duty in Germany
+
+| Parcel | Customs duty | Import VAT |
+|---|---|---|
+| 4 cotton kurtas, €100 total | €3 (one category) | 19% |
+| 2 kurtas + 3 books, €120 total | €6 (two categories) | 19% on clothes, 7% on books |
+| A silk lehenga, €400 | Normal EU duty for the garment | 19% on value plus duty and shipping |
+
+Import VAT is calculated on the **value including shipping and duty**, so the total is slightly more than the headline percentage of the item price. Carriers usually add a small clearance fee.
+
+## Why parcels from India end up at the Zollamt
+
+- **No invoice or customs declaration** attached
+- **Unclear descriptions** that prevent electronic clearance
+- **Goods needing checks** (medicines, food, plants, branded items)
+- **Values that look too low** for the goods described
+
+Bring the online order confirmation, the payment receipt and ID. The officer assesses VAT and duty on the spot.
 
 ## Checklist: shipping from India to Germany
 

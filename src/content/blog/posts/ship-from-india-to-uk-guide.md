@@ -14,6 +14,8 @@ faq:
     a: "Generally not as a personal import. Great Britain bans personal imports of meat and most dairy products from outside the EU, and that includes milk products such as ghee and paneer. Packaged, shelf-stable vegetarian foods such as spices, tea and snacks are usually fine."
   - q: "Is customs duty on Indian clothes high in the UK?"
     a: "Clothing under £135 pays no customs duty today, only VAT. Above £135 the duty rate depends on the garment, and India-specific preferential rates may apply under UK trade arrangements. Check the UK Trade Tariff for the exact commodity code."
+  - q: "How do I pay VAT on a parcel from India?"
+    a: "If VAT wasn't charged when you bought, the carrier will usually send a card, text or email asking you to pay VAT (and duty over £135) plus a handling fee, often online. The parcel is delivered once it's paid."
 sources:
   - label: "GOV.UK: Tax and customs for goods sent from abroad"
     url: "https://www.gov.uk/goods-sent-from-abroad"
@@ -94,6 +96,37 @@ See the full [Ganges prohibited items list](/prohibited-items).
 3. **Leave the dairy sweets.** Mithai made with khoya or milk is a common seizure.
 4. **Order early for Diwali, Eid and wedding season.** Customs queues lengthen in Q4.
 5. **Keep receipts** from Indian stores to prove value.
+
+## Step by step: your first order from India to the UK
+
+1. **Get your Indian address** from Ganges and save it, with your locker number, on each store.
+2. **Shop and pay online.** Keep the order confirmations; they're your proof of value.
+3. **Let orders collect** at the warehouse; storage is free for 20 days.
+4. **Ask for photos** of outfits and fragile items before shipping.
+5. **Consolidate and repack** into one parcel.
+6. **Declare each item** specifically, with its real value. Leave out meat and dairy entirely.
+7. **Pay VAT (and duty over £135)** when the carrier sends a payment request. Parcels aren't delivered until it's paid.
+8. **Check the parcel on arrival** and photograph any damage before unpacking fully.
+
+## Worked examples: what you'll pay in the UK
+
+UK import VAT is **20%** on most goods. Books and children's clothing are zero-rated.
+
+| Parcel | Customs duty | Import VAT | Plus |
+|---|---|---|---|
+| Three kurtas worth £90 in total | None (under £135) | 20% of the value | Carrier handling fee, if VAT is collected on delivery |
+| Books worth £60 | None | 0% (books are zero-rated) | Usually no fee if nothing is due |
+| A lehenga worth £300 | Duty at the rate for the garment's commodity code | 20% of value + shipping + duty | Carrier handling fee |
+
+VAT on parcels above £135 is calculated on the **value plus shipping, insurance and duty**, so the total is a little higher than 20% of the item price. Check exact duty rates by commodity code in the UK Trade Tariff.
+
+## Why UK parcels from India get delayed
+
+- **A "fee to pay" card from the carrier.** VAT or duty is due; pay online to release the parcel.
+- **Food controls.** Meat or dairy will be seized and destroyed.
+- **Missing or vague invoices** on higher-value parcels.
+- **Restricted cosmetics or medicines** flagged by Border Force.
+- **Peak season.** The weeks before Diwali and Christmas are the busiest for UK customs and carriers.
 
 ## Checklist: shipping from India to the UK
 

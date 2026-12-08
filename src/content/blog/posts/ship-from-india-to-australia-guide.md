@@ -14,6 +14,10 @@ faq:
     a: "Many commercially packaged and labelled foods are allowed but must be declared, and some ingredients are restricted. Fresh produce, seeds, meat, many dairy products and some herbs aren't allowed without a permit. Check the specific item in the government's BICON database before sending."
   - q: "What happens if a parcel contains undeclared food?"
     a: "Biosecurity officers can inspect, treat, return or destroy goods that don't meet import conditions, and charges can apply. Declaring food accurately on the customs paperwork is essential; it is not a reason for automatic rejection."
+  - q: "Can I send Indian handicrafts made of wood to Australia?"
+    a: "Finished, treated and varnished wooden items usually clear, but anything with bark, raw timber, cane, straw or seeds may be inspected, treated or refused. Declare natural materials on the paperwork and check BICON for the specific item."
+  - q: "How do I pay duty and GST on a consignment over A$1,000?"
+    a: "Consignments over A$1,000 need a formal import declaration. Couriers usually lodge it for you and collect duty, GST and charges before delivery. You'll be contacted with the amount due."
 sources:
   - label: "ATO: GST on low-value imported goods"
     url: "https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-on-imported-goods-and-services/gst-on-low-value-imported-goods"
@@ -91,6 +95,40 @@ See the full [Ganges prohibited items list](/prohibited-items).
 3. **Consolidate.** Fewer parcels means fewer inspections and fewer chances of delay.
 4. **Mind the A$1,000 line.** Above it you pay duty, GST and processing charges at the border.
 5. **Allow extra time in peak season** (Diwali, Christmas) when biosecurity inspection queues grow.
+
+## Step by step: your first order from India to Australia
+
+1. **Get your Indian address** from Ganges and save it with your locker number.
+2. **Check each edible or natural item in BICON** before you buy it, not after.
+3. **Shop and pay online.** Keep order confirmations.
+4. **Let orders collect** at the warehouse (free storage for 20 days).
+5. **Consolidate and repack.** Ask for food to stay in its original labelled packaging.
+6. **Declare every food, plant, animal or natural-material item** on the customs paperwork.
+7. **Pay any charges** if your consignment is over A$1,000 or needs biosecurity treatment.
+8. **Check on arrival** and photograph any damage.
+
+## Worked example: when Australian GST and duty apply
+
+Australia's GST is **10%**.
+
+| Consignment | At the border | Notes |
+|---|---|---|
+| Clothes worth A$300 from a small Indian seller | No duty or GST collected | The A$1,000 low-value threshold applies |
+| Clothes worth A$300 from a GST-registered marketplace | GST charged at checkout | The seller collects it, not customs |
+| Furniture and textiles worth A$1,500 | Duty (if applicable) + 10% GST + import processing charge | You must clear the goods as the importer |
+| Spices worth A$50 | Biosecurity rules apply even though no tax is due | Declare them and check BICON |
+
+The key point for Australia: **tax is rarely the problem for small parcels; biosecurity is**.
+
+## Why parcels from India get held in Australia
+
+- **Undeclared food.** This is the biggest cause of delays and penalties.
+- **Seeds and whole spices** that could germinate.
+- **Handicrafts with bark, cane, straw, seeds or feathers.**
+- **Herbal remedies** with animal or plant parts.
+- **Consignments over A$1,000** waiting for the importer to arrange clearance.
+
+Declare honestly, avoid raw natural materials, and check BICON for anything edible.
 
 ## Checklist: shipping from India to Australia
 

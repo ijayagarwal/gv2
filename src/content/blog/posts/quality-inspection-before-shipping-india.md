@@ -14,6 +14,10 @@ faq:
     a: "AQL (Acceptance Quality Limit) is a statistical sampling method, based on ISO 2859-1, that tells the inspector how many units to check from a batch and how many defects are acceptable. Buyers set different AQL levels for critical, major and minor defects."
   - q: "Who should do the inspection: the supplier, an agent or a third party?"
     a: "Not only the supplier. A sourcing agent or an independent inspection company gives you an unbiased check. For high-value or regulated products, a recognised third-party inspection or testing firm may also be required by your buyers or by law."
+  - q: "When should I book a pre-shipment inspection?"
+    a: "When production is finished and at least 80% of the order is packed, so the inspector can sample from finished cartons. Book a few days ahead and agree the date with the supplier, so goods aren't shipped before the inspection happens."
+  - q: "What if my order fails inspection?"
+    a: "Don't pay the balance yet. Agree with the supplier whether defective units will be sorted out, reworked or remade, then book a re-inspection. Recurring failures are a sign to reconsider the supplier."
 sources: []
 factCheck: []
 ---
@@ -66,6 +70,42 @@ If defects exceed the limit, the batch fails: the supplier sorts, reworks or rem
 | Jewellery | Stone setting, plating, clasps, weight, hallmark where applicable |
 | Packaged food and spices | Seal integrity, labels, batch and expiry dates |
 | Electrical items | Function test, safety marking, plug type and voltage for your market |
+
+## A sample inspection checklist for apparel
+
+| Area | Check |
+|---|---|
+| Fabric | Colour vs golden sample, GSM, hand feel, no holes or stains |
+| Measurements | Each size against the size chart, within agreed tolerance |
+| Workmanship | Even stitching, no loose threads, secure buttons and zips, aligned prints |
+| Labels | Brand label, size label, fibre and care label, country of origin |
+| Function | Zips run smoothly, buttons fasten, elastic recovers |
+| Packing | Folding method, polybag, hang tag, quantity per carton |
+| Cartons | Size, marks, weight, strength, carton count matches packing list |
+
+Adapt the same structure to any product: **materials, measurements, workmanship, labels, function, packing, cartons**.
+
+## Common defects in Indian-made goods, and how to prevent them
+
+| Defect | Typical cause | Prevention |
+|---|---|---|
+| Colour variation between batches | Different dye lots | Approve a lab dip; ask for one dye lot per order |
+| Shrinkage after washing | Fabric not pre-shrunk | Specify pre-washed fabric; test a sample |
+| Print misalignment (block prints) | Manual registration | Agree tolerances; inspect during production |
+| Wood cracking abroad | High moisture content | Specify kiln-dried wood; check moisture at inspection |
+| Tarnished brass | Lacquer missing or damaged | Specify the lacquer; pack with anti-tarnish material |
+| Breakage in transit | Weak cartons or packing | Carton drop test; double-walled cartons |
+
+## How much does inspection cost, and is it worth it?
+
+Inspection has a cost, whether a third-party fee or your agent's time, but compare it with the cost of a failed order: rework abroad, discounting, returns, lost customers or a whole shipment written off. For any order you couldn't afford to lose, inspection is worth it.
+
+## After the inspection
+
+- **Share the report** with the supplier and agree corrective actions in writing.
+- **Update your specification** if the inspection revealed something you hadn't defined.
+- **Track defect rates** across orders; a supplier whose numbers improve is worth keeping.
+- **Inspect again** for repeat orders. Quality can drift over time, especially when a supplier is busy.
 
 ## Build an inspection checklist
 

@@ -14,6 +14,10 @@ faq:
     a: "You pay the agent a fee or commission, so the visible cost is higher. But agents often negotiate local prices, prevent costly quality failures and consolidate shipments, so the total landed cost and risk can be lower, especially for small or first orders."
   - q: "When is buying directly on a B2B marketplace the better choice?"
     a: "When you know the product well, the supplier is verified and experienced in exporting, the order is a standard catalogue item, and you can arrange your own inspection and shipping, or have someone in India who can."
+  - q: "Can a sourcing agent work with suppliers I found on IndiaMART?"
+    a: "Yes. Many buyers use a marketplace to find candidates, then ask an agent to verify those suppliers, manage samples, inspect production and handle shipping. That combines the marketplace's reach with on-the-ground checks."
+  - q: "Do sourcing agents only handle large orders?"
+    a: "No. Some focus on container loads, but others, including Ganges, handle small batches. Ganges has no minimum order for most categories, from a single custom piece to a full container."
 sources:
   - label: "IndiaMART"
     url: "https://www.indiamart.com/"
@@ -83,6 +87,46 @@ Many buyers combine both:
 1. Use a marketplace for **price discovery** and to find candidate suppliers.
 2. Ask an agent to **verify, sample and inspect** the shortlist.
 3. Go direct for **repeat orders** once a supplier is proven, keeping [pre-shipment inspection](/blog/quality-inspection-before-shipping-india).
+
+## Buying on a B2B marketplace safely
+
+If you go direct on IndiaMART, TradeIndia or similar platforms:
+
+1. **Post a detailed requirement** (specification, quantity, target price, destination) to filter out poor matches.
+2. **Shortlist suppliers** whose listings show your exact product type, not just the category.
+3. **Check verification badges**, then do your own checks: the GSTIN on the GST portal, the company name, the address.
+4. **Ask for a live factory video** and export references.
+5. **Order paid samples** from two or three suppliers and compare them.
+6. **Agree written terms**: specification, price, Incoterm, payment milestones, inspection.
+7. **Arrange inspection** before paying the balance, through an agent or a third-party firm.
+8. **Arrange freight and export** with the supplier or your own freight forwarder.
+
+## Questions to ask any sourcing agent
+
+- **How are you paid?** Commission, fixed fee or retainer? Do you take commission from suppliers too?
+- **Will I see supplier invoices?**
+- **How do you choose suppliers** for my category?
+- **What do your inspection reports include?** Photos, measurements, AQL?
+- **Who handles export documents** and shipping?
+- **What happens if the goods fail inspection?**
+- **Can I start with a small trial order?**
+
+Clear answers to these are a good sign. Vague ones are a warning.
+
+## A worked scenario
+
+**Scenario:** a boutique in Canada wants 150 block-printed cotton dresses in three prints, with its own labels.
+
+| Step | Going direct on a marketplace | Using a sourcing agent |
+|---|---|---|
+| Find makers | Post a requirement, sort responses, vet suppliers yourself | Agent shortlists printers and tailoring units |
+| Samples | Coordinate with each supplier separately | Agent gets samples made and checks them |
+| Labels | Find a label maker, coordinate delivery to the tailor | Agent arranges labels with production |
+| Production | Follow up by phone or WhatsApp across time zones | Agent follows up locally |
+| Inspection | Hire a third party or trust the supplier | Agent inspects every batch with photos |
+| Shipping | Arrange export and freight yourself | Agent consolidates and ships |
+
+Going direct can work, but it takes more time, more coordination and more risk for a buyer abroad, especially on a first custom order.
 
 ## How Ganges works as your sourcing agent
 

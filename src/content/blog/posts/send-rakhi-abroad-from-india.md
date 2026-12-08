@@ -14,6 +14,12 @@ faq:
     a: "Send dry, sealed, commercially packed sweets or dry fruits rather than milk sweets. Milk-based mithai counts as dairy, which the UK and EU ban as personal imports and other countries restrict. Chocolates in sealed packs are a common, safe alternative."
   - q: "Do I need to declare a Rakhi for customs?"
     a: "Yes. Every international parcel needs a customs declaration. Describe items specifically, for example 'Rakhi thread with beads (2), sealed dry fruit box 250 g', and declare their real value. Clear descriptions help parcels clear quickly."
+  - q: "Can I send a Rakhi by post from India?"
+    a: "Yes. India Post's international services are an inexpensive option for a light Rakhi envelope or small packet, though tracking and speed vary. For gifts or tight deadlines, an express service with tracking is more reliable."
+  - q: "What should I write on the customs form for a Rakhi?"
+    a: "Describe each item and its value, for example 'Decorative thread bracelet (Rakhi) x2' and 'Sealed chocolate bar 100 g'. Avoid vague words like 'gift' or 'misc'. Accurate descriptions help the parcel clear first time."
+  - q: "Can I send a Rakhi to someone in India from abroad?"
+    a: "Yes. If you're abroad and your brother is in India, order a rakhi from an Indian online store for direct delivery to his Indian address. No international shipping is needed."
 sources:
   - label: "GOV.UK: Bringing food into Great Britain"
     url: "https://www.gov.uk/bringing-food-into-great-britain"
@@ -85,6 +91,41 @@ Light, flat gifts cost little to ship and survive transit:
 - Personalised mugs or photo frames, well padded
 
 Bulky gifts like cushions and big toys get expensive because of [volumetric weight](/blog/volumetric-weight-explained).
+
+## Rakhi gift ideas that travel well
+
+| For | Ideas |
+|---|---|
+| Brothers | Kurta, wallet, watch (declared and insured), personalised keychain, Indian-language book |
+| Sisters-in-law | Dupatta, bangles (packed securely), clutch |
+| Nieces and nephews | Kids' kurta sets, comics, small toys without batteries |
+| The whole family | Sealed dry fruit box, tea sampler, framed family photo |
+
+Keep it **light and flat**: soft goods and small accessories ship far more cheaply than boxed gifts, thanks to [volumetric weight](/blog/volumetric-weight-explained).
+
+## Sending Rakhi from abroad to India, or between two countries
+
+Raksha Bandhan connects siblings everywhere, not only from India outward:
+
+- **Sister abroad, brother abroad in another country:** order rakhis and gifts from Indian stores to a forwarder's Indian address, then have them shipped to your brother's country.
+- **Sister abroad, brother in India:** order from an Indian store and deliver directly to his Indian address; no international shipping is needed.
+- **Sister in India, brother abroad:** courier from home, or order online to a forwarder and ship consolidated.
+
+## Packing a rakhi so it arrives looking good
+
+- **Put rakhis in a small rigid box or card sleeve** so beads and charms aren't crushed.
+- **Seal roli and chawal in a small labelled pouch**, or leave them out for strict-biosecurity countries.
+- **Wrap chocolates** in a separate bag in case they soften in transit.
+- **Add a handwritten note** inside the inner packing, not on the outer box.
+
+## What if it arrives late?
+
+Delays happen, especially around peak season or with customs inspections. A rakhi arriving after the day is still meaningful, but you can reduce the risk by:
+
+- Dispatching **earlier** than you think necessary
+- Choosing an **express** service with tracking
+- Avoiding items that trigger **inspection** (food, powders, seeds)
+- Declaring contents **clearly** so the parcel clears first time
 
 ## Rakhi checklist
 

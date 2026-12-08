@@ -14,6 +14,8 @@ faq:
     a: "Measure yourself (bust, waist, hip, shoulder and length) and compare with each brand's size chart on the product page, not your usual size. Indian brands size differently from each other and from US, UK and EU sizes. Many kurtas and blouses can be altered later; lehengas less so."
   - q: "How long before a wedding should I order from India?"
     a: "Several weeks at least. Allow for delivery within India, any tailoring, consolidation of your orders, international transit and customs. If outfits need stitching or alterations in India, start even earlier."
+  - q: "Can I get a saree blouse stitched in India before it's shipped?"
+    a: "Yes, if the seller offers a stitching service or you use a tailor in India. Send accurate measurements and allow an extra week or two. Ganges can hold the order in its warehouse while stitching is completed elsewhere, within the free-storage window."
 sources: []
 factCheck: []
 ---
@@ -89,6 +91,46 @@ Clothing is commonly dutiable above your country's threshold. VAT or GST may app
 - **US:** no de minimis for most parcels, so clothes are dutiable
 
 Details for each country are in our [customs guide](/blog/customs-duties-indian-goods-by-country).
+
+## Indian size charts decoded
+
+Indian brands label sizes differently. Common systems you'll see:
+
+| Label style | Where you'll see it | What to check |
+|---|---|---|
+| XS–XXL | Most kurtas, tops, menswear | Chest/bust and length in cm or inches on the chart |
+| Numeric (36, 38, 40…) | Kurtas, blouses, sherwanis | Usually the **bust or chest in inches** |
+| Free size | Sarees, dupattas, some kurtas | Fits a range; check the actual measurements |
+| Semi-stitched | Lehengas, anarkalis | Adjustable up to a maximum size, which needs tailoring |
+| Unstitched | Saree blouses, dress materials | Fabric only; you'll need a tailor |
+
+Always compare **garment measurements** with **your body measurements plus ease** (extra room for comfort), especially for fitted blouses and churidars.
+
+## Telling quality apart online
+
+- **Fabric description:** "pure silk", "silk blend" and "art silk" are very different. Art silk is usually a synthetic.
+- **Weave and work:** "hand block printed", "handloom" and "zari work" cost more for good reason; machine-printed lookalikes are cheaper.
+- **Lining:** check whether kurtas and lehengas are lined. Unlined light fabrics can be sheer.
+- **Customer photos and reviews:** the best guide to real colour and drape.
+- **Return and exchange policies:** even if you won't use them from abroad, generous policies suggest confident sellers.
+
+## Caring for Indian garments abroad
+
+- **Silk and zari:** dry clean, store folded in muslin or cotton, and refold occasionally to avoid permanent creases.
+- **Hand block prints:** wash separately in cold water the first few times; natural dyes can bleed.
+- **Embellished pieces:** turn inside out and hand wash gently, or dry clean; never wring.
+- **Storage:** keep away from direct sunlight and moisture; use cloth bags rather than plastic for long-term storage.
+
+## Budgeting the full cost
+
+When comparing an Indian store's price with a shop near you, add:
+
+1. **Shipping** (shared across everything in a consolidated parcel)
+2. **Import tax and duty** in your country
+3. **Tailoring or alterations** if needed
+4. **Card currency conversion fees**
+
+For most buyers, ordering several outfits at once and consolidating them keeps the per-outfit extras low.
 
 ## Ethnic wear shopping checklist
 

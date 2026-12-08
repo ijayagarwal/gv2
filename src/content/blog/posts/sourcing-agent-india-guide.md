@@ -123,6 +123,55 @@ India is strong in **textiles and apparel**, **home textiles**, **handicrafts an
 5. **Ignoring destination rules:** labelling, materials and import restrictions in your country.
 6. **Unrealistic timelines** around Indian festival seasons, when workshops slow down.
 
+## How to write a sourcing brief that gets good quotes
+
+A good brief saves weeks. Include:
+
+| Section | What to write | Example |
+|---|---|---|
+| Product | What it is and what it's for | "Cotton tote bag for a café chain's retail shelf" |
+| Reference | Photos, links, sketches, or a sample you can post | 3 photos of a similar bag, with notes on what to change |
+| Materials | Fabric or material, weight, colour | "12 oz natural canvas, undyed" |
+| Size and construction | Dimensions, stitching, handles, closures | "38 × 42 cm, 60 cm handles, inner pocket" |
+| Branding | Logo placement, method, colours | "One-colour screen print, front centre, 20 cm wide" |
+| Packaging | Individual and carton packing | "Each in a polybag, 50 per carton" |
+| Quantity | First order and expected repeats | "300 now, 1,000 per quarter if it sells" |
+| Budget | Target landed price per unit | "Target under X per unit delivered" |
+| Timeline | When you need it delivered | "In stock by 1 March" |
+| Market rules | Labelling or testing you need | "EU labelling; no restricted azo dyes" |
+
+The more precise you are, the fewer sample rounds you'll need.
+
+## Realistic timelines
+
+Every product differs, but plan around these stages:
+
+1. **Supplier search and quotes:** days to a couple of weeks, depending on how specialised the product is
+2. **Sampling:** often one to three weeks per round; complex or custom items take longer
+3. **Production:** depends on quantity, materials and the maker's workload
+4. **Inspection and packing:** a few days
+5. **Shipping and customs:** depends on the destination and on air vs sea freight
+
+Add buffer around **Diwali**, when many workshops close, and the **wedding season**, when textile and jewellery capacity is stretched.
+
+## Air or sea freight?
+
+| | Air freight | Sea freight |
+|---|---|---|
+| Speed | Fast | Slower (weeks at sea plus port time) |
+| Cost per kg | Higher | Much lower for heavy or bulky goods |
+| Best for | Samples, small or urgent orders, high-value goods | Large orders, heavy goods, furniture |
+| Minimums | None really | Shared container (LCL) or full container (FCL) |
+
+For most first orders, samples and small runs travel by **air**. As volumes grow, **sea freight** becomes worth it.
+
+## Working with your agent over time
+
+- **Share sell-through data** so the agent can plan repeat orders and negotiate better.
+- **Keep golden samples** and specifications up to date as products evolve.
+- **Review each shipment's inspection report** and agree fixes for recurring issues.
+- **Plan the calendar together**: festive closures, your peak season and lead times.
+
 ## Getting started
 
 Write a one-page brief (what, how many, what quality, by when, target price) and send it with photos. For small custom runs, ask about MOQs first; see [MOQ and negotiation tips](/blog/moq-negotiation-india-suppliers).

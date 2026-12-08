@@ -14,6 +14,10 @@ faq:
     a: "A supplier sends an excellent sample to win the order, then produces the bulk order with cheaper materials or poorer workmanship. Prevent it by keeping a signed-off golden sample, writing a detailed specification and inspecting production against both before paying the balance."
   - q: "What should I do if I think I've been scammed by a supplier?"
     a: "Stop further payments, contact your bank immediately to try to recall or freeze the transfer, gather all evidence (emails, invoices, payment records), and report it to the police and the relevant authorities in your country and in India."
+  - q: "Are Indian suppliers on B2B marketplaces verified?"
+    a: "Some platforms offer verification badges based on documents the supplier provides, which is a useful first filter. A badge doesn't guarantee product quality or honest dealing, so still check the GSTIN yourself, do a live video call, order samples and inspect before paying the balance."
+  - q: "Is it safe to pay an Indian supplier by bank transfer?"
+    a: "Yes, when the account is in the supplier's registered legal name, the bank details have been confirmed by phone, and payments are staged against milestones such as sample approval and a passed inspection. The risk comes from paying unverified accounts or paying everything upfront."
 sources:
   - label: "GST portal: search taxpayer by GSTIN"
     url: "https://services.gst.gov.in/services/searchtp"
@@ -36,6 +40,44 @@ India has a huge number of honest, skilled exporters. These checks simply make s
 | **Advance-fee trap** | Extra "fees" demanded before goods are released | Agree all costs in writing upfront; walk away from surprise fees |
 | **Fake inspection or documents** | Doctored inspection photos or shipping documents | Use your own agent or a third-party inspector; verify tracking with the carrier |
 | **Short shipment** | Fewer units or cartons than paid for | Count at inspection; check carton numbers and weights |
+
+## Real-world examples of how scams unfold
+
+**The perfect website.** A buyer finds a supplier with a polished site, great photos and prices 40% below others. The supplier refuses a live video, citing "factory rules", and asks for full payment to "reserve production". After payment, contact stops. *Prevention: GSTIN check, live video, staged payments.*
+
+**The bank detail switch.** Midway through a genuine order, the buyer receives an email from what looks like the supplier's address: "Our bank has changed, please use this new account." The email came from a lookalike domain. *Prevention: confirm bank changes by phone on a known number.*
+
+**The sample switch.** The sample is excellent. The bulk order uses thinner fabric and cheaper dyes. The buyer only discovers it when goods arrive abroad. *Prevention: golden sample, written spec, pre-shipment inspection before the balance.*
+
+**The surprise fees.** After payment, the "supplier" says goods are stuck at customs and demands extra "clearance fees" before release. *Prevention: agree all costs and the Incoterm upfront; verify tracking directly with the carrier.*
+
+## Protecting your email and accounts
+
+Many payment frauds start with a compromised inbox on either side:
+
+- Use **two-factor authentication** on your email.
+- Watch for **lookalike domains**: one letter changed, or a different ending.
+- Be wary of **urgent payment requests**, especially on Fridays or before holidays.
+- Agree with suppliers that **bank details will never change by email alone**.
+
+## Due diligence on a budget
+
+Even small buyers can do meaningful checks:
+
+| Check | Cost | Time |
+|---|---|---|
+| GSTIN lookup | Free | Minutes |
+| Company website and domain age | Free | Minutes |
+| Live video walkthrough | Free | 30 minutes |
+| Reference call with another buyer | Free | A day or two |
+| Paid sample | Low | One to three weeks |
+| Pre-shipment inspection | Moderate | A day |
+
+The cheapest checks catch most scams.
+
+## Trust, but keep verifying
+
+Long-term suppliers rarely turn into scammers, but their **email accounts** can be compromised, and **quality can drift**. Keep verifying bank changes by phone, keep inspecting, and keep records, even with suppliers you trust.
 
 ## Verification checklist
 

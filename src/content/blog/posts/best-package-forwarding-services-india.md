@@ -73,6 +73,47 @@ If you're sending **things you already have in India** rather than shopping onli
 
 These don't give you an address to shop with, and they don't consolidate orders from multiple stores. For which costs less in each situation, see [courier vs consolidation](/blog/courier-vs-consolidation).
 
+## Forwarder vs personal shopper vs courier: which do you need?
+
+| Your situation | What to use | Why |
+|---|---|---|
+| Your card works on Indian stores | Package forwarder (self-shopping) | Cheapest: you pay the store directly and only pay for shipping |
+| Your card is declined, or the store needs an Indian phone number | Forwarder with assisted purchase | They buy on your behalf |
+| You're sending things already at a home in India | Courier pickup | No need for a shopping address |
+| You need products made or bought in bulk | Sourcing agent | Supplier search, negotiation, inspection, export |
+| You buy from one store that already ships to your country | The store's own shipping | Simplest, if the price is fair |
+
+## How to compare quotes fairly
+
+Headline prices are hard to compare, because services price different things. Build a **like-for-like test**:
+
+1. **Pick a realistic parcel.** For example, three orders from three stores: two kurtas, a pair of shoes and two books.
+2. **Estimate the consolidated box size** after repacking, not the sum of the store boxes.
+3. **Ask each service for a total** that includes:
+   - International shipping by the carrier you'd actually choose
+   - Consolidation and repacking
+   - Storage, if you'll keep parcels longer than their free period
+   - Insurance for the real value
+   - Any membership or account fees
+4. **Ask who pays duties** and whether they're prepaid or collected on delivery.
+5. **Compare the landed total**, not the per-kilo rate.
+
+## Service quality matters as much as price
+
+The cheapest quote isn't the best if your parcel sits in a warehouse for a week before anyone answers a message. Before committing, test each service:
+
+- **Send a pre-sales question** and see how fast and how clearly they reply.
+- **Read the storage and claims policies.** Are they written down? Do they set time limits and liability rules?
+- **Check how they handle problems:** a missing locker number, a damaged item, or a parcel from a store that sent the wrong product.
+- **Look for real, recent reviews**, ideally on independent sites, and read the negative ones for patterns.
+
+## Questions Ganges customers ask most
+
+- **Is the address really free?** Yes. You pay for international shipping and any optional services you choose, such as insurance.
+- **How long can I keep parcels?** 20 days free after each parcel arrives; a per-box daily fee applies after that.
+- **Can I see items first?** Yes, Ganges photographs each item on request.
+- **Can Ganges also source products?** Yes, for custom, bulk and B2B orders. See [Ganges sourcing](/sourcing).
+
 ## How to choose: a checklist
 
 Ask every service the same questions:

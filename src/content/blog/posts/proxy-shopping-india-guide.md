@@ -120,6 +120,52 @@ Indian stores accept returns from Indian addresses. Once your parcel leaves Indi
 4. **Under-declaring value.** It's illegal and voids insurance.
 5. **Ignoring duty thresholds.** Know what your country charges before a big order.
 
+## Proxy shopping costs: what you actually pay
+
+| Cost | Who charges it | How to keep it down |
+|---|---|---|
+| Item price | The Indian store | Shop during Indian sales (Big Billion Days, Great Indian Festival, EORS) |
+| Card conversion fee | Your bank | Use a card without foreign transaction fees |
+| Indian address | The forwarder | Ganges' address is free |
+| Storage | The forwarder | Ship within the free period (20 days with Ganges) |
+| International shipping | The forwarder / carrier | Consolidate and repack |
+| Insurance (optional) | The forwarder | Insure valuable parcels only |
+| Duty and import tax | Your country | Know your threshold; declare accurately |
+| Assisted-purchase fee | The forwarder (if used) | Only use it when your card fails |
+
+## Indian payment problems and how people solve them
+
+**"Card declined"**: common with international cards on Indian payment gateways. Try:
+
+1. Another international card (issuers differ)
+2. Alerting your bank that you're making purchases in India
+3. A wallet or payment option the store accepts that works with your card
+4. UPI, if you have an NRE/NRO account and a supported international number
+5. Assisted purchase through your forwarder
+
+**"Indian mobile number required"**: many stores verify accounts by OTP. Some accept international numbers; others don't. Assisted purchase removes the need.
+
+**"COD only"**: some sellers or items are cash on delivery only. Choose a different seller, or ask about assisted purchase.
+
+## Using sales and festive seasons
+
+India's biggest online sales cluster around the festive season (the weeks before Diwali), with more through the year (end-of-season fashion sales, Republic Day and Independence Day sales). With a forwarder's free storage window, you can:
+
+- Buy during a sale when prices drop
+- Let orders arrive and collect at the warehouse
+- Ship one consolidated parcel once your shopping is done
+
+Sales also mean slower dispatch from stores, so allow extra days before your free-storage clock matters.
+
+## Is proxy shopping safe?
+
+It's as safe as the stores and forwarder you choose:
+
+- Buy from **reputable stores and well-rated sellers**.
+- Use a forwarder with a **real address, company details and written policies** for storage, insurance and claims.
+- **Insure** valuable shipments.
+- **Never under-declare** values to save duty.
+
 ## Proxy shopping checklist
 
 - [ ] Indian address saved on each store, with locker number

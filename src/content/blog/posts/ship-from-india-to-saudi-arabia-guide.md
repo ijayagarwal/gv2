@@ -14,6 +14,8 @@ faq:
     a: "Yes. The duty exemption doesn't cover VAT. Saudi Arabia's 15% VAT applies to imported goods, calculated on the shipment's value including any duty. A flat SAR 15 customs service fee also applies to e-store shipments under SAR 1,000."
   - q: "Can I send cosmetics and food from India to Saudi Arabia?"
     a: "Personal quantities of packaged food and cosmetics generally clear, but the Saudi Food and Drug Authority regulates food, cosmetics and medicines, and large quantities or unregistered products can be held. Medicines need particular care."
+  - q: "Do I need a National Address to receive parcels in Saudi Arabia?"
+    a: "Carriers increasingly rely on the Saudi National Address for delivery, and parcels without one can be delayed. Use your National Address, including the short code or full details, and a reachable Saudi mobile number."
 sources:
   - label: "ZATCA: E-store customers (customs exemption for purchases under SAR 1,000)"
     url: "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/e-stores-customers.aspx"
@@ -75,6 +77,52 @@ Check the [Ganges prohibited items list](/prohibited-items) as well.
 3. **Declare the full value**, including shipping and insurance; that's how the SAR 1,000 threshold is calculated.
 4. **Check medicines before buying.** It's the most common reason for parcels to be held.
 5. **Order ahead of Ramadan and Eid**, when volumes peak.
+
+## Step by step: your first order from India to Saudi Arabia
+
+1. **Get your Indian address** from Ganges, including your locker number.
+2. **Check medicines, cosmetics and food** against SFDA rules if buying in quantity.
+3. **Shop and pay online.** Keep confirmations.
+4. **Let orders collect** at the warehouse (free storage for 20 days).
+5. **Consolidate and repack** into one parcel.
+6. **Declare the full value**, including shipping and insurance, since that's how the SAR 1,000 threshold is measured.
+7. **Pay VAT and fees** when the carrier requests them.
+8. **Check on arrival** and photograph any damage.
+
+## Worked example: VAT, fees and duty in Saudi Arabia
+
+| Parcel (goods + shipping + insurance) | Customs duty | VAT (15%) | Customs fee |
+|---|---|---|---|
+| SAR 700 of clothes and books | None | 15% of the value | Flat SAR 15 for e-store shipments |
+| SAR 1,500 of textiles and kitchenware | Generally 5% (some goods higher) | 15% of value plus duty | Fee based on value, within caps |
+
+Because every parcel pays **15% VAT** and a fee, **consolidation** clearly saves money: three parcels pay three fees, while one consolidated parcel pays one.
+
+## Common reasons parcels from India are held in Saudi Arabia
+
+- **Medicines** without a prescription or approval
+- **Pork or alcohol** ingredients in food or cosmetics
+- **Large quantities** of cosmetics or supplements that look commercial
+- **Publications** needing content review
+- **Unpaid VAT or fees**
+
+## Getting your delivery address right in Saudi Arabia
+
+Saudi Arabia uses the **National Address** system: a short address code plus building number, street, district, postal code and additional number. Carriers and Saudi Post increasingly rely on it, and parcels without it can be delayed.
+
+- **Register or look up your National Address** and use it in your Ganges delivery details.
+- **Include a reachable Saudi mobile number.** Couriers call or message before delivery and for duty payment.
+- **Use your name exactly as on your ID**, since some deliveries need ID verification.
+- **Compounds and offices:** add the compound name, gate and villa or office number.
+
+## Choosing a service for Saudi Arabia
+
+| Option | Good for | Watch for |
+|---|---|---|
+| Express courier | Valuable or time-sensitive parcels; door delivery | Higher cost; duties usually settled before delivery |
+| Postal/economy service | Low-value, non-urgent parcels | Slower; collection from a post office may be required |
+
+Whichever you choose, the same VAT and customs rules apply; only speed, tracking and convenience differ.
 
 ## Checklist: shipping from India to Saudi Arabia
 

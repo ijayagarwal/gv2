@@ -14,6 +14,8 @@ faq:
     a: "Categories where India has strong manufacturing and craft skills: cotton apparel and loungewear, home textiles, bags and leather goods, handmade soaps and Ayurvedic-style personal care, spices and teas, jewellery, and home décor."
   - q: "Do I need barcodes for private-label products?"
     a: "If you sell through retailers or marketplaces, usually yes. Barcodes (GTINs) are issued by GS1 member organisations. Register in the country where your brand is based, or check your sales channel's rules, then give the codes to your manufacturer for printing."
+  - q: "How long does it take to launch a private-label product from India?"
+    a: "Plan for sampling, production, inspection and shipping in sequence. A simple product using the maker's existing materials moves fastest; fully custom designs with printed packaging take longer because of multiple sample rounds and packaging lead times. Build in buffer around Indian festivals."
 sources:
   - label: "GS1: How to get a barcode"
     url: "https://www.gs1.org/standards/get-barcodes"
@@ -110,6 +112,54 @@ More in [MOQ and negotiation tips](/blog/moq-negotiation-india-suppliers).
 ## How Ganges helps with private label
 
 Ganges sources **bulk and private-label** products from Indian makers, produces them to your specification (material, size, finish, **branding and packaging**), inspects every batch with photos before dispatch, and consolidates goods from several suppliers into one shipment. Many categories have **no minimum order**. See [Ganges sourcing](/sourcing) or the [sourcing agent guide](/blog/sourcing-agent-india-guide).
+
+## Costing a private-label product
+
+Before you commit, build a simple landed-cost model:
+
+| Cost line | Notes |
+|---|---|
+| Product (ex-works) | From the maker's quote at your quantity |
+| Custom materials | Custom fabric, prints or dyeing can add cost and minimums |
+| Labels and tags | Woven labels, care labels, hang tags |
+| Packaging | Polybags, boxes, inserts; printed packaging has its own MOQ |
+| Sampling | Often charged; sometimes credited against the order |
+| Sourcing agent fee | If you use one |
+| Inspection | Pre-shipment, and DUPRO for larger runs |
+| Freight and insurance | Air or sea, by chargeable weight |
+| Duty and import taxes | By product code in your country |
+| Barcodes and certifications | GS1 fees, testing where required |
+
+Divide by the number of sellable units, then check that your retail price leaves margin after marketplace or retail fees.
+
+## Choosing between stock and custom
+
+| Option | MOQ | Differentiation | Time to market |
+|---|---|---|---|
+| Maker's stock product + your label | Lowest | Low | Fastest |
+| Stock product, custom colour or print | Medium | Medium | Medium |
+| Fully custom design | Highest | High | Slowest |
+
+Many brands **start with stock products** to test demand, then move to custom designs for best-sellers.
+
+## Common private-label mistakes
+
+1. **Approving artwork on screen only.** Ask for a physical proof of labels and packaging.
+2. **Forgetting care labels and origin marking** until goods arrive.
+3. **Ordering too many variants** on the first run.
+4. **No written agreement on design ownership.**
+5. **Underestimating packaging lead times**, since printed boxes can take longer than the product.
+
+## Scaling up
+
+Once a product sells, scale carefully:
+
+- Lock in the **golden sample** and specification.
+- Negotiate **volume pricing** and a **price lock** for repeat orders.
+- Plan **sea freight** for larger, heavier orders.
+- Keep **inspecting every batch**; quality drift is common when volumes grow.
+
+Read more in [MOQs and negotiation](/blog/moq-negotiation-india-suppliers) and [quality inspection before shipping](/blog/quality-inspection-before-shipping-india).
 
 ## Private label checklist
 

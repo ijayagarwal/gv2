@@ -14,6 +14,8 @@ faq:
     a: "From 1 April 2026, low-value goods (NZ$1,000 or less) crossing the border as freight carry small Customs and biosecurity levies that replaced earlier fees. They're usually built into the carrier's charges rather than billed to you separately."
   - q: "Can I send Indian food to New Zealand?"
     a: "Some commercially packaged food is allowed, but all food must be declared and MPI restricts many items, including fresh produce, seeds, meat, many dairy products and some herbal products. Check MPI's requirements for each item before you send it."
+  - q: "How long do parcels from India to New Zealand take?"
+    a: "It depends on the carrier and service, and on biosecurity screening. New Zealand is one of the farthest destinations from India, so express services save more time than they do for nearby countries. Allow extra time before festivals and holidays."
 sources:
   - label: "New Zealand Customs: low-value goods levy information pack"
     url: "https://www.customs.govt.nz/media/0befgvrr/low-value-goods-levy-information-pack.pdf"
@@ -84,6 +86,49 @@ See the full [Ganges prohibited items list](/prohibited-items).
 3. **Plan around distance.** New Zealand is one of the farthest destinations from India; allow plenty of time before festivals.
 4. **Avoid raw natural materials** in décor and craft items.
 5. **Insure valuable items.** With Ganges, INR 120 per INR 6,000 of insured value.
+
+## Step by step: your first order from India to New Zealand
+
+1. **Get your Indian address** from Ganges, with your locker number.
+2. **Check food and natural items with MPI** before buying.
+3. **Shop and pay online**, and keep confirmations as proof of value.
+4. **Let orders collect** (free storage for 20 days).
+5. **Consolidate and repack** into one parcel, keeping food in original packaging.
+6. **Declare all food and natural materials** on the paperwork.
+7. **Pay any duty, GST or fees** if your consignment is over NZ$1,000.
+8. **Check on arrival** and photograph any damage.
+
+## Worked example: GST and levies in New Zealand
+
+New Zealand's GST is **15%**.
+
+| Consignment | What applies |
+|---|---|
+| Kurtas worth NZ$200 from a GST-registered overseas marketplace | 15% GST charged at checkout by the seller |
+| Kurtas worth NZ$200 from a small, unregistered Indian seller | No GST collected on low-value goods; low-value levies apply to freight |
+| Textiles and décor worth NZ$1,400 | Duty (if applicable), 15% GST and fees collected by Customs |
+| Packaged spices worth NZ$40 | MPI biosecurity rules apply; declare them |
+
+Since April 2026, the low-value levies (Customs plus MPI) are applied per consignment crossing the border as freight, and are usually built into carrier charges.
+
+## Why parcels from India get held in New Zealand
+
+- **Undeclared food or natural items**, the most common cause
+- **Seeds, fresh produce or curry leaves**
+- **Untreated wood, cane or straw handicrafts**
+- **Herbal products** with plant or animal ingredients
+- **High-value consignments** waiting for duty and GST to be paid
+
+## Getting your delivery address right in New Zealand
+
+- **Rural addresses:** include your **RD (Rural Delivery) number** and the correct postcode; these are the most common cause of misrouted parcels.
+- **Apartments:** include the unit number in the format the local post uses (e.g. "2/15 Example Street").
+- **A New Zealand mobile number** helps couriers arrange delivery and send payment requests for any charges.
+- **Business addresses:** include the company name and delivery hours.
+
+## Choosing a service for New Zealand
+
+New Zealand is a long way from India, so the choice between express and economy makes a bigger difference to delivery time than for nearby destinations. For festive orders or anything time-sensitive, express with tracking is the safer choice. Whichever service you use, MPI biosecurity screening applies, so a clear, complete declaration matters more than speed.
 
 ## Checklist: shipping from India to New Zealand
 

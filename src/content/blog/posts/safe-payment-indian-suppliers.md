@@ -14,6 +14,12 @@ faq:
     a: "Not to a new or unverified supplier. Staged payments, typically a deposit and the balance after inspection, are normal and protect both sides. Full advance payment is reasonable only for very small orders or long, trusted relationships."
   - q: "How do I avoid bank detail fraud with suppliers?"
     a: "Check that the account name matches the supplier's legal name and GSTIN, confirm the bank details by phone on a number you already know, and treat any request to change bank details by email as suspicious until verified by a call."
+  - q: "Can I pay an Indian supplier by credit card?"
+    a: "Some suppliers accept international cards or payment links, which can give you chargeback rights in some cases. Fees are higher and many manufacturers prefer bank transfers, so cards are most practical for samples and small orders."
+  - q: "What currency should I pay Indian suppliers in?"
+    a: "Agree the currency on the pro forma invoice. Many exporters invoice in USD; others in INR. Paying in rupees can avoid a currency buffer in the price, but you carry the exchange-rate risk. Ask who pays bank charges so the supplier receives the full amount."
+  - q: "Is escrow available when buying from India?"
+    a: "Some B2B platforms offer trade assurance or escrow-style services that hold funds until conditions are met. Check what's covered, the fees and how disputes are decided. For direct orders, staged payments tied to inspection achieve a similar result."
 sources:
   - label: "GST portal: search taxpayer by GSTIN"
     url: "https://services.gst.gov.in/services/searchtp"
@@ -70,6 +76,48 @@ A frequent scam: your email thread with a real supplier is compromised, and you 
 - Invoices without **GSTIN**, address or company details
 
 More warning signs in [how to avoid export scams](/blog/avoid-export-scams-india).
+
+## Understanding letters of credit (simply)
+
+A **letter of credit (LC)** is a promise from your bank to pay the supplier, **but only** when the supplier presents documents that match the LC's conditions exactly, typically:
+
+- Commercial invoice
+- Packing list
+- Transport document (air waybill or bill of lading)
+- Inspection certificate, if you require one
+- Certificate of origin, if needed
+
+**Pros:** strong protection for both sides; the supplier knows they'll be paid, and you know payment depends on shipment and documents.
+**Cons:** bank fees, paperwork, and strict document matching. Small discrepancies can delay payment.
+
+LCs make most sense for **larger orders** and **new relationships**. For small orders, staged bank transfers tied to inspection are usually more practical.
+
+## Incoterms and payment: how they connect
+
+The Incoterm on your order decides **who pays for what, and where risk transfers**. It also affects when it's reasonable to pay the balance:
+
+| Incoterm | Supplier's responsibility ends | Practical payment timing |
+|---|---|---|
+| EXW (Ex Works) | At their premises | Balance after inspection, before collection |
+| FOB (Free On Board) | Once goods are loaded at the Indian port | Balance after inspection or against shipping documents |
+| CIF | Goods loaded, with freight and insurance paid to your port | Against shipping documents |
+| DDP | Delivered to you, duties paid | Often partly on delivery |
+
+See the [glossary entry on Incoterms](/glossary#incoterms) for definitions.
+
+## Keeping records
+
+Good records protect you if anything goes wrong:
+
+- Purchase orders and pro forma invoices
+- Written specifications and golden-sample photos
+- Inspection reports
+- Payment confirmations (SWIFT references)
+- All communication, preferably in one place (email rather than scattered chats)
+
+## Taxes and documentation on your side
+
+Payments to suppliers abroad may have **accounting and tax implications** in your country, and imports need correct paperwork for customs. Keep the supplier's **commercial invoice** with your import records, and ask your accountant how to record foreign purchases and exchange-rate differences.
 
 ## Paying through a sourcing agent
 

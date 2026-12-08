@@ -16,6 +16,8 @@ faq:
     a: "Often, yes. Many handicrafts are made by artisans and small workshops that can produce small batches, unlike large factories with high minimums. Expect more variation between pieces in handmade goods, and agree acceptable tolerances before production."
   - q: "What should I check when importing Indian textiles for resale?"
     a: "Fibre content and care labelling required in your market, colourfastness and shrinkage, consistent sizing, and that dyes meet your country's chemical rules. Approve a sample, then inspect production against it before dispatch."
+  - q: "Do I need an import licence to bring Indian handicrafts into my country for resale?"
+    a: "It depends on your country and the product. Many countries require a business import registration (such as an EORI number in the UK and EU) rather than a licence, while some materials, like certain woods, animal products or plants, need permits. Check with your customs authority."
 sources:
   - label: "Export Promotion Council for Handicrafts (EPCH)"
     url: "https://www.epch.in/"
@@ -119,6 +121,49 @@ Your retail price needs to cover all of these with margin. Don't price from the 
 3. Packing wood in plastic without allowing for moisture (risk of mould)
 4. Ignoring festival seasons (Diwali, Holi) when artisans take leave
 5. Forgetting labelling requirements until goods arrive
+
+## Handmade vs machine-made: setting expectations
+
+| | Handmade | Machine-made |
+|---|---|---|
+| Uniformity | Slight variations piece to piece | Near-identical |
+| MOQ | Often low | Usually higher |
+| Lead time | Depends on artisan capacity | Predictable once set up |
+| Story and value | Strong: craft, origin, maker | Weaker |
+| Price | Higher per unit for complex work | Lower at volume |
+
+Tell your customers that variation is a feature of handmade goods, through product descriptions, tags or care cards. It reduces returns and builds value.
+
+## Sustainability and ethical sourcing
+
+Buyers abroad increasingly ask about how products are made. Questions worth asking makers:
+
+- **Dyes:** natural or synthetic? How is dye wastewater handled?
+- **Materials:** organic, recycled or certified fibres? Legally sourced wood?
+- **Working conditions:** fair wages, safe workplaces, no child labour
+- **Certifications:** for example organic textile standards or fair-trade schemes, where relevant to your market
+
+Only make sustainability claims to your customers that you can **document**. Many markets regulate green claims.
+
+## Packaging handicrafts for export
+
+| Product | Packing approach |
+|---|---|
+| Brass and metal | Anti-tarnish paper or bags, then bubble wrap |
+| Wood | Allow for moisture; silica gel sachets; avoid sealing damp wood in plastic |
+| Ceramics and glass | Individual wrapping, dividers, double-walled cartons |
+| Textiles | Folded in polybags, flat-packed to save volume |
+| Carpets and rugs | Rolled, wrapped in polythene and hessian |
+
+Mark cartons clearly (contents, quantity, carton number, "fragile" where needed) and agree on a **carton drop test** at inspection for fragile goods.
+
+## Building long-term relationships with artisans
+
+- **Pay on time.** Many artisans work with tight cash flow, so reliable payment earns priority.
+- **Give realistic timelines** and plan around festivals and harvest seasons.
+- **Share feedback**, positive and negative, with photos.
+- **Order consistently.** Predictable repeat orders help workshops keep skilled workers.
+- **Credit the craft** in your marketing; it helps you sell, and it respects the makers.
 
 ## Handicraft sourcing checklist
 

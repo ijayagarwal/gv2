@@ -14,6 +14,12 @@ faq:
     a: "Through B2B marketplaces such as IndiaMART and TradeIndia, export promotion councils and their member directories, trade fairs, industry clusters, referrals from other buyers, and sourcing agents who already know the makers in a category."
   - q: "Should I visit the factory before ordering?"
     a: "For large or long-term orders, yes, or send an agent or audit firm. For small first orders, a live video walkthrough, sample approval and a pre-shipment inspection are a practical alternative."
+  - q: "How many suppliers should I compare before choosing one?"
+    a: "Usually three. Ask three suppliers to quote against the same written specification, order paid samples from the two most promising, and compare samples, communication and terms. Comparing more than that adds time without much benefit for most products."
+  - q: "What is the difference between a manufacturer and an exporter in India?"
+    a: "A manufacturer makes the goods; an exporter sells them abroad and handles export paperwork. Some companies are both. Many small manufacturers don't export directly and sell through exporters, traders or sourcing agents, which is fine as long as you know who makes your product."
+  - q: "Do Indian manufacturers accept small first orders?"
+    a: "Many do, especially artisan workshops and small units, though often at a higher unit price. Factories using moulds, custom fabrics or printed packaging usually have higher minimums. Ask about minimum order quantities at the start, before samples."
 sources:
   - label: "GST portal: search taxpayer by GSTIN"
     url: "https://services.gst.gov.in/services/searchtp"
@@ -44,6 +50,51 @@ Many listings are **traders** who buy from factories and resell. That's not nece
 - "Is this your own facility? Can you show me the production floor on a video call now?"
 - "Which machines do you have, and what's your monthly capacity?"
 - "Which parts of production do you outsource?"
+
+## How to run a factory video call
+
+A live video walkthrough is one of the best checks you can do from abroad. Ask the supplier to:
+
+1. **Start outside the building**, showing the signboard and street.
+2. **Walk the production floor** without cutting, showing machines in use and workers on your type of product.
+3. **Show raw-material stock** for your category.
+4. **Show finished goods** and packing areas.
+5. **Show quality control:** where inspection happens and what tools they use.
+6. **Open a current order** of a similar product and show it up close.
+
+Things to watch for: a "factory" that's clearly an office or showroom, a reluctance to move the camera freely, or a supplier who can't show your product type in production.
+
+## Reading certificates and documents
+
+| Document | What it tells you | How to check |
+|---|---|---|
+| GST registration (GSTIN) | The business is registered for tax in India | Search on the GST portal |
+| Importer-Exporter Code (IEC) | They're registered to export | Issued by DGFT; ask for the certificate |
+| Udyam (MSME) registration | Registered as a micro, small or medium enterprise | Ask for the certificate |
+| Product certifications | Compliance with specific standards | Verify with the issuing body; check scope and expiry |
+| Test reports | A specific product was tested | Check the lab, date and product match |
+
+A document only proves what it says; it doesn't prove quality. Combine documents with samples, video and inspection.
+
+## Comparing quotes properly
+
+When you receive several quotes, make sure you're comparing the same thing:
+
+- **Same specification** (material, size, finish, packaging)
+- **Same Incoterm**: EXW, FOB, CIF and DDP all include different costs (see the [glossary](/glossary#incoterms))
+- **Same quantity break**
+- **Same payment terms**
+- **Same lead time**
+
+A low quote with an EXW term and 100% advance payment may cost more in reality than a slightly higher FOB quote with staged payments.
+
+## Signs of a good long-term supplier
+
+- Asks clarifying questions about your specification
+- Points out problems with your design before production
+- Sends updates without being chased
+- Is honest about capacity and timelines
+- Handles defects without argument
 
 ## The vetting checklist
 

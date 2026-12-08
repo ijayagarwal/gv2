@@ -94,6 +94,45 @@ The rules vary a lot. See our [country-by-country customs guide](/blog/customs-d
 5. **Insure smartly.** Insure valuable items; skip it for inexpensive ones.
 6. **Know your duty threshold.** It can change the real cost more than the freight does.
 
+## A worked example: two ways to ship the same shopping
+
+Suppose you buy from three stores: a pair of shoes (in its box), two kurtas in a mailer bag, and four paperback books.
+
+| | Shipped separately | Consolidated and repacked |
+|---|---|---|
+| Parcels | 3 (shoe box, mailer, book box) | 1 |
+| Chargeable weight | Each parcel rounded up separately; the shoe box is billed on volume | One weight, with the shoe box removed and gaps filled with clothes |
+| Minimum charges | 3 | 1 |
+| Customs clearances | Up to 3 | 1 |
+| Tracking numbers | 3 | 1 |
+
+Carriers also **round weight up** to the next price step, often the next half-kilo. Three parcels each rounded up waste more weight than one parcel rounded up once. That alone can make a noticeable difference on small shipments.
+
+## Express vs economy: what you're paying for
+
+| | Express (courier) | Economy / postal |
+|---|---|---|
+| Speed | Faster, time-definite | Slower, less predictable |
+| Tracking | Detailed, end to end | Basic, sometimes patchy |
+| Customs | Courier clears for you, usually with a fee | Postal clearance; duties collected on delivery |
+| Cost | Higher | Lower |
+| Best for | Valuable, urgent or time-sensitive items | Low-value, non-urgent parcels |
+
+With Ganges you choose the carrier for your consolidated shipment, so you can match the service to what's inside.
+
+## Hidden costs to ask about upfront
+
+- **Remote-area surcharges** for some postcodes
+- **Fuel surcharges**, which change monthly on many courier rate cards
+- **Duty and tax collection fees** charged by the carrier at your end
+- **Storage** beyond the free period
+- **Address correction** fees if the delivery address is incomplete
+- **Return-to-sender** costs if a parcel is refused or undeliverable
+
+## Frequently overlooked: the currency
+
+Indian stores charge in rupees; your card converts at its own exchange rate and may add a foreign transaction fee. Shipping may be priced in rupees or another currency. When you compare the total cost, include the **card's conversion fee** as well as the shipping and duty.
+
 ## The bottom line
 
 Shipping from India costs what it does because of **weight, space and the number of shipments**. You can't change the distance, but you can control how many boxes travel and how big they are. For everything else about getting started, read our [complete guide to shipping from India](/blog/shipping-from-india-guide) or see [how Ganges works](/how-it-works).

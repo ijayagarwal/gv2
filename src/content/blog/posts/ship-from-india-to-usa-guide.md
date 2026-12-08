@@ -107,6 +107,42 @@ Always check the [Ganges prohibited items list](/prohibited-items) too.
 4. **Insure valuable items.** With Ganges, INR 120 per INR 6,000 of insured value.
 5. **Check sizes.** Indian clothing sizes differ from US sizes, and returns from the US are rarely practical.
 
+## Step by step: your first order from India to the US
+
+1. **Get your Indian address.** Sign up with Ganges and copy the address exactly, including your locker number.
+2. **Shop.** Order from one or more Indian stores and pay online. Cash on delivery won't work at a warehouse.
+3. **Track deliveries within India.** Most orders reach the warehouse within days; festive sales take longer.
+4. **Check the parcels.** Ask for photos of anything where colour, size or condition matters.
+5. **Consolidate.** When everything has arrived (storage is free for 20 days), request one combined, repacked shipment.
+6. **Declare accurately.** Specific descriptions and real values; food items listed individually.
+7. **Pay duties.** Either prepaid when booking or collected by the carrier before delivery. Ask which applies.
+8. **Receive and check.** Open the parcel promptly and photograph any damage before using the items, in case you need to claim.
+
+## Worked example: how US duty adds up
+
+The US has no federal VAT, so the import cost is customs duty plus any carrier processing fee. Duty depends on the product's tariff code and the tariffs in force on the day of import. As an illustration of the **structure** only (not current rates):
+
+| Line | How it's calculated |
+|---|---|
+| Goods value | What you paid the Indian stores, in USD |
+| Customs duty | Goods value × the duty rate for each product type (clothing, books and kitchenware all differ) |
+| Additional tariffs | Any extra percentage applying to goods of Indian origin at the time |
+| Processing / brokerage fee | Charged by the carrier for clearing the parcel |
+| **Total import cost** | Duty + tariffs + fee |
+
+Books are often duty-free under the US tariff schedule, while clothing usually carries duty. That's why a precise description per item matters: it lets the right rate apply to each line instead of the highest rate to everything.
+
+## Common reasons US parcels from India get held
+
+- **Vague descriptions** ("gift", "personal items", "clothes"): CBP may ask for details or invoices.
+- **Food without prior notice**, or food containing meat.
+- **Unapproved medicines** or Ayurvedic remedies that FDA flags.
+- **Counterfeit-looking branded goods**, which CBP can seize.
+- **Unpaid duties.** Parcels wait until the carrier's duty invoice is paid.
+- **Address mismatch** between the declaration and the delivery label.
+
+Most of these are avoided by declaring specifically, keeping invoices and checking items against the prohibited list before you buy.
+
 ## Checklist: before shipping from India to the US
 
 - [ ] Every item is allowed (no loose batteries, perfumes or meat products)

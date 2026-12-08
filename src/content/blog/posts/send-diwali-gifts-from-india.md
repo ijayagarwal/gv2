@@ -14,6 +14,10 @@ faq:
     a: "Dry, sealed and commercially packed sweets are the safest. Milk-based sweets such as barfi, peda and rasgulla contain dairy, which the UK and EU ban as personal imports and other countries restrict. Dry fruits, chikki and packaged namkeen are good alternatives."
   - q: "Can I ship firecrackers or diyas with oil abroad?"
     a: "No to firecrackers: they're explosives and prohibited on international shipments. Empty clay or brass diyas are fine; leave out oil, wax-filled diyas with fuel and matches. Candles without flammable liquid are generally acceptable."
+  - q: "Can I send Diwali gifts to several countries in one order?"
+    a: "Each destination needs its own shipment and customs declaration. You can still buy everything in one go: order all gifts to your Ganges address, then ship one consolidated parcel per recipient address."
+  - q: "Are dry fruits allowed to be shipped abroad from India?"
+    a: "Packaged dry fruits and nuts are generally allowed in personal quantities, provided they're sealed and declared. Australia and New Zealand inspect food closely, so declare them and keep them in original labelled packaging."
 sources:
   - label: "GOV.UK: Bringing food into Great Britain"
     url: "https://www.gov.uk/bringing-food-into-great-britain"
@@ -82,6 +86,38 @@ Some countries have a small allowance for **genuine gifts between individuals**,
 - **Clothes:** fold flat to save space, since they also cushion fragile items.
 
 When Ganges repacks your consolidated shipment, ask for fragile items to be wrapped individually.
+
+## Diwali gift ideas by recipient
+
+| Recipient | Gift ideas that ship well |
+|---|---|
+| Parents abroad | Silk stole or shawl, brass diya set (empty), framed family photo, Indian-language books |
+| Siblings and cousins | Kurta set, jewellery (declared and insured), personalised stationery |
+| Children | Festive outfits, Indian comics and storybooks, board games with Indian themes |
+| Friends and colleagues | Dry fruit boxes (sealed), tea sampler, block-printed cushion covers |
+| Your own home abroad | Torans, rangoli stencils, puja thali, decorative lanterns |
+
+## Sending gifts to several people abroad at once
+
+If family members live in different countries, each parcel will need its own shipment and customs clearance. To keep it manageable:
+
+1. **Order everything to your Indian address**, so all gifts arrive in one place.
+2. **Group by recipient** when you request shipping: one consolidated parcel per address.
+3. **Label clearly**, with gift notes or names inside each inner package if one recipient will share with others locally.
+4. **Check each destination's rules**: what's fine for Dubai may not be fine for Sydney.
+
+## Budgeting for Diwali shipping
+
+The cost of festive gifting is often more about **shipping and duty** than the gifts themselves. Keep it in check by:
+
+- **Choosing light, compact gifts**: textiles, jewellery and books over hampers and boxed sets
+- **Removing decorative packaging** that adds volume; wrap at the destination if possible
+- **Consolidating** all gifts for one address into one parcel
+- **Checking duty thresholds** so you're not surprised: see the [customs guide](/blog/customs-duties-indian-goods-by-country)
+
+## If you're in India sending to family abroad
+
+You can book a courier pickup from home, but you'll need to pack carefully, prepare the declaration and complete KYC with the courier. If you're also buying gifts online, ordering them to a forwarder's address and shipping everything together is often simpler, and the parcel is packed and declared for you.
 
 ## Diwali gifting checklist
 

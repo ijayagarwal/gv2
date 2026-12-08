@@ -14,6 +14,8 @@ faq:
     a: "For the couple's outfits, start months ahead if anything is made to measure. For guest outfits and return gifts, start several weeks ahead. Allow for delivery within India, tailoring, consolidation, international transit and customs."
   - q: "Should I insure wedding outfits and jewellery shipped from India?"
     a: "Yes, for anything valuable or irreplaceable. With Ganges, insurance is priced at INR 120 for each INR 6,000 of insured value. Declare the true value; some categories, such as jewellery, also carry liability limits, so read the policy first."
+  - q: "Is it cheaper to buy wedding outfits in India than abroad?"
+    a: "Usually, yes: Indian prices and range are hard to match abroad. But add shipping, any import duty and tax in your country, and possible tailoring costs. Buying the whole family's outfits together and shipping them in one consolidated parcel keeps the extra cost per outfit low."
 sources:
   - label: "Ganges Refund & Cancellation Policy (insurance and liability limits)"
     url: "https://www.ganges.world/refund"
@@ -86,6 +88,42 @@ Wedding outfits and jewellery are **purchases**, not gifts, for customs purposes
 - Packaged dry fruits in sealed boxes (check food rules for your country)
 
 Avoid bulky, fragile or perishable favours; they're expensive to ship and risky to unpack.
+
+## A sample shopping list for a wedding guest family
+
+| Person | Main events | What to buy | Where it often comes from |
+|---|---|---|---|
+| Adult (women) | Mehendi, sangeet, wedding, reception | 2–4 outfits: lehenga or anarkali, saree, a lighter kurta set | Designer sites, [Myntra](/shop-india/myntra), boutiques |
+| Adult (men) | Sangeet, wedding, reception | Sherwani or bandhgala, 1–2 kurta sets, juttis | [AJIO](/shop-india/ajio), brand websites |
+| Children | All events | Festive kurta sets, lehenga-cholis | Kidswear brands, [Amazon India](/shop-india/amazon-india) |
+| Everyone | All events | Jewellery, footwear, clutches, safas or dupattas | Specialist stores, marketplaces |
+
+Shopping as a family and consolidating everything into one parcel is far cheaper than each person shipping separately.
+
+## Working with designers and boutiques from abroad
+
+Many smaller designers sell through their own websites or Instagram and deliver only within India. That's not a problem with an Indian address, but a few precautions help:
+
+- **Get the order details in writing**: fabric, colour, embroidery, size or measurements, delivery date and price.
+- **Ask for progress photos** during making, especially for bridal pieces.
+- **Agree on alterations** before dispatch: once the outfit leaves India, changes are your local tailor's job.
+- **Pay by a traceable method**, and keep the conversation records.
+- **Build in buffer**: boutique timelines slip during the peak wedding season (roughly October to February).
+
+## What to do if something arrives wrong
+
+1. **Photograph everything** as soon as you open the parcel: outer box, inner packing and the item.
+2. **Compare with the order confirmation** and any photos taken in India before shipping.
+3. **Contact the seller** with photos; many will offer a partial refund or a fix for genuine errors.
+4. **If damage happened in transit**, file a claim within the carrier's time limit with photos and receipts. Ganges' [claims process](/refund) requires a claim form and supporting documents.
+5. **Use a local tailor** for fit issues; it's almost always faster than returning a garment to India.
+
+## Jewellery: extra care
+
+- **Declare it accurately**, including the material (gold, silver, imitation, kundan).
+- **Insure it**, and read the liability limits first.
+- **Keep certificates** for hallmarked gold or certified stones; customs may ask.
+- **Check your country's rules** on precious metals and stones, which can carry different duty from other goods.
 
 ## Wedding shopping checklist
 

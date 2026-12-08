@@ -14,6 +14,8 @@ faq:
     a: "Commercially packaged vegetarian foods such as spices, tea, rice and snacks are generally fine. EU rules ban personal imports of meat and dairy from non-EU countries, which rules out ghee, paneer and milk sweets."
   - q: "Why is my parcel from India held by Italian customs?"
     a: "Usually because the description, value or invoice is missing or unclear, or because the parcel contains something restricted. Providing an invoice and specific item descriptions, and paying IVA and duty promptly when the carrier asks, prevents most delays."
+  - q: "Do I need a codice fiscale to receive a parcel from India in Italy?"
+    a: "Some carriers ask for your codice fiscale to clear imports in your name, especially when IVA or duty is due. Having it ready, along with an Italian phone number, helps avoid delays."
 sources:
   - label: "European Commission: temporary €3 flat duty on low-value imports"
     url: "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
@@ -88,6 +90,50 @@ See the [Ganges prohibited items list](/prohibited-items).
 3. **Put the invoice in the parcel.** It speeds up clearance.
 4. **Leave out dairy and meat products.**
 5. **Consolidate** within the 20-day free-storage window.
+
+## Step by step: your first order from India to Italy
+
+1. **Get your Indian address** from Ganges, with your locker number.
+2. **Shop and pay online.** Save invoices and confirmations.
+3. **Let orders collect** at the warehouse (free storage for 20 days).
+4. **Consolidate and repack** into one parcel.
+5. **Include an invoice** and specific descriptions.
+6. **Pay IVA and the €3 duty** when the carrier or Poste Italiane asks. Parcels wait until it's paid.
+7. **Respond quickly** to any customs document request.
+8. **Check on arrival** and photograph any damage.
+
+## Worked examples: IVA and the €3 duty in Italy
+
+| Parcel | Customs duty | Import IVA |
+|---|---|---|
+| 3 cotton sarees, €90 | €3 (one category) | 22% |
+| 2 kurtas + a brass lamp, €110 | €6 (two categories) | 22% |
+| Handwoven silk saree, €350 | Normal EU duty for the item | 22% on value plus duty and shipping |
+| Books, €40 | €3 (one category) | Reduced IVA rate for books |
+
+IVA is calculated on the value **including shipping and duty**, and carriers often add a clearance fee.
+
+## Common reasons parcels from India are held in Italy
+
+- **Missing invoices** or generic descriptions
+- **Food with meat or dairy**
+- **Suspected counterfeits**: Italy is strict on fashion and luxury fakes
+- **Medicines** not authorised in Italy
+- **Unpaid IVA or duty**
+
+Clear paperwork and prompt payment are the two biggest factors in how fast an Italian parcel clears.
+
+## Getting your delivery address right in Italy
+
+- **Name on the intercom (citofono):** couriers ring the name on the buzzer, so make sure it matches the name on the parcel.
+- **Full address format:** street and number, CAP (postcode), town and province code (e.g. "MI" for Milan).
+- **Scala and interno:** in apartment blocks, include the staircase and flat number.
+- **An Italian mobile number** lets the courier or Poste Italiane contact you about IVA payment and delivery.
+- **Codice fiscale:** some carriers ask for your Italian tax code to clear imports in your name. Have it ready.
+
+## Choosing a service for Italy
+
+Express couriers generally clear customs faster and collect IVA through an online payment link. Postal parcels may need payment at delivery or collection from a post office. For valuable items like silk sarees or jewellery, choose express with tracking and insurance.
 
 ## Checklist: shipping from India to Italy
 

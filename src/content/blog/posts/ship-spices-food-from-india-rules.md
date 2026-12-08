@@ -94,6 +94,35 @@ When Ganges consolidates your parcels, ask for liquids and jars to be sealed and
 
 Treat them separately from food. Many countries regulate Ayurvedic **remedies** as medicines or supplements, while **personal care** (soaps, hair oils, face packs) is simpler. Prescription medicines need a prescription and are banned or controlled in some countries. Check the [Ganges prohibited items list](/prohibited-items) and your destination's rules.
 
+## Most-asked items, one by one
+
+| Item | Typical status | Notes |
+|---|---|---|
+| Garam masala and other ground spice blends | Generally allowed | Sealed, labelled packs; declare them |
+| Whole cumin, coriander, mustard, fenugreek seeds | Allowed in many countries | Restricted in Australia and NZ as possible seeds; check first |
+| Asafoetida (hing) | Generally allowed | Strong smell; double-bag it |
+| Tea (loose or bags) | Allowed almost everywhere | Declare it |
+| Mango, lime and mixed pickles | Usually allowed if vegetarian and sealed | Pack against leaks |
+| Papad | Usually allowed if commercially packed | Fragile; pack flat |
+| Namkeen (bhujia, chivda) | Usually allowed if packaged | Check ingredients for meat or egg |
+| Ghee | Restricted (dairy) | Not allowed as personal imports to UK/EU |
+| Milk sweets (barfi, peda) | Restricted (dairy) | Choose dry sweets or dry fruit instead |
+| Dry fruits and nuts | Usually allowed if packaged | Some countries inspect raw nuts |
+| Instant mixes (dosa, idli, gulab jamun) | Usually allowed if packaged | Check for milk powder in UK/EU |
+| Homemade masalas, pickles and sweets | Risky | Unlabelled food gets inspected or destroyed |
+
+This table is a starting point only. Always check the official source for your country before sending.
+
+## Labelling: why it matters
+
+Customs and biosecurity officers decide quickly based on what they can read. Commercial labels with a **product name, ingredients, net weight, manufacturer and best-before date** answer their questions. Homemade food has none of this, which is why it's so often held.
+
+If you must send homemade food, include a clear typed list of ingredients, send it only to countries with lighter rules, and accept the risk that it may be inspected or destroyed.
+
+## Quantities: personal vs commercial
+
+Food sent in **personal quantities** (a few packets of each item) is treated as private use. Larger quantities (cases of the same product, or many kilos of one spice) look **commercial**, and commercial food imports need registrations, labelling in the local language and sometimes import permits. If you're importing food to sell, use a [sourcing agent](/blog/sourcing-agent-india-guide) and a proper commercial import route.
+
 ## Food shipping checklist
 
 - [ ] Every item commercially packed and labelled (or knowingly homemade)
