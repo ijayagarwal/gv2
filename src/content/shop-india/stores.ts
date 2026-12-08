@@ -65,7 +65,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
             },
             {
                 title: "Prefer well-rated sellers and Amazon-fulfilled listings",
-                text: "Amazon.in has many third-party sellers. Read the seller rating and recent reviews; returns are much harder once a parcel has left India.",
+                text: "Amazon.in has many third-party sellers. Read the seller rating and recent reviews. If something is wrong, tell Ganges before the parcel ships; returns are only practical while it is still in India.",
             },
             {
                 title: "Mind voltage and plugs on appliances",
@@ -87,7 +87,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
             },
             {
                 q: "Can I pay on Amazon.in with a foreign card?",
-                a: "Some international cards work on Amazon.in and some are declined; it depends on the card issuer and the payment gateway. Try your card first. If it fails, ask Ganges on WhatsApp about help with the purchase.",
+                a: "Some international cards work on Amazon.in and some are declined; it depends on the card issuer and the payment gateway. Try your card first. If it fails, use the Ganges Personal Shopper service from your dashboard and the team places the order for you.",
             },
             {
                 q: "Can I combine Amazon.in orders with orders from other Indian stores?",
@@ -96,7 +96,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
         ],
         relatedPosts: ["proxy-shopping-india-guide", "how-international-shipping-from-india-is-priced", "ship-spices-food-from-india-rules"],
         updated: "2026-12-08",
-        factCheck: ["Great Indian Festival / Prime Day timing", "Whether Ganges offers assisted purchase when a foreign card fails (Personal Shopper details)"],
+        factCheck: ["Great Indian Festival / Prime Day timing", "Personal Shopper fee (not published)"],
     },
     {
         slug: "flipkart",
@@ -110,7 +110,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
             ADDRESS_TIP,
             {
                 title: "Expect a mobile-number login",
-                text: "Flipkart accounts are tied to a mobile number with OTP verification. If you don't have an Indian number, check whether login with your number works, or ask Ganges about help with the purchase.",
+                text: "Flipkart accounts are tied to a mobile number with OTP verification. If you can't verify with your own number, use the Ganges Personal Shopper service and the team orders for you.",
             },
             {
                 title: "Look for the Flipkart Assured badge",
@@ -135,7 +135,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
             },
             {
                 q: "Do I need an Indian phone number for Flipkart?",
-                a: "Flipkart uses mobile-number OTP verification for accounts. Some shoppers abroad can verify with their own number; if you can't, message Ganges on WhatsApp to ask about help with the purchase.",
+                a: "Flipkart uses mobile-number OTP verification for accounts. Some shoppers abroad can verify with their own number. If you can't, use the Ganges Personal Shopper service from your dashboard and the team places the order for you.",
             },
             {
                 q: "Is it worth shipping big Flipkart items abroad?",
@@ -144,7 +144,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
         ],
         relatedPosts: ["proxy-shopping-india-guide", "volumetric-weight-explained", "courier-vs-consolidation"],
         updated: "2026-12-08",
-        factCheck: ["Flipkart login/OTP behaviour for non-Indian numbers", "Big Billion Days timing", "Personal Shopper details"],
+        factCheck: ["Flipkart login/OTP behaviour for non-Indian numbers", "Big Billion Days timing"],
     },
     {
         slug: "myntra",
@@ -182,7 +182,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
             },
             {
                 q: "What if a Myntra outfit doesn't fit?",
-                a: "Returns and exchanges with Myntra work from Indian addresses. If you might need one, message Ganges before your parcel ships; after it leaves India a return is usually impractical. Checking each brand's size chart avoids most problems.",
+                a: "Returns and exchanges with Myntra work from Indian addresses. Tell Ganges before your parcel ships and the team can return the item to Myntra from the warehouse. Once the parcel leaves India, a return is usually impractical, so check each brand's size chart first.",
             },
             {
                 q: "Can I see my Myntra order before it's shipped abroad?",
@@ -191,7 +191,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
         ],
         relatedPosts: ["indian-ethnic-wear-abroad", "indian-wedding-shopping-from-abroad", "proxy-shopping-india-guide"],
         updated: "2026-12-08",
-        factCheck: ["EORS frequency", "Whether Ganges can process store returns from the warehouse"],
+        factCheck: ["EORS frequency"],
     },
     {
         slug: "nykaa",
@@ -285,7 +285,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
         ],
         relatedPosts: ["courier-vs-consolidation", "indian-ethnic-wear-abroad", "proxy-shopping-india-guide"],
         updated: "2026-12-08",
-        factCheck: ["Meesho online payment availability for international cards", "Whether Ganges accepts COD parcels (assumed no)"],
+        factCheck: ["Meesho online payment availability for international cards", "Whether Ganges accepts COD parcels (assumed no)", "Personal Shopper as fallback for Meesho payments"],
     },
     {
         slug: "ajio",
@@ -322,7 +322,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
             },
             {
                 q: "Can I return an AJIO order from abroad?",
-                a: "AJIO returns are handled within India. If you think you may need to return something, message Ganges before your parcel ships; once it leaves India, a return is usually impractical.",
+                a: "AJIO returns are handled within India. Tell Ganges before your parcel ships and the team can send the item back to AJIO from the warehouse. Once the parcel leaves India, a return is usually impractical.",
             },
             {
                 q: "How do I keep shipping costs down when buying AJIO clothes?",
@@ -331,7 +331,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
         ],
         relatedPosts: ["indian-ethnic-wear-abroad", "courier-vs-consolidation", "proxy-shopping-india-guide"],
         updated: "2026-12-08",
-        factCheck: ["Whether AJIO offers any direct international delivery", "Store return handling at Ganges warehouse"],
+        factCheck: ["Whether AJIO offers any direct international delivery"],
     },
 ];
 

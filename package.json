@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "seo:report": "node scripts/seo-report.mts",
+    "seo:indexnow": "node scripts/indexnow.mts"
   },
   "dependencies": {
     "clsx": "^2.1.1",

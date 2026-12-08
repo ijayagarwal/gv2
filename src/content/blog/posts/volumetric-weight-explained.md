@@ -19,8 +19,7 @@ faq:
 sources:
   - label: "Ganges Refund & Cancellation Policy (charging basis)"
     url: "https://www.ganges.world/refund"
-factCheck:
-  - "Divisor used for Ganges shipments (5,000 assumed; confirm per carrier)"
+factCheck: []
 ---
 
 **Volumetric weight** (also called dimensional weight) is a weight calculated from a parcel's size: length × width × height in centimetres, divided by a carrier divisor, commonly **5,000**. Carriers compare it with the actual weight and charge for **whichever is higher**. That's why a big box of cushions can cost more to ship than a small box of books.

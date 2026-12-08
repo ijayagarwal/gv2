@@ -19,8 +19,7 @@ faq:
 sources:
   - label: "Ganges Refund & Cancellation Policy (pricing basis, insurance)"
     url: "https://www.ganges.world/refund"
-factCheck:
-  - "Volumetric divisor Ganges/its carriers use (5,000 assumed as common express standard)"
+factCheck: []
 ---
 
 International shipping from India is priced on four things: the parcel's **chargeable weight** (the greater of its actual and volumetric weight), the **destination**, the **service speed**, and **optional extras** like insurance. Duties and taxes in your country come on top. The biggest lever you control is the number and size of boxes, which is why consolidation matters so much.

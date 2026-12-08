@@ -88,7 +88,7 @@ export function ShareLinks({ path, title }: { path: string; title: string }) {
 export function PostCta({ category }: { category: string }) {
     const sourcing = category === "sourcing-and-b2b";
     return (
-        <section className="mt-16 rounded-3xl bg-navy p-8 text-white md:p-12" aria-labelledby="post-cta-title">
+        <section className="mt-16 rounded-3xl bg-navy p-8 text-white md:p-12" aria-labelledby="post-cta-title" data-cta-scope="blog" data-cta-location="blog-post-end">
             <h2 id="post-cta-title" className="font-serif text-2xl font-bold md:text-3xl">
                 {sourcing ? "Need something made or sourced in India?" : "Ready to shop India from anywhere?"}
             </h2>

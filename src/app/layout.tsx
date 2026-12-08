@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site-config";
 import { ogImagePath } from "@/lib/seo";
@@ -9,6 +8,8 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
+import { Analytics } from "@/components/analytics/analytics";
+import { BING_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION } from "@/lib/analytics-config";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -53,6 +54,11 @@ export const metadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   formatDetection: { telephone: false, email: false, address: false },
+  // Search Console / Bing Webmaster Tools ownership tags, set via env vars.
+  verification: {
+    google: GOOGLE_SITE_VERIFICATION,
+    other: BING_SITE_VERIFICATION ? { "msvalidate.01": BING_SITE_VERIFICATION } : undefined,
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -77,19 +83,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth overflow-x-hidden">
-      <head>
-        {/* Google tag (gtag.js) */}
-        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-W0MEZZ4N1K" strategy="afterInteractive" />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            gtag('config', 'G-W0MEZZ4N1K');
-          `}
-        </Script>
-      </head>
       <body className={`${inter.variable} ${playfair.variable} font-sans antialiased text-navy bg-white selection:bg-saffron selection:text-white overflow-x-hidden`}>
         <JsonLd data={organizationSchema()} />
         <Header />
@@ -97,6 +90,8 @@ export default function RootLayout({
         <Footer />
         {/* One-tap WhatsApp access on every page of the site */}
         <WhatsAppFloat />
+        {/* GA4 + site-wide CTA click tracking (see src/lib/analytics-config.ts) */}
+        <Analytics />
       </body>
     </html>
   );

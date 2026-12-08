@@ -30,7 +30,7 @@ sources:
     url: "https://www.shiprocket.in/x/connect/"
 factCheck:
   - "Re-verify every competitor row against their site before each update (last checked 2026-12-08)"
-  - "Ganges row: confirm wording for assisted purchase ('Ask on WhatsApp') and that home pickup is not offered"
+  - "Ganges row: confirm home pickup is not offered"
 ---
 
 *Disclosure: this guide is written by Ganges, a package forwarder in Jaipur. We've kept it factual: each service's features below come from its own website as of **8 December 2026**, and we don't quote other companies' prices because they change.*
@@ -47,7 +47,7 @@ A package forwarder gives you an **Indian delivery address**. You order from Ind
 
 | Service | Indian address for shoppers | Consolidation | Assisted purchase | Pickup from homes in India | Based in |
 |---|---|---|---|---|---|
-| **Ganges** | Free, with locker number | Yes, with repacking | Ask on WhatsApp | Not offered as a listed service | Jaipur |
+| **Ganges** | Free, with locker number | Yes, with repacking | Yes ("Personal Shopper") | Not offered as a listed service | Jaipur |
 | **Shoppre** | Free virtual address | Yes | Yes ("Personal Shopper") | Yes (Bengaluru) | Bengaluru |
 | **ShipIndiasey** | Free virtual address | Yes ("free consolidation") | Yes ("Help me Shop") | Yes ("Plan a Pickup") | Jaipur |
 | **Indiadel** | Yes, on sign-up | Yes ("bundle" orders) | Not stated | Not stated | Pala, Kerala |
@@ -62,6 +62,8 @@ A package forwarder gives you an **Indian delivery address**. You order from Ind
 - **Photos of each item** on request before shipping
 - **Choice of carrier** for the international leg
 - **Optional insurance** at INR 120 per INR 6,000 of insured value
+- **Personal Shopper** for when your card is declined or a store needs an Indian phone number
+- **Store returns from the warehouse**, if you ask before your parcel ships
 - **A sourcing agent service** for products not sold online, custom-made goods and bulk orders ([sourcing guide](/blog/sourcing-agent-india-guide))
 
 ## Alternatives that aren't package forwarders

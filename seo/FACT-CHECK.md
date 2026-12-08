@@ -17,7 +17,7 @@ Rules and duties change often; re-check the country guides at least every quarte
 
 ## /blog/how-international-shipping-from-india-is-priced
 
-- [ ] Volumetric divisor Ganges/its carriers use (5,000 assumed as common express standard)
+- [x] Volumetric divisor Ganges/its carriers use (5,000 assumed as common express standard) (owner confirmed 2026-12-08)
 
 ## /blog/proxy-shopping-india-guide
 
@@ -88,7 +88,7 @@ Rules and duties change often; re-check the country guides at least every quarte
 
 ## /blog/volumetric-weight-explained
 
-- [ ] Divisor used for Ganges shipments (5,000 assumed; confirm per carrier)
+- [x] Divisor used for Ganges shipments (5,000 assumed; confirm per carrier) (owner confirmed 2026-12-08)
 
 ## /shop-india/amazon-india
 
@@ -129,10 +129,10 @@ Rules and duties change often; re-check the country guides at least every quarte
 - [ ] Who pays duties: DDP or DAP
 - [ ] Storage fee after 20 free days
 - [ ] Sourcing fee
-- [ ] Personal Shopper / assisted purchase details
+- [x] Personal Shopper / assisted purchase details (owner confirmed 2026-12-08)
 - [ ] Founder names and founding month
 - [ ] Testimonials: real customers who agreed to be quoted?
 - [ ] Does Ganges ship to Israel?
 - [ ] Does Ganges offer personal-parcel pickup in India?
 - [ ] Do Blinkit / Zepto orders reach the warehouse?
-- [ ] Can Ganges handle store returns from the warehouse?
+- [x] Can Ganges handle store returns from the warehouse? (owner confirmed 2026-12-08)

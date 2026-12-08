@@ -23,7 +23,7 @@ sources:
     url: "https://www.npci.org.in/what-we-do/upi/product-overview"
 factCheck:
   - "UPI for NRIs: which countries' mobile numbers are supported in Dec 2026"
-  - "Ganges Personal Shopper / assisted purchase: confirm scope and pricing before promoting"
+  - "Ganges Personal Shopper fee (not published)"
 ---
 
 **Proxy shopping from India** means buying from Indian online stores that won't deliver abroad, using an intermediary in India. The usual method: get a free Indian address from a package forwarder, order from any store, and the forwarder receives, consolidates and ships your parcels to you. If a store won't take your payment, an **assisted-purchase** service buys on your behalf.
@@ -69,7 +69,7 @@ Options that work for many shoppers abroad:
 - **International credit or debit cards:** accepted by some stores and gateways, declined by others.
 - **UPI for NRIs:** NPCI allows some NRIs with NRE/NRO bank accounts and international mobile numbers from supported countries to use UPI.
 - **Indian bank accounts or cards**, if you still have them.
-- **Assisted purchase**, if nothing else works.
+- **Assisted purchase**, if nothing else works. Ganges calls this **Personal Shopper**: you send the links from your dashboard and the team places the order.
 
 Avoid **cash on delivery**: nobody at a warehouse can pay cash for you.
 
@@ -106,7 +106,7 @@ The [prohibited items list](/prohibited-items) is the final word for Ganges ship
 
 ## Returns: plan for them before you buy
 
-Indian stores accept returns from Indian addresses. Once your parcel leaves India, a return is rarely practical. To reduce the risk:
+Indian stores accept returns from Indian addresses, so a return is only practical while your parcel is still in India. Ganges can return items to the store from its warehouse if you ask before the parcel ships. To reduce the risk:
 
 - Use **size charts** for each brand, not your usual size.
 - Ask the forwarder for **photos** before shipping.

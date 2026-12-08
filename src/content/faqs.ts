@@ -93,7 +93,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
             {
                 id: "foreign-card",
                 question: "What if an Indian store won't accept my international card?",
-                // TODO(owner): confirm how the Personal Shopper service works and what it costs.
+                // Personal Shopper confirmed by owner 2026-12-08; fee not published yet (TODO owner).
                 answer: "Use the Ganges Personal Shopper service, available in your dashboard: tell the team what you want and they place the order for you, so you don't need an Indian payment method. You can also message Ganges on WhatsApp with product links to arrange a purchase.",
             },
             {
@@ -122,6 +122,11 @@ export const FAQ_GROUPS: FaqGroup[] = [
                 id: "see-items",
                 question: "Can I see my items before they are shipped?",
                 answer: "Yes. Ganges inspects parcels when they arrive and, on request, photographs each individual item so you can check it before it leaves India. For sourcing orders, Ganges carries out photo and video quality checks on every order before dispatch.",
+            },
+            {
+                id: "store-returns",
+                question: "Can Ganges return an item to the Indian store for me?",
+                answer: "Yes, if you ask before your parcel ships. Indian stores accept returns from Indian addresses, so while your order is still in the Ganges warehouse the team can send it back to the store for you. Once a parcel has left India, a return is usually impractical.",
             },
         ],
     },
