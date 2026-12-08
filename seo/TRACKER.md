@@ -11,7 +11,7 @@ The live tracker is **[tracker.csv](tracker.csv)**: one row per indexable URL (8
 | `indexed` | `npm run seo:report -- --inspect` | Y/N from Search Console URL Inspection |
 | `impressions_28d`, `clicks_28d`, `avg_position_28d` | `npm run seo:report` | Search Console, last 28 days |
 | `last_checked` | `npm run seo:report` | Date of the last report run |
-| `ai_cited_chatgpt` / `_perplexity` / `_gemini` / `_claude` | you, manually | Y if that assistant cited or linked this URL in the monthly [GEO prompt test](GEO-PROMPTS.md) |
+| `ai_cited_chatgpt` / `_perplexity` / `_gemini` / `_claude` | you, manually | Y if that assistant cited or linked this URL in the [GEO prompt test](GEO-PROMPTS.md) |
 | `notes` | you | Anything worth remembering (rewrites, new links, issues) |
 
 ## Weekly routine (about 20 minutes)
@@ -19,12 +19,13 @@ The live tracker is **[tracker.csv](tracker.csv)**: one row per indexable URL (8
 1. Run `npm run seo:report`. It saves `seo/reports/seo-report-<date>.md` and refreshes the metrics in `tracker.csv`.
 2. Read the **Quick wins** table: queries where a page ranks 8–20. For the top three, improve the matching section (answer the query in the first paragraph under a heading that matches it), the title, or add 2–3 internal links from related posts.
 3. Check **Pages losing clicks**. If a drop isn't seasonal, look for a competitor's new page or a SERP feature that took the click.
-4. After publishing or updating pages and deploying, run `npm run seo:indexnow -- --since <date>` to notify Bing and other IndexNow engines.
+4. Run the 10 ★ prompts in [GEO-PROMPTS.md](GEO-PROMPTS.md).
+5. After publishing or updating pages and deploying, run `npm run seo:indexnow -- --since <date>` to notify Bing and other IndexNow engines.
 
 ## Monthly routine
 
 1. Run `npm run seo:report -- --inspect` to refresh the `indexed` column. Investigate any `N` older than two weeks in Search Console → Pages.
-2. Run the 40 prompts in [GEO-PROMPTS.md](GEO-PROMPTS.md) and record citations in the `ai_cited_*` columns.
+2. Run the full 40-prompt test in [GEO-PROMPTS.md](GEO-PROMPTS.md) (the 10 ★ prompts weekly) and record citations in the `ai_cited_*` columns.
 3. In GA4, check **Reports → Engagement → Events** for `sign_up_click`, `whatsapp_click`, `source_from_india_click` and `blog_cta_click`, broken down by `page_path`, to see which pages drive actions, not just traffic.
 4. Re-check customs facts in the country guides (see [FACT-CHECK.md](FACT-CHECK.md)); bump `updated` in the post front matter when content changes.
 

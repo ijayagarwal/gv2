@@ -212,3 +212,11 @@ None found (0 `application/ld+json` blocks in the live homepage or any built pag
 | `next build` | Pass (52 routes) |
 | `tsc --noEmit` | Pass |
 | `eslint .` | **Fail — 98 errors, 292 warnings** (mostly `no-explicit-any`, `react/no-unescaped-entities`, unused imports, `no-img-element` warnings). Will be fixed as part of Phase 1 so the gate can pass. |
+
+---
+
+## Status after Phases 1–5 (2026-12-08)
+
+- Technical findings in §§1–11 were addressed in Phase 1 (canonical host, per-page metadata, structured data, sitemap/robots, images, accessibility fixes, lint now passing).
+- §12 decisions resolved by the owner: free storage = **20 days**; legal operator = **JAY PARAS AGENCIES**; Personal Shopper exists; store returns from the warehouse; volumetric divisor 5,000.
+- Everything still open is consolidated in [TODO.md](TODO.md); manual launch steps are in [MANUAL-CHECKLIST.md](MANUAL-CHECKLIST.md).
