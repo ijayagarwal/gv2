@@ -73,7 +73,7 @@ Goods from several suppliers are combined into one shipment, export paperwork is
 
 ## How Ganges works as a sourcing agent
 
-Ganges, based in Jaipur, runs exactly this process:
+Ganges, based in Jaipur and Delhi, runs exactly this process:
 
 - **Share your requirement** on WhatsApp: a photo, link, sketch or description, with quantity, budget and target date if you have them.
 - **We source and quote:** we shortlist verified makers across India, negotiate local pricing and send a transparent quote, with samples where needed.

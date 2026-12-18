@@ -33,7 +33,7 @@ factCheck:
   - "Ganges row: confirm home pickup is not offered"
 ---
 
-*Disclosure: this guide is written by Ganges, a package forwarder in Jaipur. We've kept it factual: each service's features below come from its own website as of **8 December 2026**, and we don't quote other companies' prices because they change.*
+*Disclosure: this guide is written by Ganges, a package forwarder based in Jaipur and Delhi. We've kept it factual: each service's features below come from its own website as of **8 December 2026**, and we don't quote other companies' prices because they change.*
 
 The **best package forwarding service in India** depends on what you buy and how you pay. Compare the **cost of the address**, **free storage days**, **consolidation and repacking**, **assisted purchase** for when your card fails, **insurance**, and **support**. Then get a quote for the same parcel from two or three services. Here's how the main options compare.
 
@@ -47,7 +47,7 @@ A package forwarder gives you an **Indian delivery address**. You order from Ind
 
 | Service | Indian address for shoppers | Consolidation | Assisted purchase | Pickup from homes in India | Based in |
 |---|---|---|---|---|---|
-| **Ganges** | Free, with locker number | Yes, with repacking | Yes ("Personal Shopper") | Not offered as a listed service | Jaipur |
+| **Ganges** | Free, with locker number | Yes, with repacking | Yes ("Personal Shopper") | Not offered as a listed service | Jaipur and Delhi |
 | **Shoppre** | Free virtual address | Yes | Yes ("Personal Shopper") | Yes (Bengaluru) | Bengaluru |
 | **ShipIndiasey** | Free virtual address | Yes ("free consolidation") | Yes ("Help me Shop") | Yes ("Plan a Pickup") | Jaipur |
 | **Indiadel** | Yes, on sign-up | Yes ("bundle" orders) | Not stated | Not stated | Pala, Kerala |

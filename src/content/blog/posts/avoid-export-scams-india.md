@@ -124,4 +124,4 @@ Details in [how to pay Indian suppliers safely](/blog/safe-payment-indian-suppli
 
 ## Reduce the risk with a sourcing agent
 
-A sourcing agent on the ground can vet suppliers, see the factory, inspect goods and manage payments to verified accounts. Ganges, a registered business in Jaipur, shortlists verified makers, buys at the local price and **shows you the invoice**, asks you to **approve samples before scale**, and **inspects every batch** with photos before dispatch. See the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [Ganges sourcing](/sourcing).
+A sourcing agent on the ground can vet suppliers, see the factory, inspect goods and manage payments to verified accounts. Ganges, a registered business with offices in Jaipur and Delhi, shortlists verified makers, buys at the local price and **shows you the invoice**, asks you to **approve samples before scale**, and **inspects every batch** with photos before dispatch. See the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [Ganges sourcing](/sourcing).

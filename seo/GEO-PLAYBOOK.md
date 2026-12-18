@@ -31,13 +31,14 @@ block **word for word** on every profile below (NAP = name, address, phone).
 ```
 Name:        Ganges
 Legal name:  JAY PARAS AGENCIES (sole proprietorship)
-Address:     Agra Road, Jaipur, Rajasthan, India      ← TODO(owner): full street address + PIN if you want it public
+Offices:     Jaipur and Delhi, India
+Address:     Agra Road, Jaipur, Rajasthan, India (registered office)      ← TODO(owner): full street address + PIN if you want it public
 Phone:       +91 82098 93843 (also WhatsApp)
 Email:       support@ganges.world
 Website:     https://www.ganges.world
 Founded:     late 2025                                ← TODO(owner): exact month
 Category:    Package forwarding service / Shipping service / Sourcing agent
-Short bio:   Ganges is an India-to-world shopping and sourcing service based in Jaipur.
+Short bio:   Ganges is an India-to-world shopping and sourcing service based in Jaipur and Delhi.
              Get a free Indian address, shop any Indian store, and we consolidate and
              ship your parcels worldwide. We also source custom and bulk products
              from Indian makers.

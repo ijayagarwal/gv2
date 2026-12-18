@@ -26,6 +26,7 @@ import {
     LEGAL_FORM,
     LEGAL_NAME,
     LOCATION,
+    OFFICES_DISPLAY,
     SITE_NAME,
     SITE_URL,
     SOCIAL_PROFILES,
@@ -43,6 +44,7 @@ const ADDRESS = `${LOCATION.street}, ${LOCATION.city}, ${LOCATION.region}, ${LOC
 
 const KEY_FACTS = [
     `Operated by ${LEGAL_NAME}, a ${LEGAL_FORM} registered in ${LOCATION.city}, ${LOCATION.region}, ${LOCATION.country}. Office: ${ADDRESS}.`,
+    `Offices in ${OFFICES_DISPLAY}, India.`,
     `Operating since ${FOUNDED_DISPLAY}.`,
     "Every member gets a free virtual Indian shipping address with a unique locker number.",
     `Parcels are stored free for ${FREE_STORAGE_DAYS} days in the Ganges warehouse in India.`,

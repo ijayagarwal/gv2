@@ -8,6 +8,7 @@ import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useScroll, useMotionValueEvent } from "framer-motion";
 import { NotificationBar } from "@/components/notification-bar";
+import { SignInButton } from "@/components/sign-in-notice";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { WHATSAPP_DISPLAY, WHATSAPP_MESSAGES, whatsappLink } from "@/lib/site-config";
 
@@ -103,9 +104,8 @@ export function Header() {
                                 <WhatsAppIcon className="w-4 h-4 md:w-[18px] md:h-[18px]" />
                                 <span className="hidden lg:inline">WhatsApp</span>
                             </a>
-                            <Link href="https://dashboard.ganges.world" className="hidden sm:inline text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap">
-                                Sign In
-                            </Link>
+                            {/* Dashboard under maintenance: Sign In shows a WhatsApp notice for now */}
+                            <SignInButton className="hidden sm:inline text-xs md:text-sm font-semibold text-navy hover:text-navy-light underline-offset-4 hover:underline whitespace-nowrap" />
                             <Link
                                 href="https://dashboard.ganges.world"
                                 className="bg-saffron hover:bg-saffron-light text-navy font-bold py-1.5 px-3 md:py-2.5 md:px-6 rounded-full transition-transform hover:scale-105 shadow-md hover:shadow-lg text-xs md:text-sm whitespace-nowrap"
@@ -176,8 +176,12 @@ export function Header() {
                         onClick={() => setMobileMenuOpen(false)}
                         className="flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-3.5 px-5 rounded-full transition-colors"
                     >
-                        Sign In / Sign Up
+                        Sign Up
                     </Link>
+                    <SignInButton
+                        onOpen={() => setMobileMenuOpen(false)}
+                        className="flex items-center justify-center gap-2 border border-navy/20 text-navy font-bold py-3.5 px-5 rounded-full hover:border-saffron hover:text-saffron-dark transition-colors"
+                    />
                 </div>
 
                 <div className="mt-auto">

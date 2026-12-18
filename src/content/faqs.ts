@@ -15,6 +15,7 @@ import {
     LEGAL_FORM,
     LEGAL_NAME,
     LOCATION,
+    OFFICES_DISPLAY,
     SUPPORT_EMAIL,
     WHATSAPP_DISPLAY,
 } from "@/lib/site-config";
@@ -47,7 +48,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
             {
                 id: "what-is-ganges",
                 question: "What is Ganges?",
-                answer: `Ganges is an India-to-world shopping and sourcing service based in ${LOCATION.city}, India. You get a free virtual Indian address to shop Indian online stores; Ganges receives your parcels, stores them free for ${FREE_STORAGE_DAYS} days, consolidates them and ships them worldwide. Ganges also works as a sourcing agent for custom and bulk orders.`,
+                answer: `Ganges is an India-to-world shopping and sourcing service based in ${OFFICES_DISPLAY}, India. You get a free virtual Indian address to shop Indian online stores; Ganges receives your parcels, stores them free for ${FREE_STORAGE_DAYS} days, consolidates them and ships them worldwide. Ganges also works as a sourcing agent for custom and bulk orders.`,
                 link: { href: "/how-it-works", label: "See how it works" },
             },
             {

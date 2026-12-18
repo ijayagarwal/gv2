@@ -21,7 +21,7 @@ factCheck:
   - "Natural dye and azo-free claims must be backed by supplier test reports before use in marketing"
 ---
 
-Jaipur, with the nearby printing villages of **Sanganer** and **Bagru**, is India's best-known centre for **hand block-printed textiles**. To source well, decide on **technique and fabric**, agree **MOQs per design and colourway**, approve a **strike-off or sample**, test for **colourfastness and shrinkage**, and inspect before dispatch. Ganges is based in **Jaipur**, so this is our home cluster.
+Jaipur, with the nearby printing villages of **Sanganer** and **Bagru**, is India's best-known centre for **hand block-printed textiles**. To source well, decide on **technique and fabric**, agree **MOQs per design and colourway**, approve a **strike-off or sample**, test for **colourfastness and shrinkage**, and inspect before dispatch. Ganges has an office in **Jaipur** (and in Delhi), so this is our home cluster.
 
 ## Techniques you'll meet
 

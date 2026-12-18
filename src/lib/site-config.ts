@@ -17,7 +17,7 @@ export const HAAT_URL = "https://haatglobal.com/";
  * Every claim here is already stated elsewhere on the site.
  */
 export const BRAND_DESCRIPTION =
-    "Ganges is an India-to-world cross-border shopping and sourcing service based in Jaipur, India. " +
+    "Ganges is an India-to-world cross-border shopping and sourcing service based in Jaipur and Delhi, India. " +
     "It gives international customers a free virtual Indian address to shop Indian online stores, " +
     "receives and consolidates their parcels, and ships them worldwide — and acts as a sourcing agent " +
     "that finds, custom-makes, inspects and exports products from Indian makers.";
@@ -34,6 +34,11 @@ export const SOCIAL_PROFILES = {
 export const LEGAL_NAME = "JAY PARAS AGENCIES";
 export const LEGAL_FORM = "sole proprietorship";
 
+/** Cities Ganges operates from (owner-confirmed 2026-12-18). The legal registered office stays in LOCATION. */
+export const OFFICE_CITIES = ["Jaipur", "Delhi"] as const;
+export const OFFICES_DISPLAY = "Jaipur and Delhi";
+
+/** Registered office of the legal entity (as stated in /terms). */
 export const LOCATION = {
     street: "Agra Road",
     city: "Jaipur",
@@ -65,6 +70,7 @@ export function whatsappLink(message?: string) {
 export const WHATSAPP_MESSAGES = {
     general: "Hi Ganges! I would like to know more about shopping and shipping from India.",
     support: "Hi Ganges! I need help with my shipment.",
+    signIn: "Hi Ganges! I wanted to sign in to my account, but the dashboard is under maintenance. Can you help me?",
     sourcing:
         "Hi Ganges! I want to source a product from India. Here is what I am looking for:",
     custom:

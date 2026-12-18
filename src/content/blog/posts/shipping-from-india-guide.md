@@ -141,4 +141,4 @@ It depends on the carrier and service, the destination, and how long customs tak
 
 ## Get started
 
-Ganges is a Jaipur-based service that gives you a free Indian address, consolidates your parcels and ships them worldwide. It also works as a sourcing agent for custom and bulk orders. See [how Ganges works](/how-it-works) or read the [FAQ](/faq).
+Ganges is a service based in Jaipur and Delhi that gives you a free Indian address, consolidates your parcels and ships them worldwide. It also works as a sourcing agent for custom and bulk orders. See [how Ganges works](/how-it-works) or read the [FAQ](/faq).

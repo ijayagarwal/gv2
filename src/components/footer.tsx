@@ -151,7 +151,7 @@ export function Footer() {
                             <li className="flex items-start gap-3">
                                 <MapPin className="w-5 h-5 text-saffron mt-1 shrink-0" aria-hidden="true" />
                                 <address className="not-italic text-white/60">
-                                    Jaipur, India<br />
+                                    Jaipur &amp; Delhi, India<br />
                                     (Global Operations)
                                 </address>
                             </li>

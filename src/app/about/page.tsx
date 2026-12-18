@@ -5,9 +5,9 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
 const PATH = "/about";
-const TITLE = "About Ganges: India-to-World Shopping & Sourcing, Jaipur";
+const TITLE = "About Ganges: India-to-World Shopping & Sourcing, Jaipur & Delhi";
 const DESCRIPTION =
-    "Ganges connects India's marketplaces, artisans and makers with buyers worldwide. Learn who we are, what we do and how to reach our team in Jaipur, India.";
+    "Ganges connects India's marketplaces, artisans and makers with buyers worldwide. Learn who we are, what we do and how to reach our team in Jaipur and Delhi.";
 
 export const metadata = buildMetadata({
     title: TITLE,

@@ -11,6 +11,7 @@ import {
     FOUNDING_YEAR,
     LEGAL_NAME,
     LOCATION,
+    OFFICE_CITIES,
     SITE_NAME,
     SITE_URL,
     SOCIAL_PROFILES,
@@ -46,6 +47,12 @@ export function organizationSchema(): SchemaNode {
             addressRegion: LOCATION.region,
             addressCountry: LOCATION.countryCode,
         },
+        // Registered office is `address`; the cities Ganges operates from are `location`.
+        location: OFFICE_CITIES.map((city) => ({
+            "@type": "Place",
+            name: `Ganges ${city}`,
+            address: { "@type": "PostalAddress", addressLocality: city, addressCountry: LOCATION.countryCode },
+        })),
         sameAs: Object.values(SOCIAL_PROFILES),
         contactPoint: [
             {

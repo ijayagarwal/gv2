@@ -6,6 +6,7 @@ import {
     LEGAL_FORM,
     LEGAL_NAME,
     LOCATION,
+    OFFICES_DISPLAY,
     SOCIAL_PROFILES,
     SUPPORT_EMAIL,
     WHATSAPP_DISPLAY,
@@ -20,6 +21,7 @@ export function CompanyFacts() {
     const facts: { label: string; value: React.ReactNode }[] = [
         { label: "Brand", value: "Ganges" },
         { label: "Operated by", value: `${LEGAL_NAME} (${LEGAL_FORM})` },
+        { label: "Offices", value: `${OFFICES_DISPLAY}, India` },
         { label: "Registered office", value: `${LOCATION.street}, ${LOCATION.city}, ${LOCATION.region}, ${LOCATION.country}` },
         { label: "Operating since", value: FOUNDED_DISPLAY },
         { label: "Services", value: "Virtual Indian address, package forwarding, parcel consolidation, personal shopper, sourcing agent, bulk/B2B sourcing" },
