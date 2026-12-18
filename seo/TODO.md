@@ -135,3 +135,102 @@ From [FACT-CHECK.md](FACT-CHECK.md): mostly 2026 customs details that changed re
 **/shop-india/ajio**
 - [ ] Whether AJIO offers any direct international delivery
 - [ ] Store return handling at Ganges warehouse
+
+## Added 2026-12-18 (31 new posts)
+
+**/blog/buy-indian-books-ship-abroad**
+- [ ] Legal position on importing 'India only' editions for personal use vs resale by country
+
+**/blog/customs-declaration-cn22-cn23-guide**
+- [ ] Verify UPU URL; 300 SDR limit for CN22
+
+**/blog/gold-silver-jewellery-from-india-rules**
+- [ ] Indian export rules for gold/silver jewellery by post/courier for individuals
+- [ ] Whether Ganges accepts gold jewellery (coins/bullion prohibited per site)
+
+**/blog/holi-supplies-shipping-rules**
+- [ ] Exact Holi 2027 date
+- [ ] Whether colour powders applied to skin fall under cosmetics rules in the EU/UK
+
+**/blog/importing-ayurvedic-products-rules**
+- [ ] Personal-import quantity limits by country (e.g., 3 months' supply in Australia; 90 days in Canada)
+- [ ] Verify all agency URLs
+
+**/blog/indian-kids-clothes-toys-from-abroad**
+- [ ] Verify GOV.UK children's clothing VAT notice URL
+
+**/blog/indian-shawls-pashmina-from-abroad**
+- [ ] Kashmir Pashmina GI registration (2008) and the authorised testing/labelling body
+
+**/blog/private-label-skincare-india**
+- [ ] Verify agency URLs
+- [ ] Canada cosmetic notification timing; Australia AICIS obligations — kept general
+
+**/blog/ramadan-eid-shopping-from-india**
+- [ ] Ramadan and Eid al-Fitr 2027 dates (moon-dependent)
+
+**/blog/republic-day-sale-shopping-from-abroad**
+- [ ] Store-specific sale names and dates for Jan 2027
+
+**/blog/ship-from-india-to-bahrain-guide**
+- [ ] BHD 100 threshold: confirm exact wording (≥100 vs >100) with Bahrain Customs
+
+**/blog/ship-from-india-to-france-guide**
+- [ ] French reduced TVA rates (5.5% books) — kept general in text
+- [ ] EU personal-import ban on meat/dairy applies to parcels from India
+
+**/blog/ship-from-india-to-ireland-guide**
+- [ ] Irish VAT 23% standard and 0% printed books — verify current
+- [ ] Verify Revenue URL
+
+**/blog/ship-from-india-to-japan-guide**
+- [ ] Status of Japan's ¥10,000 de minimis reform in Dec 2026 (sources conflict on timing)
+- [ ] 60% valuation rule for personal-use goods — under reform
+- [ ] Yakkan Shoumei thresholds for medicines/cosmetics
+
+**/blog/ship-from-india-to-kuwait-guide**
+- [ ] Kuwait low-value personal-shipment duty threshold (not found in research)
+- [ ] Civil ID requirement practice by carriers
+
+**/blog/ship-from-india-to-malaysia-guide**
+- [ ] Interaction of LVG tax and RM500 de minimis for unregistered sellers
+
+**/blog/ship-from-india-to-netherlands-guide**
+- [ ] Netherlands reduced BTW rate 9% (books, food) — kept general in text
+- [ ] Verify Dutch customs URL
+
+**/blog/ship-from-india-to-oman-guide**
+- [ ] Oman low-value courier exemption (not found)
+- [ ] Oman zero-rated lists updated Oct 2026 (food, medicines)
+
+**/blog/ship-from-india-to-qatar-guide**
+- [ ] Qatar personal-shipment duty threshold (QAR 1,000 vs higher figure cited)
+- [ ] Qatar VAT still not implemented at time of reading
+
+**/blog/ship-from-india-to-south-africa-guide**
+- [ ] Current SARS flat-rate duty on low-value consignments (20% historically; reform under way)
+- [ ] Whether the de minimis amendment has been enacted
+
+**/blog/ship-from-india-to-spain-guide**
+- [ ] Spain reduced IVA rates (4% books) — kept general
+- [ ] Canary Islands IGIC treatment of low-value parcels from non-EU countries
+- [ ] Verify Agencia Tributaria URL
+
+**/blog/ship-from-india-to-sweden-guide**
+- [ ] Swedish VAT rates: 25% standard; 12% food; 6% books — verify current
+- [ ] Verify Tullverket URL
+
+**/blog/ship-from-india-to-switzerland-guide**
+- [ ] Approximate value cut-offs for the CHF 5 rule (sources give CHF 62–65 at 8.1%; CHF 193 at 2.6%)
+- [ ] Swiss rules on personal imports of meat/dairy from non-EU countries (FSVO)
+
+**/blog/sourcing-block-print-textiles-jaipur**
+- [ ] Natural dye and azo-free claims must be backed by supplier test reports before use in marketing
+
+**/blog/sourcing-brassware-moradabad**
+- [ ] Food-contact rules for brass (lead limits) in EU/US/UK — buyer must verify with test reports
+
+**/blog/sourcing-furniture-jodhpur**
+- [ ] Current CITES status of Dalbergia sissoo (sheesham)
+- [ ] EU Deforestation Regulation (EUDR) application date and scope for furniture
+- [ ] Verify APHIS Lacey Act URL

@@ -1,6 +1,6 @@
 # SEO & GEO tracker
 
-The live tracker is **[tracker.csv](tracker.csv)**: one row per indexable URL (85 at launch). Open it in Excel or Google Sheets.
+The live tracker is **[tracker.csv](tracker.csv)**: one row per indexable URL (116 after the blog was doubled on 18 Dec 2026). Open it in Excel or Google Sheets.
 
 | Column | Filled by | Meaning |
 |---|---|---|

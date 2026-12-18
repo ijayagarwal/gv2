@@ -6,7 +6,7 @@ This branch makes ganges.world easy for search engines and AI assistants to craw
 
 - **Technical SEO:** one canonical host (`https://www.ganges.world`), unique metadata and social images on every page, structured data, a correct sitemap and robots file, and faster image loading.
 - **AI visibility (GEO):** `/llms.txt` and `/llms-full.txt`, short direct answers under question headings, a 24-question `/faq`, a 31-term `/glossary`, and a company-facts block.
-- **Content:** a blog system with **31 guides** and 6 store pages (`/shop-india/*`).
+- **Content:** a blog system with **62 guides** and 6 store pages (`/shop-india/*`).
 - **Tracking:** GA4 events, UTM attribution, a weekly Search Console report and IndexNow.
 - **Research and planning** in `seo/`: audit, keyword map (232 keywords), competitor research, a 12-week content calendar, trackers, and the owner TODO and checklist files.
 
@@ -53,13 +53,13 @@ No facts, prices, statistics or reviews were invented. Anything unconfirmed is l
   - Each post has a table of contents, reading time, breadcrumbs, related posts, share links and sign-up/WhatsApp CTAs.
   - BlogPosting, BreadcrumbList and FAQPage JSON-LD.
   - The build fails on malformed posts or broken internal links.
-- **31 posts:**
+- **62 posts** (31 in the first pass, 31 more on 18 Dec 2026, which doubled the blog):
   - 5 complete guides
-  - 10 country guides
+  - 23 country guides
   - Shipping and cost explainers
   - Shopping, gifting and sourcing/B2B guides
 - **About the posts:**
-  - Each runs about 1,100–1,540 words including its FAQ.
+  - The first 31 run about 1,100–1,540 words including their FAQs; the 31 added on 18 Dec run about 820–1,230.
   - 2026 customs changes are covered with official sources: US de minimis suspension, the EU €3 per-category duty, UK £135 relief removal, Dubai's AED 1,000 threshold and India's courier export reforms.
 - **Store pages:** `/shop-india` plus 6 pages (Amazon India, Flipkart, Myntra, Nykaa, Meesho, AJIO), each with store-specific tips, restricted items, HowTo and FAQ markup.
 - **Wiring:** "Blog" added to the header (Newsroom moved to the footer) and to the footer, sitemap and llms files.
@@ -85,12 +85,12 @@ No facts, prices, statistics or reviews were invented. Anything unconfirmed is l
 - `seo/TODO.md`: every open decision, unverified fact and code TODO, with file locations.
 
 ## How it was tested
-- `npx tsc --noEmit`, `npx eslint .` and `npx next build` pass. The build also validates all 31 posts and every internal link.
+- `npx tsc --noEmit`, `npx eslint .` and `npx next build` pass. The build also validates all 62 posts and every internal link.
 - On a local production server I checked:
   - Unique titles, canonicals and descriptions, and exactly one H1, on all page types.
   - The JSON-LD parses, and the FAQ markup matches the questions visible on each page.
   - Tag pages are noindex.
-  - The sitemap has 90 URLs (no tag pages); RSS has 31 items; llms.txt is served as plain text.
+  - The sitemap has 90 URLs (no tag pages); RSS has one item per post; llms.txt is served as plain text.
   - Click tracking and UTM handling were tested in headless Edge: all four events fire, and UTM tags are added to dashboard links.
 - I checked every external source link. Remaining 403/404 responses come from government sites that block automated requests (FDA, ATO, GS1 and others); they load in a browser.
 
@@ -104,6 +104,6 @@ See `seo/MANUAL-CHECKLIST.md`. The most important steps:
 
 ## Notes
 - `master` deploys were failing before this branch; that cause is outside these changes and should be checked before merging.
-- The diff is large (≈160 files) mainly because of the lint fixes, the server/client page split and 31 new Markdown posts.
+- The diff is large (≈160 files) mainly because of the lint fixes, the server/client page split and 62 new Markdown posts.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)

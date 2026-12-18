@@ -1,12 +1,14 @@
 # Content calendar: 12 weeks after launch
 
+> **Status (18 Dec 2026):** at the owner's request, all 30 planned posts below were written and published at once (plus one extra: "Buying Indian kitchenware from abroad"), doubling the blog from 31 to 62 guides. The 4 store pages, the blocked pieces and the refresh schedule are still open. Use the weekly slots for **store pages, refreshes, and promoting the published posts** on social channels (2–3 a week).
+
 *Week 1 starts Monday 14 December 2026 (assumes the SEO branch is merged and deployed the week before). 31 guides and 6 store pages are already live; this plan adds **30 posts** (2–3 per week) plus 4 store pages, filling gaps in [keywords.csv](keywords.csv).*
 
 **Rules for every piece** (see `src/content/blog/README.md`): answer-first intro, question-style H2s, 3–5 internal links including one to the pillar, an FAQ section, official sources for any rule or duty, `factCheck` notes for anything the owner must confirm, and 1,200+ words of real help. After publishing and deploying, run `npm run seo:indexnow -- --since <date>` and add the URL to [tracker.csv](tracker.csv).
 
 Pillar abbreviations for the "Links up to" column: **SHIP** = `/blog/shipping-from-india-guide`, **CUSTOMS** = `/blog/customs-duties-indian-goods-by-country`, **PROXY** = `/blog/proxy-shopping-india-guide`, **SOURCE** = `/blog/sourcing-agent-india-guide`, **CRAFT** = `/blog/buying-handicrafts-textiles-from-india`.
 
-## Plan
+## Plan (all posts published 18 Dec 2026; store pages still to do)
 
 | Wk | Publish | Title (working) | Slug | Category | Target keyword | Links up to | Notes / facts needed |
 |---|---|---|---|---|---|---|---|

@@ -143,7 +143,7 @@ export agent india,commercial,Sourcing / B2B,/sourcing,P2,Medium,low (est.),opti
 handicrafts sourcing india,commercial,Sourcing / B2B,/blog/buying-handicrafts-textiles-from-india,P2,Medium,low (est.),live,Pillar
 textile sourcing india,commercial,Sourcing / B2B,/blog/buying-handicrafts-textiles-from-india,P2,Medium,medium (est.),live,
 jewellery sourcing india,commercial,Sourcing / B2B,/sourcing,P2,Medium,low (est.),optimise,Category listed on /sourcing
-furniture sourcing india,commercial,Sourcing / B2B,/sourcing,P3,Medium,low (est.),optimise,
+furniture sourcing india,commercial,Sourcing / B2B,/blog/sourcing-furniture-jodhpur,P3,Medium,low (est.),live,
 spices sourcing from india,commercial,Sourcing / B2B,/sourcing,P3,Medium,low (est.),optimise,Food imports have destination rules; cite them
 low moq manufacturers india,commercial,Sourcing / B2B,/blog/moq-negotiation-india-suppliers,P1,Medium,low (est.),live,Indian Sourcing Agent targets this; Ganges: no minimum for most categories
 small quantity sourcing from india,commercial,Sourcing / B2B,/sourcing,P1,Low,low (est.),optimise,FAQ: minimum-order
@@ -206,7 +206,7 @@ chargeable weight vs actual weight,informational,Cost & how-to,/glossary#chargea
 how to save on international shipping from india,informational,Cost & how-to,/blog/courier-vs-consolidation,P2,Medium,medium (est.),live,No % claim until savings figure confirmed; Merged into existing post (not enough unique facts for a separate page)
 what is parcel consolidation,informational,Cost & how-to,/glossary#parcel-consolidation,P2,Medium,medium (est.),live,
 what is a package forwarder,informational,Cost & how-to,/glossary#package-forwarding,P2,Medium,medium (est.),live,
-hs code for indian handicrafts,informational,Cost & how-to,/glossary#hs-code,P3,Medium,low (est.),live,
+hs code for indian handicrafts,informational,Cost & how-to,/blog/hs-codes-common-indian-products,P3,Medium,low (est.),live,
 can i ship lithium batteries from india,informational,Cost & how-to,/prohibited-items,P3,Low,low (est.),live,
 items prohibited to ship from india,informational,Cost & how-to,/prohibited-items,P2,Medium,medium (est.),live,
 how much does it cost to ship 5 kg from india to usa,informational,Long-tail question,/usa,P2,Low,low (est.),owner-blocked,Needs published Ganges rate card or calculator output
@@ -222,8 +222,8 @@ how long does shipping from india to uae take,informational,Long-tail question,/
 can i ship pickles from india to usa,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 can i ship ghee from india to usa,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 can i send spices from india to uk,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
-can i ship ayurvedic medicine from india,informational,Long-tail question,/blog/ship-spices-food-from-india-rules,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
-can i ship gold jewellery from india,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
+can i ship ayurvedic medicine from india,informational,Long-tail question,/blog/importing-ayurvedic-products-rules,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
+can i ship gold jewellery from india,informational,Long-tail question,/blog/gold-silver-jewellery-from-india-rules,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 is it legal to export antiques from india,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 customs duty on clothes from india to uk,informational,Long-tail question,/blog/ship-from-india-to-uk-guide,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 customs duty on gifts from india to canada,informational,Long-tail question,/blog/ship-from-india-to-canada-guide,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
@@ -231,3 +231,30 @@ australia customs indian food items,informational,Long-tail question,/blog/ship-
 usa de minimis indian packages,informational,Long-tail question,/blog/ship-from-india-to-usa-guide,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 customs duty on indian goods by country,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
 do i pay customs on parcels from india,informational,Long-tail question,/blog/customs-duties-indian-goods-by-country,P2,Low,low (est.),live,Cite official customs/agri sources; flag for owner fact-check before publishing
+buy indian books online international shipping,informational,Core: forwarding & address,/blog/buy-indian-books-ship-abroad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+customs declaration form,informational,Cost & how-to,/blog/customs-declaration-cn22-cn23-guide,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+send holi colours abroad,informational,Diaspora & gifting,/blog/holi-supplies-shipping-rules,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+incoterms explained,informational,Sourcing / B2B,/blog/incoterms-for-small-importers-india,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+indian kids clothes online international shipping,informational,Core: forwarding & address,/blog/indian-kids-clothes-toys-from-abroad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+indian kitchenware online international shipping,informational,Core: forwarding & address,/blog/indian-kitchenware-from-abroad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+buy pashmina shawl from india,informational,Core: forwarding & address,/blog/indian-shawls-pashmina-from-abroad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+send pongal gifts abroad,informational,Diaspora & gifting,/blog/pongal-sankranti-gifts-abroad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+private label cosmetics india,informational,Sourcing / B2B,/blog/private-label-skincare-india,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+eid shopping from india,informational,Diaspora & gifting,/blog/ramadan-eid-shopping-from-india,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+republic day sale international shipping,informational,Core: forwarding & address,/blog/republic-day-sale-shopping-from-abroad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+sea freight from india,informational,Sourcing / B2B,/blog/sea-vs-air-freight-from-india,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to bahrain,informational,Core: country (guide),/blog/ship-from-india-to-bahrain-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to france,informational,Core: country (guide),/blog/ship-from-india-to-france-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to ireland,informational,Core: country (guide),/blog/ship-from-india-to-ireland-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to japan,informational,Core: country (guide),/blog/ship-from-india-to-japan-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to kuwait,informational,Core: country (guide),/blog/ship-from-india-to-kuwait-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to malaysia,informational,Core: country (guide),/blog/ship-from-india-to-malaysia-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to netherlands,informational,Core: country (guide),/blog/ship-from-india-to-netherlands-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to oman,informational,Core: country (guide),/blog/ship-from-india-to-oman-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to qatar,informational,Core: country (guide),/blog/ship-from-india-to-qatar-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to south africa,informational,Core: country (guide),/blog/ship-from-india-to-south-africa-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to spain,informational,Core: country (guide),/blog/ship-from-india-to-spain-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to sweden,informational,Core: country (guide),/blog/ship-from-india-to-sweden-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+customs rules shipping from india to switzerland,informational,Core: country (guide),/blog/ship-from-india-to-switzerland-guide,P2,Medium,low (est.),live,Added 2026-12-18 (blog doubling)
+block print fabric wholesale india,informational,Sourcing / B2B,/blog/sourcing-block-print-textiles-jaipur,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
+brass handicrafts wholesale india,informational,Sourcing / B2B,/blog/sourcing-brassware-moradabad,P2,Low,low (est.),live,Added 2026-12-18 (blog doubling)
