@@ -1,6 +1,7 @@
 "use client";
+/* eslint-disable @next/next/no-img-element -- 48px logo with explicit dimensions; not worth an optimisation round-trip */
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
@@ -15,7 +16,7 @@ const NAV_LINKS = [
     { name: "How It Works", href: "/how-it-works" },
     { name: "Sourcing", href: "/sourcing" },
     { name: "About Us", href: "/about" },
-    { name: "Newsroom", href: "/newsroom" },
+    { name: "Blog", href: "/blog" },
 ];
 
 export function Header() {
@@ -48,18 +49,24 @@ export function Header() {
                         <div className="flex items-center gap-3 md:gap-0">
                             {/* Mobile Toggle */}
                             <button
+                                type="button"
                                 className="md:hidden text-navy p-1 mr-2"
                                 onClick={() => setMobileMenuOpen(true)}
+                                aria-label="Open menu"
+                                aria-expanded={mobileMenuOpen}
+                                aria-controls="mobile-menu"
                             >
                                 <Menu className="w-6 h-6" />
                             </button>
 
                             {/* Logo */}
-                            <Link href="/" className="flex items-center gap-2 md:gap-3 group">
+                            <Link href="/" className="flex items-center gap-2 md:gap-3 group" aria-label="Ganges home">
                                 <div className="relative w-8 h-8 md:w-12 md:h-12 overflow-hidden rounded-full border border-navy/10">
                                     <img
                                         src="/images/Ganges_logo.png"
-                                        alt="Ganges Logo"
+                                        alt=""
+                                        width={48}
+                                        height={48}
                                         className="w-full h-full object-cover transform group-hover:scale-110 transition-transform"
                                     />
                                 </div>
@@ -70,7 +77,7 @@ export function Header() {
                         </div>
 
                         {/* Desktop Navigation */}
-                        <nav className="hidden md:flex items-center gap-8">
+                        <nav aria-label="Main" className="hidden md:flex items-center gap-8">
                             {NAV_LINKS.map((link) => (
                                 <Link
                                     key={link.name}
@@ -121,18 +128,25 @@ export function Header() {
             />
 
             {/* Sidebar Drawer */}
-            <div className={cn(
+            <div
+                id="mobile-menu"
+                role="dialog"
+                aria-modal="true"
+                aria-label="Menu"
+                aria-hidden={!mobileMenuOpen}
+                inert={!mobileMenuOpen}
+                className={cn(
                 "fixed top-0 left-0 bottom-0 w-[80%] max-w-xs bg-white shadow-2xl z-[120] md:hidden transform transition-transform duration-300 ease-in-out flex flex-col p-6 gap-6 overflow-y-auto",
                 mobileMenuOpen ? "translate-x-0" : "-translate-x-full"
             )}>
                 <div className="flex items-center justify-between mb-4">
                     <span className="text-2xl font-serif font-bold text-navy">Menu</span>
-                    <button onClick={() => setMobileMenuOpen(false)} className="p-1 text-navy">
+                    <button type="button" onClick={() => setMobileMenuOpen(false)} className="p-1 text-navy" aria-label="Close menu">
                         <X className="w-6 h-6" />
                     </button>
                 </div>
 
-                <div className="flex flex-col gap-2">
+                <nav aria-label="Mobile" className="flex flex-col gap-2">
                     {NAV_LINKS.map((link) => (
                         <Link
                             key={link.name}
@@ -143,7 +157,7 @@ export function Header() {
                             {link.name}
                         </Link>
                     ))}
-                </div>
+                </nav>
 
                 {/* WhatsApp + Auth CTAs inside the drawer */}
                 <div className="flex flex-col gap-3">
@@ -162,7 +176,14 @@ export function Header() {
                         onClick={() => setMobileMenuOpen(false)}
                         className="flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-3.5 px-5 rounded-full transition-colors"
                     >
-                        Sign In / Sign Up
+                        Sign Up
+                    </Link>
+                    <Link
+                        href="https://dashboard.ganges.world"
+                        onClick={() => setMobileMenuOpen(false)}
+                        className="flex items-center justify-center gap-2 border border-navy/20 text-navy font-bold py-3.5 px-5 rounded-full hover:border-saffron hover:text-saffron-dark transition-colors"
+                    >
+                        Sign In
                     </Link>
                 </div>
 

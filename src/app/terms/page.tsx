@@ -1,14 +1,28 @@
-import { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { JsonLd } from "@/components/seo/json-ld";
 import { WhatsAppHelpCard } from "@/components/whatsapp-help-card";
 
-export const metadata: Metadata = {
-    title: "Terms and Conditions | Ganges",
-    description: "Terms and conditions for utilizing the Ganges platform and services.",
-};
+const PAGE_TITLE = "Terms and Conditions for the Ganges Platform & Services";
+const PAGE_DESCRIPTION = "The terms and conditions that govern your Ganges account and use of our virtual Indian address, package forwarding, consolidation and sourcing services.";
+
+export const metadata = buildMetadata({
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    path: "/terms",
+    ogEyebrow: "Ganges policies",
+    ogHeadline: "Terms and Conditions",
+});
+
+const pageSchema = [
+    webPageSchema({ name: PAGE_TITLE, description: PAGE_DESCRIPTION, path: "/terms" }),
+    breadcrumbSchema([{ name: "Terms and Conditions", path: "/terms" }]),
+];
 
 export default function TermsAndConditionsPage() {
     return (
         <div className="min-h-screen bg-gray-50 pt-32 pb-24">
+            <JsonLd data={pageSchema} />
             <div className="max-w-4xl mx-auto px-6 lg:px-12 bg-white rounded-2xl shadow-sm border border-gray-100 p-8 md:p-12">
                 <h1 className="text-4xl font-serif font-bold text-navy mb-8 border-b border-gray-100 pb-6">Terms and Conditions</h1>
 
@@ -30,19 +44,19 @@ export default function TermsAndConditionsPage() {
                         We use the Personal Information you submit to operate, maintain, and provide to you the features and functionality of the Platform. We may collect and use User’s Personal Information for the following purposes:
                     </p>
                     <p>
-                        Activation of the Member's account or use of services provided by JAY PARAS AGENCIES (hereinafter “Ganges.com” or “Ganges” or the "Website" or “We” or “Us”) will represent the Member's acceptance of these Terms and the Member's authorization for Ganges.com to charge the Member's payment method for all future charges. By accessing and/or otherwise using this Website and its content, Member acknowledges that he/she has read, understood and agrees to be legally bound by these Terms.
+                        Activation of the Member&apos;s account or use of services provided by JAY PARAS AGENCIES (hereinafter “Ganges.com” or “Ganges” or the &quot;Website&quot; or “We” or “Us”) will represent the Member&apos;s acceptance of these Terms and the Member&apos;s authorization for Ganges.com to charge the Member&apos;s payment method for all future charges. By accessing and/or otherwise using this Website and its content, Member acknowledges that he/she has read, understood and agrees to be legally bound by these Terms.
                     </p>
                     <p>
                         Our Privacy Policy hereby incorporated by reference into these Terms, explains the policy applicable to the information that is collected through the Website or received directly from you.
                     </p>
                     <p>
-                        Ganges.com reserves the right, at its sole discretion, to change, modify, amend or otherwise alter these terms and conditions. It is the Member's responsibility to review the Ganges.com Terms and Conditions periodically as continued use of Ganges.com's services will constitute the Member's acceptance of any revised terms and conditions. If you disagree with modification made to these Terms and Conditions, your only recourse is to cease using the services of Ganges.com.
+                        Ganges.com reserves the right, at its sole discretion, to change, modify, amend or otherwise alter these terms and conditions. It is the Member&apos;s responsibility to review the Ganges.com Terms and Conditions periodically as continued use of Ganges.com&apos;s services will constitute the Member&apos;s acceptance of any revised terms and conditions. If you disagree with modification made to these Terms and Conditions, your only recourse is to cease using the services of Ganges.com.
                     </p>
                     <p>
                         Ganges.com prohibits any illegal activity by its Members. Any charges incurred, for legal advice or otherwise, by Ganges.com in connection with the enforcement of the law against a Member or a potential Member will be the financial responsibility of the Member or the potential Member.
                     </p>
                     <p>
-                        Membership starts the day the Member's application is received by Ganges.com. The Member represents and warrants that he/she is responsible for complying with all known applicable export and import control laws and regulations in the order and receipt of merchandise and mail under these Terms.
+                        Membership starts the day the Member&apos;s application is received by Ganges.com. The Member represents and warrants that he/she is responsible for complying with all known applicable export and import control laws and regulations in the order and receipt of merchandise and mail under these Terms.
                     </p>
 
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">3. Eligibility to Use the Website</h2>
@@ -73,10 +87,10 @@ export default function TermsAndConditionsPage() {
                         <li>You may not delete or modify any author attributions, legal notices or proprietary designations or labels.</li>
                         <li>You may not falsify the origin or source of information. You may not conduct or forward surveys, contests, chain letters, or commercial solicitations.</li>
                         <li>You may not provide personal information of another person without his or her express permission or of individuals under the age of 13.</li>
-                        <li>You may not access or attempt to access Ganges.com's information technology systems, environments, networks, files, data or accounts to which express authorization has not been obtained.</li>
+                        <li>You may not access or attempt to access Ganges.com&apos;s information technology systems, environments, networks, files, data or accounts to which express authorization has not been obtained.</li>
                         <li>You may not attempt to circumvent or subvert system or network security mechanisms.</li>
                         <li>You may not authorize or permit anyone else to access and/or use your account registration information.</li>
-                        <li>You may not use the Website in any manner that could disable, overburden, damage, or impair the Website or interfere with any other person's use of the Website.</li>
+                        <li>You may not use the Website in any manner that could disable, overburden, damage, or impair the Website or interfere with any other person&apos;s use of the Website.</li>
                         <li>You may not use any robot, spider, or other automatic device, process, or means to access the Website for any purpose.</li>
                         <li>You may not use any manual process to monitor or copy any of the material on the Website or for any other unauthorized purpose without our prior written consent.</li>
                         <li>You may not attack the Website via a denial-of-service attack or a distributed denial-of-service attack.</li>
@@ -90,7 +104,7 @@ export default function TermsAndConditionsPage() {
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">7. Terms of Service</h2>
                     <ul className="list-disc pl-6 space-y-2">
                         <li>Ganges.com will provide the Member with a Locker number at the Ganges facility in India at which the Member can have mail and/or merchandise delivered prior to export.</li>
-                        <li>Ganges.com’s services consist of acting as an agent of the Member for consolidation and export purposes, by receiving the Member's merchandise, which will be sorted, packed, and consolidated by Ganges. At the Member's direction, Ganges.com arranges for export to the Member's specified local address by an unaffiliated service provider, which acts as the freight forwarder and/or carrier for the shipment. Ganges.com does not act as an indirect air carrier of property, but rather acts as an agent of the shipper (i.e., Members).</li>
+                        <li>Ganges.com’s services consist of acting as an agent of the Member for consolidation and export purposes, by receiving the Member&apos;s merchandise, which will be sorted, packed, and consolidated by Ganges. At the Member&apos;s direction, Ganges.com arranges for export to the Member&apos;s specified local address by an unaffiliated service provider, which acts as the freight forwarder and/or carrier for the shipment. Ganges.com does not act as an indirect air carrier of property, but rather acts as an agent of the shipper (i.e., Members).</li>
                         <li>All packages received by Ganges.com will be opened by representatives of the company.</li>
                         <li>Members are responsible for all import and export obligations in the country to which all mails and packages will be sent. Members also authorize Ganges.com as its agent to authorize freight forwarder and/or carriers to conduct customs clearance and entry and to certify freight forwarder and/or carriers as the consignee solely for the purpose of designating a customs broker to perform customs clearance and entry.</li>
                         <li>Members accept that freight forwarders and/or carriers reserve the right to open and/or inspect every shipment tendered to forwarders and/or carriers on behalf of an Ganges Member.</li>
@@ -101,7 +115,7 @@ export default function TermsAndConditionsPage() {
 
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">8. Compliance with Laws</h2>
                     <p><strong>Compliance with Export and Import Laws:</strong></p>
-                    <p>The Member represents and warrants that (i) the recipient of any items consolidated by Ganges.com is the end user of any and all merchandise and mail that the Member has requested be exported through a freight forwarder or carrier to the recipient's address, or, if the Member is reselling the merchandise, the Member can identify the end users and provide Ganges.com with any requested information on such end users, (ii) any and all merchandise and mail that the Member requests be consolidated by Ganges.com will be used in the country to which the Member requests shipment, and (iii) the Member will not re-export the merchandise and mail to a different destination. The Member may not return to India or resell in or into India any food products or dietary supplements it receives through Ganges.com, and the Member shall require any recipients of the food products or dietary supplements to adhere to the same requirements.</p>
+                    <p>The Member represents and warrants that (i) the recipient of any items consolidated by Ganges.com is the end user of any and all merchandise and mail that the Member has requested be exported through a freight forwarder or carrier to the recipient&apos;s address, or, if the Member is reselling the merchandise, the Member can identify the end users and provide Ganges.com with any requested information on such end users, (ii) any and all merchandise and mail that the Member requests be consolidated by Ganges.com will be used in the country to which the Member requests shipment, and (iii) the Member will not re-export the merchandise and mail to a different destination. The Member may not return to India or resell in or into India any food products or dietary supplements it receives through Ganges.com, and the Member shall require any recipients of the food products or dietary supplements to adhere to the same requirements.</p>
 
                     <p><strong>Your Personal Information:</strong> In connection with your use of the Website and out interactions with You, We will collect information about You, including your name, contact details, and email address (your “Personal Information”), subject to obtaining your consent, to provide You with information about our services and products. We will handle your Personal Information in accordance with applicable data protection law and will maintain appropriate data security procedures designed to protect against loss or compromise of personal data.</p>
 
@@ -125,7 +139,7 @@ export default function TermsAndConditionsPage() {
                     </ul>
 
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">10. Indemnification</h2>
-                    <p>The Member agrees that he/she will remain liable for and indemnify, defend, and hold harmless Ganges.com and its shareholders, officers, directors, agents, partners, employees and independent contractors, at all times from the date hereof, from and against any and all claims, actions, damages, awards, liabilities, losses (including consequential losses), judgments, penalties, interest, fines, expenses, and/or other costs (including attorneys' charges and court costs) arising by reason of the execution hereof or the consummation of the transactions contemplated hereby.</p>
+                    <p>The Member agrees that he/she will remain liable for and indemnify, defend, and hold harmless Ganges.com and its shareholders, officers, directors, agents, partners, employees and independent contractors, at all times from the date hereof, from and against any and all claims, actions, damages, awards, liabilities, losses (including consequential losses), judgments, penalties, interest, fines, expenses, and/or other costs (including attorneys&apos; charges and court costs) arising by reason of the execution hereof or the consummation of the transactions contemplated hereby.</p>
 
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">11. Limitation of Liability</h2>
                     <p className="uppercase">UNDER NO CIRCUMSTANCES WILL ANY OF THE GANGES PARTIES BE LIABLE FOR ANY LOSS OR DAMAGE CAUSED BY YOUR RELIANCE ON INFORMATION OBTAINED THROUGH THIS WEBSITE. IT IS YOUR RESPONSIBILITY TO EVALUATE THE ACCURACY, COMPLETENESS, OR USEFULNESS OF THIS WEBSITE. IN NO EVENT SHALL ANY OF THE GANGES PARTIES BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR RELATING TO THE WEBSITE, THE CONTENT OR THIS AGREEMENT, WHETHER BASED ON WARRANTY, CONTRACT, TORT, OR ANY OTHER LEGAL THEORY. BECAUSE SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY FOR NEGLIGENCE, CONSEQUENTIAL, INCIDENTAL OR OTHER DAMAGES, IN SUCH JURISDICTIONS THE GANGES PARTIES’ LIABILITY IS LIMITED TO THE GREATEST EXTENT PERMITTED BY LAW. YOUR SOLE REMEDY FOR DISSATISFACTION WITH THIS WEBSITE IS TO STOP USING THIS WEBSITE.</p>
@@ -144,7 +158,7 @@ export default function TermsAndConditionsPage() {
                     <p>These Terms constitute the entire agreement between you and Ganges.com with respect to this Website. these Terms supersede all prior or contemporaneous communications and proposals, whether electronic, oral, or written, between you and Ganges.com with respect to this Website. Any alleged waiver of any breach of this Agreement shall not be deemed to be a waiver of any future breach.</p>
 
                     <h2 className="text-2xl font-serif font-semibold text-navy mt-10 mb-4">16. Conflict of Laws</h2>
-                    <p>These Terms and all disputes concerning these Terms shall be governed by the applicable law and the applicable regulations of India and by the applicable regulations of any agency of India, without applying conflict of law principles that would result in applying any state law or state regulation other than those of Rajasthan. The parties, in all disputes between them, consent and submit to the exclusive jurisdiction and the exclusive venue of India courts and the parties waive all claims that such jurisdiction and venue is improper or inconvenient. In all lawsuits to enforce or interpret these Terms, the parties waive all rights to a jury trial, and in such actions the prevailing party shall recover from the other party the prevailing party's costs and expenses, including the prevailing party's attorneys, experts and consultants. Notwithstanding the foregoing jurisdiction, and venue restrictions, the party in whose favour a judgment with respect to these Terms is entered shall be entitled to enforce that judgment in any jurisdiction in any venue.</p>
+                    <p>These Terms and all disputes concerning these Terms shall be governed by the applicable law and the applicable regulations of India and by the applicable regulations of any agency of India, without applying conflict of law principles that would result in applying any state law or state regulation other than those of Rajasthan. The parties, in all disputes between them, consent and submit to the exclusive jurisdiction and the exclusive venue of India courts and the parties waive all claims that such jurisdiction and venue is improper or inconvenient. In all lawsuits to enforce or interpret these Terms, the parties waive all rights to a jury trial, and in such actions the prevailing party shall recover from the other party the prevailing party&apos;s costs and expenses, including the prevailing party&apos;s attorneys, experts and consultants. Notwithstanding the foregoing jurisdiction, and venue restrictions, the party in whose favour a judgment with respect to these Terms is entered shall be entitled to enforce that judgment in any jurisdiction in any venue.</p>
                 </div>
 
                 <WhatsAppHelpCard />

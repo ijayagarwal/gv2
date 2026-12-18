@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useInView, useMotionValue, useSpring } from "framer-motion";
+import { useInView, useMotionValue, useSpring, type MotionValue } from "framer-motion";
+import { PARCELS_DELIVERED } from "@/lib/site-config";
 
 export function StatsSection() {
     const ref = useRef<HTMLDivElement>(null);
@@ -13,7 +14,7 @@ export function StatsSection() {
 
     useEffect(() => {
         if (isInView) {
-            value.set(197);
+            value.set(PARCELS_DELIVERED);
         }
     }, [isInView, value]);
 
@@ -62,10 +63,18 @@ export function StatsSection() {
     );
 }
 
-function Counter({ value }: { value: any }) {
+/**
+ * The real number is server-rendered so crawlers and no-JS readers see it.
+ * After hydration the count-up animation takes over when the section scrolls
+ * into view.
+ */
+function Counter({ value }: { value: MotionValue<number> }) {
     const ref = useRef<HTMLSpanElement>(null);
 
     useEffect(() => {
+        // Reset to 0 only if the animation hasn't started yet (i.e. the
+        // section is still off-screen), so the count-up starts from zero.
+        if (ref.current && value.get() === 0) ref.current.textContent = "0";
         return value.on("change", (latest: number) => {
             if (ref.current) {
                 ref.current.textContent = Intl.NumberFormat("en-US").format(Math.floor(latest));
@@ -73,5 +82,9 @@ function Counter({ value }: { value: any }) {
         });
     }, [value]);
 
-    return <span ref={ref} className="text-5xl sm:text-6xl md:text-8xl font-bold font-sans tabular-nums tracking-tight leading-none" />;
+    return (
+        <span ref={ref} className="text-5xl sm:text-6xl md:text-8xl font-bold font-sans tabular-nums tracking-tight leading-none">
+            {Intl.NumberFormat("en-US").format(PARCELS_DELIVERED)}
+        </span>
+    );
 }

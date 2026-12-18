@@ -5,6 +5,16 @@ import { TRADE_INSIGHTS } from '@/lib/news-data';
 const NEWS_API_KEY = process.env.NEWS_API_KEY;
 const NEWS_API_URL = 'https://newsapi.org/v2/everything';
 
+/** The fields we read from a NewsAPI /v2/everything article. */
+interface NewsApiArticle {
+    title: string;
+    description: string | null;
+    content: string | null;
+    publishedAt: string;
+    urlToImage: string | null;
+    source: { name: string };
+}
+
 export async function GET() {
     // 1. Fallback Mode: If no key, return high-quality mock data immediately.
     if (!NEWS_API_KEY) {
@@ -40,7 +50,7 @@ export async function GET() {
         };
 
         // Transform NewsAPI format to our internal NewsArticle format
-        const articles = data.articles.map((item: any, index: number) => ({
+        const articles = (data.articles as NewsApiArticle[]).map((item, index: number) => ({
             id: `live-${index}`,
             title: item.title,
             excerpt: item.description || item.content || "Click to read full story.",
@@ -53,7 +63,7 @@ export async function GET() {
         }));
 
         // Generate Ticker Headlines from the fetched articles - Clean format
-        const headlines = articles.map((art: any) => `${art.title} •`);
+        const headlines = articles.map((art) => `${art.title} •`);
 
         return NextResponse.json({ articles, headlines, source: 'api' });
 

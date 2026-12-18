@@ -1,0 +1,130 @@
+---
+title: "Sourcing Brassware from Moradabad: A Buyer's Guide"
+description: "How to source brass and metal handicrafts from Moradabad, India's brass city: product types, finishes, food-contact safety, quality checks and freight."
+category: sourcing-and-b2b
+tags: ["brassware", "metal handicrafts", "Moradabad", "sourcing"]
+keyword: "brass handicrafts wholesale india"
+secondaryKeywords: ["moradabad brass supplier", "brass decor manufacturer india", "metal handicrafts exporter india", "brass diyas wholesale"]
+published: "2026-12-18"
+updated: "2026-12-18"
+faq:
+  - q: "Why is Moradabad famous for brassware?"
+    a: "Moradabad in Uttar Pradesh has been a centre of brass and metal craft for generations and is often called the 'Brass City' (Peetal Nagri). Thousands of workshops and exporters there make decorative, religious, household and hospitality metalware."
+  - q: "Is brassware safe for food use?"
+    a: "It depends on the finish. Decorative lacquered brass isn't designed for food contact. Brass used for food or drink is traditionally lined with tin (kalai) or made to food-contact specifications. If you're importing for food use, ask for food-contact test reports that meet your market's rules."
+  - q: "How do I stop brass from tarnishing in transit?"
+    a: "Ask for a protective lacquer if the design allows, pack each piece in anti-tarnish paper or bags, add silica gel, and avoid packing items damp. Unlacquered brass will naturally darken over time; that's expected, not a defect."
+  - q: "When should I order brass diyas for Diwali retail abroad?"
+    a: "Well ahead: by early summer for sea freight, to allow for production, inspection and shipping before the Q4 retail season."
+sources: []
+factCheck:
+  - "Food-contact rules for brass (lead limits) in EU/US/UK — buyer must verify with test reports"
+---
+
+**Moradabad**, in Uttar Pradesh, is India's **"Brass City"**, with thousands of workshops making decorative, religious, household and hospitality metalware. To source well, specify the **alloy, finish and dimensions**, approve a **sample**, check **lacquer and polish**, confirm **food-contact safety** if relevant, and pack against **tarnish and dents**. Brass is heavy, so plan freight carefully.
+
+## What Moradabad makes
+
+| Category | Examples |
+|---|---|
+| Religious and festive | Diyas, puja thalis, bells, idols, urlis |
+| Home décor | Vases, planters, candle holders, wall art, lanterns |
+| Tableware and barware | Bowls, trays, cups, cocktail sets (check food-contact rules) |
+| Hospitality | Hotel décor, serving ware, signage |
+| Garden | Planters, bird baths, sculptures |
+| Hardware and fittings | Handles, knobs, hooks |
+
+Many workshops also work in **copper, aluminium, iron and mixed metals**.
+
+## Finishes and what they mean
+
+| Finish | Look | Care |
+|---|---|---|
+| High polish + lacquer | Bright gold shine | Lacquer slows tarnish; avoid abrasives |
+| Antique / oxidised | Darkened, aged look | Hides wear; consistent batch colour matters |
+| Matte or brushed | Soft sheen | Shows fingerprints less |
+| Enamel / meenakari | Coloured enamel inlay | Check for chips |
+| Unlacquered (raw) | Natural brass that patinas | Will tarnish; customers must polish |
+
+Specify the finish with **photos and a physical reference** where possible, since "antique" means different things to different workshops.
+
+## Food-contact safety
+
+If products will hold **food or drink**:
+
+- **Decorative lacquered brass isn't food-safe** by default.
+- Traditional food-use brass is often **tin-lined (kalai)**.
+- Many markets set limits on **lead and other metals** in food-contact items.
+- Ask for **food-contact test reports** to your market's standard before ordering.
+
+Don't market decorative pieces as food-safe without evidence.
+
+## Quality checks for brassware
+
+| Check | What to look for |
+|---|---|
+| Dimensions and weight | Within tolerance; weight indicates metal thickness |
+| Finish | Even polish or patina; no bubbles or peeling in lacquer |
+| Casting | No holes, cracks or rough seams |
+| Edges | No sharp edges or burrs |
+| Fit | Lids, joints and stands fit properly |
+| Packing | Anti-tarnish wrap, no metal-on-metal contact |
+
+See [quality inspection before shipping](/blog/quality-inspection-before-shipping-india).
+
+## Packing and shipping
+
+Brass is **dense and heavy**, so freight is charged on real weight:
+
+- **Small runs and samples:** air freight, consolidated with other goods.
+- **Larger orders:** sea freight usually makes more sense ([sea vs air freight](/blog/sea-vs-air-freight-from-india)).
+- **Pack each piece individually** in anti-tarnish paper, then bubble wrap.
+- **Use double-walled cartons** with dividers.
+- **Add silica gel** and keep cartons dry.
+
+Brass falls under the copper chapter of the customs tariff (see [HS codes explained](/blog/hs-codes-common-indian-products)), and duty varies by product and destination.
+
+## MOQs and pricing
+
+- **Cast items with existing moulds:** smaller orders possible.
+- **New designs:** a new mould or pattern adds cost and raises MOQs.
+- **Finishes:** specialist finishes (enamel, hand engraving) cost more.
+- **Metal prices** move with commodity markets, so ask how long a quote is valid.
+
+See [MOQs and negotiation](/blog/moq-negotiation-india-suppliers).
+
+## Sourcing brass through Ganges
+
+Ganges shortlists verified metalware workshops, negotiates local pricing and **shows you the invoice**, gets **samples approved before scale**, **inspects every batch** with photos, and **consolidates** brassware with goods from other suppliers into one shipment. [Send us your requirement](/sourcing).
+
+## Popular brass products and buyer notes
+
+| Product | Buyer notes |
+|---|---|
+| Diyas and lamps | Specify size, weight and finish; popular for Diwali (order by summer for Q4 retail) |
+| Urlis (bowls) | Diameter and depth; floating-flower displays are popular |
+| Planters | Drainage holes; indoor or outdoor finish |
+| Bells and puja items | Sound quality varies with alloy and casting |
+| Barware and tableware | Food-contact testing and lining |
+| Wall décor | Fixing hardware; weight for shipping |
+
+## Care instructions to give your customers
+
+- **Lacquered brass:** wipe with a soft dry cloth; avoid polish, which strips lacquer.
+- **Unlacquered brass:** polish with a brass cleaner or lemon and salt; patina is natural.
+- **Outdoor brass:** expect weathering; a wax coating slows it.
+- **Food-use brass:** hand wash, dry immediately; re-tinning may be needed over time.
+
+Including care cards reduces returns and complaints.
+
+## Brassware sourcing checklist
+
+- [ ] Alloy, dimensions and weight specified
+- [ ] Finish agreed with a physical or photo reference
+- [ ] Food-contact test reports (if relevant)
+- [ ] Sample approved
+- [ ] Anti-tarnish packing specified
+- [ ] Freight mode chosen by weight and volume
+- [ ] Inspection before dispatch
+
+Start with the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [buying handicrafts and textiles for resale](/blog/buying-handicrafts-textiles-from-india).

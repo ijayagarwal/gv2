@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import Link from "next/link";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll } from "framer-motion";
 import { MapPin, ShoppingBag, PackageCheck } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { WHATSAPP_MESSAGES } from "@/lib/site-config";
@@ -21,7 +21,7 @@ const STEPS = [
     },
     {
         title: "Combine packages and save up to 90% of your shipping cost",
-        description: "We store your items for free for 30 days. Consolidate multiple purchases into one box to slash international shipping rates.",
+        description: "We store your items for free for 20 days. Consolidate multiple purchases into one box to slash international shipping rates.",
         icon: PackageCheck,
     },
 ];
@@ -56,7 +56,6 @@ export function HowItWorks() {
                             key={index}
                             step={step}
                             index={index}
-                            total={STEPS.length}
                         />
                     ))}
 
@@ -79,7 +78,7 @@ export function HowItWorks() {
     );
 }
 
-function TimelineItem({ step, index, total }: { step: any, index: number, total: number }) {
+function TimelineItem({ step, index }: { step: (typeof STEPS)[number]; index: number }) {
     const isEven = index % 2 === 0;
 
     return (
