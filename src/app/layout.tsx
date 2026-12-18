@@ -9,6 +9,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { Analytics } from "@/components/analytics/analytics";
+import { DashboardMaintenanceGate } from "@/components/sign-in-notice";
 import { BING_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION } from "@/lib/analytics-config";
 
 export const viewport: Viewport = {
@@ -90,6 +91,8 @@ export default function RootLayout({
         <Footer />
         {/* One-tap WhatsApp access on every page of the site */}
         <WhatsAppFloat />
+        {/* TEMPORARY: dashboard links show a maintenance notice (DASHBOARD_MAINTENANCE in site-config) */}
+        <DashboardMaintenanceGate />
         {/* GA4 + site-wide CTA click tracking (see src/lib/analytics-config.ts) */}
         <Analytics />
       </body>

@@ -8,6 +8,12 @@
 export const SITE_URL = "https://www.ganges.world";
 export const SITE_NAME = "Ganges";
 export const DASHBOARD_URL = "https://dashboard.ganges.world";
+/**
+ * TEMPORARY (2026-12-18): the dashboard is under maintenance. While true, every
+ * link to the dashboard (Sign In, Sign Up, "Get your free Indian address"…)
+ * opens a WhatsApp notice instead. Set to false when the dashboard is back.
+ */
+export const DASHBOARD_MAINTENANCE = true;
 export const HAAT_URL = "https://haatglobal.com/";
 
 /**
@@ -70,7 +76,7 @@ export function whatsappLink(message?: string) {
 export const WHATSAPP_MESSAGES = {
     general: "Hi Ganges! I would like to know more about shopping and shipping from India.",
     support: "Hi Ganges! I need help with my shipment.",
-    signIn: "Hi Ganges! I wanted to sign in to my account, but the dashboard is under maintenance. Can you help me?",
+    dashboardMaintenance: "Hi Ganges! I wanted to sign in / sign up, but the dashboard is under maintenance. Can you help me?",
     sourcing:
         "Hi Ganges! I want to source a product from India. Here is what I am looking for:",
     custom:
