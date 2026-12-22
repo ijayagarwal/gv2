@@ -2,7 +2,7 @@
 
 Next.js 16 (App Router) site for Ganges: shop Indian stores from abroad, parcel consolidation and worldwide shipping, and a sourcing agent in India.
 
-## Getting started
+## Quick start
 
 ```bash
 npm install
