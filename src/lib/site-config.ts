@@ -57,6 +57,18 @@ export const LOCATION = {
 export const FOUNDING_YEAR = "2025";
 export const FOUNDED_DISPLAY = "late 2025";
 
+/**
+ * Sourcing Agent Service fee, as a percentage of the product cost only
+ * (owner-confirmed 2026-12-27). The single source for every page, FAQ,
+ * structured data and llms file that states the fee.
+ *  - Not charged on international shipping, customs duties or taxes (billed separately).
+ *  - Quotes are free; the fee is paid with the product cost after the customer approves the quote.
+ *  - The repeat rate applies to the same customer's second and all later sourcing orders, with no expiry.
+ *  - Applies only to the Sourcing Agent Service, not to Proxy Shopping.
+ */
+export const SOURCING_FEE_FIRST_ORDER = 15;
+export const SOURCING_FEE_REPEAT_ORDER = 10;
+
 /** Free storage period in the India warehouse (owner-confirmed 2026-12-08; matches /refund). */
 export const FREE_STORAGE_DAYS = 20;
 

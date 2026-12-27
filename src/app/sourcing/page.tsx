@@ -1,14 +1,16 @@
 import SourcingPage from "@/components/pages/sourcing-page";
 import { JsonLd } from "@/components/seo/json-ld";
 import { SourcingKnowledge } from "@/components/content/knowledge-sections";
-import { SOURCING_PROCESS } from "@/content/sourcing";
+import { SOURCING_STEPS } from "@/content/sourcing";
 import { buildMetadata } from "@/lib/seo";
 import { CORE_SERVICES, breadcrumbSchema, howToSchema, serviceSchema, webPageSchema } from "@/lib/schema";
+import { SOURCING_FEE_FIRST_ORDER, SOURCING_FEE_REPEAT_ORDER } from "@/lib/site-config";
 
 const PATH = "/sourcing";
-const TITLE = "Sourcing Agent in India for Custom & Bulk Orders | Ganges";
+const TITLE = "Sourcing Agent in India with Clear Fees | Ganges";
 const DESCRIPTION =
-    "Ganges is your sourcing agent in India: we find verified makers, negotiate local prices, get products custom-made, inspect every order and ship worldwide.";
+    `Ganges is your sourcing agent in India. We find vendors, negotiate prices, check quality and ship worldwide. ` +
+    `Clear fee: ${SOURCING_FEE_FIRST_ORDER}% on your first order, ${SOURCING_FEE_REPEAT_ORDER}% after that.`;
 
 export const metadata = buildMetadata({
     title: TITLE,
@@ -19,7 +21,11 @@ export const metadata = buildMetadata({
 });
 
 // Same steps as the "How Sourcing Works" section shown on the page.
-const STEPS = SOURCING_PROCESS.map((s) => ({ name: s.title, text: s.desc }));
+const STEPS = SOURCING_STEPS.map((s) => ({ name: s.title, text: s.desc }));
+
+// The fee is added to this page's Service structured data only; the shared
+// CORE_SERVICES descriptions used on other pages stay as they are.
+const FEE_SENTENCE = `Fee: ${SOURCING_FEE_FIRST_ORDER}% of the product cost on the first order and ${SOURCING_FEE_REPEAT_ORDER}% from the second order onwards; shipping, duties and taxes are billed separately.`;
 
 export default function Page() {
     return (
@@ -34,7 +40,9 @@ export default function Page() {
                         path: PATH,
                         steps: STEPS,
                     }),
-                    ...CORE_SERVICES.filter((s) => s.path === PATH).map(serviceSchema),
+                    ...CORE_SERVICES.filter((s) => s.path === PATH).map((s) =>
+                        serviceSchema({ ...s, description: `${s.description} ${FEE_SENTENCE}` }),
+                    ),
                 ]}
             />
             <SourcingPage>
