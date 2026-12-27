@@ -1,3 +1,126 @@
+# Ganges lead audit: Phase 0
+
+Audited 28 December 2026 against `master` (`83d96dc`), a local production build and the live site.
+Goal: qualified sourcing enquiries, B2B enquiries and sign-ups. Page counts and tool scores are not goals.
+
+**CONFIRMED** = seen in code, in a crawl or on the live site. **HYPOTHESIS** = plausible, but needs data we do not have.
+
+The earlier technical audit (7 December 2026) is kept unchanged below as the appendix. Its section numbers (§1 to §13) still work, because other files refer to them.
+
+## A. Where leads are being lost
+
+There is no `seo/data/` folder and `seo/tracker.csv` has no metrics, so nothing here is based on traffic data.
+
+| Stage | Finding | Label |
+|---|---|---|
+| Not indexed | No technical blocker found. All 121 sitemap URLs return 200 with the correct canonical and no `noindex`. | CONFIRMED |
+| Not indexed | How many pages Google has actually indexed. | Unknown: needs Search Console |
+| Indexed, no impressions | Page age and low authority are likely causes: every sitemap date is between 7 and 18 December 2026, and the business started in late 2025. | HYPOTHESIS |
+| Impressions, no clicks | Country pages and guides have overlapping titles, so Google may show the wrong one. | HYPOTHESIS |
+| Clicks, no enquiries | Sign-up is switched off, there is no enquiry form, and the live site does not state the sourcing fee. | CONFIRMED (the effect on lead numbers is unknown) |
+
+**Conclusion:** the confirmed problems are in the offer and the enquiry path, not in technical SEO. Fix those first, so that new traffic is not wasted.
+
+## B. Issues ranked by expected effect on leads
+
+The ranking is a judgement. Re-rank it when Search Console and GA4 data arrive.
+
+| # | Issue | Evidence | Fix | Files |
+|---|---|---|---|---|
+| 1 | Sign-up is switched off | `DASHBOARD_MAINTENANCE = true`, so every dashboard link opens a popup, including the homepage's main button. `dashboard.ganges.world` and `/register` both return 200. | If the dashboard works, set the flag to `false`. If not, make WhatsApp the main button until it does. | `src/lib/site-config.ts`, `src/components/hero-section.tsx` |
+| 2 | Sourcing fee is not public | The live `/sourcing`, the sourcing guide and the live `llms.txt` do not state 15% / 10%. A finished `/sourcing` update is waiting, uncommitted. | Publish the update, then add the fee to the guide, `/faq` and the llms files. | `src/components/pages/sourcing-page.tsx`, `src/content/`, `src/lib/llms.ts` |
+| 3 | No enquiry form | No working form, email service or database in the repo. Buyers can only use WhatsApp, email or phone. | Short form on `/sourcing`. The owner must choose how enquiries are delivered. | `/sourcing`, new API route |
+| 4 | Leads cannot be traced to a page | See section C. | Fix events and use page-specific WhatsApp messages. | `src/components/analytics/`, `src/lib/site-config.ts`, `src/components/whatsapp-float.tsx`, `src/components/header.tsx` |
+| 5 | No search data | No exports, and no Google or Bing verification tag on the live homepage. DNS verification is possible and cannot be seen from here. | Set up or export (section E). | `seo/data/` |
+| 6 | Homepage does not lead with sourcing | The H1 is "Shop like you are in India." and the sourcing section is sixth on the page, while sourcing is the priority service. | Give sourcing an equal or first place in the hero, and move its section up. | `src/components/hero-section.tsx`, `src/app/page.tsx` |
+| 7 | Conflicting or unsupported claims | See section D. | Owner confirms one version. Remove what cannot be supported. | See section D |
+| 8 | Country pages are near-copies | The other 34 pages share 86% to 88% of their four-word phrases with `/usa`. No rates, duty facts or FAQs. None links to a country guide, although 23 guides exist. | Improve USA, UK, UAE, Canada and Australia first, and link each to its guide. | `src/components/pages/country-page.tsx`, `src/lib/country-data.ts` |
+| 9 | Guides lack proof and detail | 62 posts have no named author and no images. The USA guide cites a news article for the de minimis change and nothing for its 2026 tariff statement, and its worked example has no numbers. | Rewrite the sourcing, USA and UK guides with official sources and labelled example figures. | `src/content/blog/posts/` |
+| 10 | Brand identity is not distinct | The Organization data has a legal name, address and social profiles, but no `alternateName` and no line separating Ganges from the river. Confusion in search or AI tools is a HYPOTHESIS. | Use one identity sentence everywhere and add `alternateName`. | `src/lib/site-config.ts`, `src/lib/schema.ts` |
+
+### Smaller issues
+
+- **Newsroom "Subscribe" form does nothing.** It has no handler and the field has no name, so addresses are lost. Remove it or connect it. (`src/components/pages/newsroom-page.tsx`)
+- **Newsroom is indexable** with mostly third-party news. The earlier `noindex` recommendation still needs a decision.
+- **The top banner is in the HTML four times**, and none of the copies is hidden from screen readers. (`src/components/notification-bar.tsx`)
+- **`dashboard.ganges.world` has no `noindex` or canonical** on its homepage, so it can compete with this site. It is a separate codebase.
+- **Four titles are over 65 characters:** `/about`, `/blog` and two posts.
+- **Page speed is unknown.** Lab runs here varied too much to use, because the test browser draws the large blur effects slowly. The YouTube video in the homepage hero and those blurs are the first things to check. HYPOTHESIS.
+
+### Checked and healthy
+
+Crawl of 121 pages: no duplicate titles or descriptions, no broken internal links, no orphans, one H1 each, all JSON-LD parses. On the live site: redirects and 404s are correct, `robots.txt` allows search and AI crawlers, and requests using the Googlebot, Bingbot, GPTBot, ClaudeBot and PerplexityBot names returned 200. Those requests came from an ordinary connection, so real crawler access should be confirmed in Search Console.
+
+## C. Tracking check
+
+Tested by clicking one link of each type on five pages, with all Google requests blocked.
+
+| Item | Result |
+|---|---|
+| WhatsApp click | Fires with page path and topic |
+| Sign-up click | Fires, but also when the maintenance popup blocks the sign-up, so GA4 overcounts |
+| Email click, phone click | Not tracked |
+| CTA position | Empty for almost every link: 0 of 17 WhatsApp and dashboard links on the homepage have one |
+| Service (sourcing / b2b / proxy) | Not sent |
+| WhatsApp message | 18 places in the code use the same general message, including the header and floating button |
+| Local and preview traffic | Counted in the live GA4 property, because nothing limits the tag to the live site |
+
+**Data warning:** automated tests on this computer on 22, 27 and 28 December ran with the live GA4 tag active. They will have added page views and `sign_up_click` events. Exclude hostname `localhost` in GA4 reports.
+
+## D. Claims that need an owner decision
+
+| Claim | Versions on the site |
+|---|---|
+| Shipping savings | "up to 80%", "60-80%", "up to 90%". No basis given |
+| Support hours | "24/7", "7 days a week", "8-23 IST", "Mon-Fri, 9am - 6pm IST" |
+| Delivery time | "3-5 days" and "3-6 days". Every country page says 3-6 |
+| Destinations | "50+ countries" against 35 country pages |
+| Price | "cheapest international shipping rates", "Most Affordable Rates" |
+| Offer | "Festive Discounts Now Live!" with no details or dates |
+| Scale | "197" parcels, "thousands of global shoppers" |
+| Testimonials | Five named customers, not yet confirmed as real and consenting |
+
+### The outside review, checked
+
+| # | Point | Result |
+|---|---|---|
+| 1 | Country pages are templates | Confirmed |
+| 2 | `/usa` competes with its guide | Partly. Titles overlap, but the text does not (0.1% shared phrases). Real competition needs Search Console data |
+| 3 | No named authors, photos or cases | Confirmed |
+| 4 | USA guide sources and example | Confirmed |
+| 5 | Our own fee is missing | Confirmed |
+| 6 | WhatsApp is the only route | Partly. Email and phone links exist, but there is no form |
+| 7 | Conflicting claims | Confirmed, except "about 40 destinations", which is not in the code |
+| 8 | Festive and 80% claims | Confirmed |
+| 9 | Brand name confusion | Plausible, not proven |
+
+## E. Data to export
+
+Save these as CSV in `seo/data/`. Use the last 3 months, or all available data if less.
+
+1. Search Console, Performance, Search results: export the Queries, Pages, Countries and Devices tabs.
+2. Search Console, Performance: filter by page for `/sourcing`, `/usa` and `/blog/ship-from-india-to-usa-guide`, and export the queries for each.
+3. Search Console, Indexing, Pages: the summary, plus the URL list for each "not indexed" reason.
+4. Search Console: the generative AI performance report, if the account has it.
+5. Search Console, Core Web Vitals: the mobile report. If it is empty, PageSpeed Insights results for `/`, `/sourcing` and `/usa`.
+6. GA4, Landing page report, with `whatsapp_click`, `sign_up_click` and `source_from_india_click`, filtered to hostname `www.ganges.world`.
+7. A simple count of WhatsApp enquiries per week: how many, for which service, and from which country. No names or numbers.
+
+## F. Missing owner inputs
+
+Founder or team names; real orders; customer reviews with permission; shipping rates and transit times; GST / IEC details; true working hours and reply time; number of destinations; the email address for enquiries.
+
+## G. Legal wording to review (not edited)
+
+- Terms §3 says the site is for commercial use only, which conflicts with selling to individual shoppers (see §12 below).
+- Terms §7 describes consolidation and export only, not sourcing or its fee.
+- The Refund page has no rule for sourcing orders that are cancelled, not delivered or fail inspection.
+- The Refund page assumes the customer buys the goods. In sourcing, Ganges buys them.
+
+---
+
+# Appendix: technical audit of 7 December 2026 (unchanged)
+
 # Ganges SEO / GEO Audit — Phase 0
 
 Audited: 7 December 2026, against branch `seo-geo-overhaul` (forked from `master` at `1e475d7`) and the live site https://www.ganges.world.
