@@ -57,7 +57,7 @@ export function ContentSection() {
 function FeatureCard({ title, description }: { title: string, description: string }) {
     return (
         <div className="p-6 sm:p-8 border border-gray-100 rounded-xl bg-cream hover:shadow-xl transition-shadow duration-300">
-            <h4 className="text-xl sm:text-2xl font-serif text-navy mb-3 sm:mb-4 font-semibold">{title}</h4>
+            <h3 className="text-xl sm:text-2xl font-serif text-navy mb-3 sm:mb-4 font-semibold">{title}</h3>
             <p className="font-sans text-sm sm:text-base text-gray-600 leading-relaxed">{description}</p>
         </div>
     );

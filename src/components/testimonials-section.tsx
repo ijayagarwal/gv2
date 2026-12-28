@@ -184,7 +184,7 @@ export function TestimonialsSection() {
                             </p>
 
                             <div className="mt-auto">
-                                <h4 className={cn("font-bold text-base sm:text-lg", style.text)}>{testimonial.name}</h4>
+                                <p className={cn("font-bold text-base sm:text-lg", style.text)}>{testimonial.name}</p>
                                 {testimonial.role && <p className={cn("font-medium text-sm mt-1", style.accent)}>{testimonial.role}</p>}
                                 <p className={cn("text-xs mt-1", style.subtext)}>{testimonial.location}</p>
                             </div>

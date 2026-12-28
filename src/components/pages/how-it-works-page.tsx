@@ -86,8 +86,11 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
             </section>
 
             {/* 2. The 4 Steps Process */}
-            <section className="py-24 px-6 md:px-12 relative">
+            <section aria-labelledby="four-steps-heading" className="py-24 px-6 md:px-12 relative">
                 <div className="max-w-7xl mx-auto">
+                    <h2 id="four-steps-heading" className="sr-only">
+                        Shop from India in four steps
+                    </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {/* Step 1 */}
                         <StepCard
@@ -305,7 +308,7 @@ function BenefitCard({ icon, title, desc, delay = 0 }: { icon: React.ReactNode, 
             className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
         >
             <div className="mb-4 [&>svg]:w-10 [&>svg]:h-10 p-4 bg-gray-50 rounded-full group-hover:bg-navy/5 transition-colors">{icon}</div>
-            <h4 className="font-bold text-navy text-xl mb-3">{title}</h4>
+            <h3 className="font-bold text-navy text-xl mb-3">{title}</h3>
             <p className="text-sm text-gray-500 leading-relaxed">{desc}</p>
         </motion.div>
     )

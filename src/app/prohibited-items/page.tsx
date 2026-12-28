@@ -39,7 +39,7 @@ export default function ProhibitedItemsPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
                     {PROHIBITED_CATEGORIES.map((category, idx) => (
                         <div key={idx} className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                            <h3 className="text-xl font-serif font-bold text-navy mb-4 border-b border-gray-50 pb-3">{category.title}</h3>
+                            <h2 className="text-xl font-serif font-bold text-navy mb-4 border-b border-gray-50 pb-3">{category.title}</h2>
                             <ul className="space-y-3">
                                 {category.items.map((item, i) => (
                                     <li key={i} className="flex items-start gap-3 text-gray-600">
