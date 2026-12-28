@@ -23,10 +23,8 @@ export const HAAT_URL = "https://haatglobal.com/";
  * Every claim here is already stated elsewhere on the site.
  */
 export const BRAND_DESCRIPTION =
-    "Ganges is an India-to-world cross-border shopping and sourcing service based in Jaipur and Delhi, India. " +
-    "It gives international customers a free virtual Indian address to shop Indian online stores, " +
-    "receives and consolidates their parcels, and ships them worldwide — and acts as a sourcing agent " +
-    "that finds, custom-makes, inspects and exports products from Indian makers.";
+    "Ganges (ganges.world) is a sourcing agent and parcel forwarding service based in Jaipur, India, " +
+    "that helps overseas buyers find, buy and ship products from India.";
 
 /** Official social profiles (used in the footer and Organization `sameAs`). */
 export const SOCIAL_PROFILES = {

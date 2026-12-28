@@ -10,12 +10,12 @@
  */
 import { COUNTRIES } from "@/lib/country-data";
 import {
+    BRAND_DESCRIPTION,
     FOUNDED_DISPLAY,
     FREE_STORAGE_DAYS,
     LEGAL_FORM,
     LEGAL_NAME,
     LOCATION,
-    OFFICES_DISPLAY,
     SOURCING_FEE_FIRST_ORDER,
     SOURCING_FEE_REPEAT_ORDER,
     SUPPORT_EMAIL,
@@ -51,7 +51,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
             {
                 id: "what-is-ganges",
                 question: "What is Ganges?",
-                answer: `Ganges is an India-to-world shopping and sourcing service based in ${OFFICES_DISPLAY}, India. You get a free virtual Indian address to shop Indian online stores; Ganges receives your parcels, stores them free for ${FREE_STORAGE_DAYS} days, consolidates them and ships them worldwide. Ganges also works as a sourcing agent for custom and bulk orders.`,
+                answer: `${BRAND_DESCRIPTION} For custom and bulk orders, we find the maker, check the goods and export them. For online shopping, you get a free Indian address, and we store your parcels free for ${FREE_STORAGE_DAYS} days, combine them and ship them to you.`,
                 link: { href: "/how-it-works", label: "See how it works" },
             },
             {

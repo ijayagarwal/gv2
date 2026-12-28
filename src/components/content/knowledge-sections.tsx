@@ -6,7 +6,7 @@ import { FaqList } from "@/components/content/faq-list";
 import { JsonLd } from "@/components/seo/json-ld";
 import { CONSOLIDATION_COMPARISON } from "@/content/comparisons";
 import { faqItems, type FaqItem } from "@/content/faqs";
-import { SOURCING_COMPARISON, SOURCING_FEE_FAQS } from "@/content/sourcing";
+import { SOURCING_COMPARISON, SOURCING_FEE_FAQS, SOURCING_NOT_NEEDED } from "@/content/sourcing";
 import { faqSchema } from "@/lib/schema";
 import { FREE_STORAGE_DAYS } from "@/lib/site-config";
 
@@ -150,6 +150,22 @@ export function SourcingKnowledge() {
             <AnswerBlock id="what-is-a-sourcing-agent" question={what.question} answer={what.answer} />
             <AnswerBlock id="sourcing-vs-shopping" {...SECTION_ANSWERS.whenToUseSourcing}>
                 <ComparisonTable table={SOURCING_COMPARISON} />
+            </AnswerBlock>
+            <AnswerBlock id="when-you-do-not-need-an-agent" question={SOURCING_NOT_NEEDED.question} answer={SOURCING_NOT_NEEDED.answer}>
+                <ul className="list-disc space-y-2 pl-5">
+                    {SOURCING_NOT_NEEDED.points.map((point) => (
+                        <li key={point.title}>
+                            <strong className="font-semibold text-navy">{point.title}.</strong> {point.desc}
+                        </li>
+                    ))}
+                </ul>
+                <p>
+                    See a{" "}
+                    <Link href="/blog/sourcing-agent-india-guide#what-a-sourcing-agent-costs" className="font-semibold text-navy underline underline-offset-4 hover:text-saffron-dark">
+                        full cost example with shipping and duty
+                    </Link>{" "}
+                    in our sourcing guide.
+                </p>
             </AnswerBlock>
             <FaqBlock title="Sourcing questions" items={[...SOURCING_FEE_FAQS, ...shared]} />
         </Wrapper>

@@ -185,3 +185,14 @@ export const SOURCING_FEE_FAQS: FaqItem[] = [
         answer: `Automatically, from your second sourcing order. The ${REPEAT}% rate then applies to every sourcing order you place after that.`,
     },
 ];
+
+/** Honest answer on /sourcing: when a buyer should not pay for an agent. */
+export const SOURCING_NOT_NEEDED = {
+    question: "When do you not need a sourcing agent?",
+    answer: "You do not need a sourcing agent if the product is sold in an Indian online store, or if you already trust a supplier who exports to your country. An agent is worth the fee when goods are custom-made, come from several makers, or must be checked before they leave India.",
+    points: [
+        { title: "Sold online in India", desc: "Use a free Indian address and pay for shipping. There is no sourcing fee." },
+        { title: "A supplier you already trust", desc: "Order directly and pay only for an inspection if you want one." },
+        { title: "One cheap, standard item", desc: "International shipping may cost more than the item itself." },
+    ],
+} as const;
