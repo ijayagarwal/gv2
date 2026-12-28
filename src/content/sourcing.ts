@@ -98,7 +98,7 @@ export const SOURCING_ASSURANCES: TitledItem[] = [
     { title: "Local Price, Not Export Price", desc: "We buy in rupees at the same price a local buyer pays, and show you the invoice." },
     { title: "Sample Before Scale", desc: "Approve a sample before we commit to a full production run." },
     { title: "Inspected Before Dispatch", desc: "Photo and video quality checks on every order, no exceptions." },
-    { title: "One Consolidated Shipment", desc: "Many suppliers, one box, one tracking number, up to 80% off shipping." },
+    { title: "One Consolidated Shipment", desc: "Many suppliers, one box, one tracking number." },
 ];
 
 /* ---------- Sourcing fee (rates live in src/lib/site-config.ts) ---------- */

@@ -25,7 +25,7 @@ export default function NotFound() {
     const countries = COUNTRIES.filter((c) => POPULAR_COUNTRIES.includes(c.slug));
 
     return (
-        <main className="min-h-screen bg-cream pt-40 pb-24 px-6">
+        <main data-cta-location="not_found" className="min-h-screen bg-cream pt-40 pb-24 px-6">
             <div className="max-w-3xl mx-auto text-center">
                 <p className="text-saffron font-bold tracking-widest uppercase text-sm mb-4">Error 404</p>
                 <h1 className="text-4xl md:text-6xl font-serif font-bold text-navy mb-6">We couldn&apos;t find that page</h1>

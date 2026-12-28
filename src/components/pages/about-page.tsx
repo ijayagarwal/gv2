@@ -17,7 +17,7 @@ import {
     Factory
 } from "lucide-react";
 import Image from "next/image";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { SUPPORT_HOURS, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { SourcingBanner } from "@/components/sourcing-banner";
 
@@ -27,7 +27,7 @@ export default function AboutPage({ children }: { children?: React.ReactNode }) 
         <main className="min-h-screen bg-white">
 
             {/* 1. HERO SECTION: The Mission */}
-            <section className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
+            <section data-cta-location="hero" className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
                 <div className="absolute inset-0 bg-noise opacity-20 pointer-events-none"></div>
                 <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-saffron/10 rounded-full blur-[150px] animate-pulse" />
 
@@ -294,7 +294,7 @@ export default function AboutPage({ children }: { children?: React.ReactNode }) 
                                         Send a Sourcing Request
                                     </WhatsAppButton>
                                 </div>
-                                <p className="text-gray-400 text-sm mt-4">Available Mon-Fri, 9am - 6pm IST</p>
+                                <p className="text-gray-400 text-sm mt-4">Available {SUPPORT_HOURS}</p>
                             </div>
 
                             <div className="flex justify-center gap-6">

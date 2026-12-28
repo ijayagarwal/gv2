@@ -5,9 +5,7 @@
  *
  * Deliberately omitted until the owner confirms one figure (the site gives
  * conflicting versions — see seo/AUDIT.md §7 and §12):
- *   - transit time (3–5 vs 3–6 days)
- *   - savings from consolidation (60–80%, 80%, 90%)
- *   - support hours (four different versions)
+ *   - savings from consolidation (percentages were removed 2026-12-28; no real orders to support one)
  *   - who pays destination duties and taxes (DDP vs DAP)
  */
 import { FREE_STORAGE_DAYS } from "@/lib/site-config";

@@ -11,7 +11,7 @@ import {
     ShieldCheck,
     Sparkles,
 } from "lucide-react";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { OFFICES_DISPLAY, SOURCING_FEE_FIRST_ORDER, SOURCING_FEE_REPEAT_ORDER, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 const CAPABILITIES = [
@@ -39,7 +39,7 @@ const CAPABILITIES = [
 
 export function SourcingSection() {
     return (
-        <section className="relative py-16 sm:py-20 md:py-24 bg-white overflow-hidden">
+        <section data-cta-location="sourcing_section" className="relative py-16 sm:py-20 md:py-24 bg-white overflow-hidden">
             {/* Soft decor */}
             <div className="absolute -top-24 -left-24 w-[400px] h-[400px] bg-saffron/10 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute bottom-0 right-0 w-[380px] h-[380px] bg-navy/5 rounded-full blur-3xl pointer-events-none" />
@@ -119,6 +119,10 @@ export function SourcingSection() {
                                 Textiles, jewellery, handicrafts, furniture, spices, machinery parts,
                                 packaging, private-label goods — if it is made in India, we can find it,
                                 get it crafted to your spec, inspect it and ship it to your door.
+                            </p>
+                            <p className="mt-4 text-white/80 text-sm sm:text-base leading-relaxed">
+                                <strong className="text-saffron font-semibold">Our fee: {SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order, {SOURCING_FEE_REPEAT_ORDER}% from your second.</strong>{" "}
+                                Quotes are free. Our team works from {OFFICES_DISPLAY}.
                             </p>
                         </div>
 

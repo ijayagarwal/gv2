@@ -52,7 +52,7 @@ export default async function BlogPostPage({ params }: Props) {
     const related = relatedPosts(post);
 
     return (
-        <main className="min-h-screen bg-cream">
+        <main className="min-h-screen bg-cream" data-page-service={post.category === "sourcing-and-b2b" ? "sourcing" : "proxy"}>
             <JsonLd
                 data={[
                     blogPostingSchema({
@@ -175,7 +175,7 @@ export default async function BlogPostPage({ params }: Props) {
                         <ShareLinks path={path} title={post.title} />
                     </div>
 
-                    <PostCta category={post.category} />
+                    <PostCta category={post.category} path={path} />
                 </article>
 
                 {post.toc.length > 2 && (

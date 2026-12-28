@@ -1,4 +1,4 @@
-import { WHATSAPP_DISPLAY, WHATSAPP_MESSAGES, SUPPORT_EMAIL } from "@/lib/site-config";
+import { SUPPORT_EMAIL, SUPPORT_HOURS, WHATSAPP_DISPLAY, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 /**
@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/whatsapp-button";
  */
 export function WhatsAppHelpCard({
     title = "Still have questions?",
-    description = "Our team replies on WhatsApp, usually within a few hours — for shipping, sourcing or anything else about buying from India.",
+    description = `Our team is on WhatsApp ${SUPPORT_HOURS}, for shipping, sourcing or anything else about buying from India.`,
     message = WHATSAPP_MESSAGES.support,
 }: {
     title?: string;
@@ -15,7 +15,7 @@ export function WhatsAppHelpCard({
     message?: string;
 }) {
     return (
-        <div className="mt-12 rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-6 justify-between">
+        <div data-cta-location="help_card" className="mt-12 rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-6 justify-between">
             <div>
                 <h3 className="text-xl font-serif font-bold text-navy mb-2">{title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed max-w-xl">{description}</p>

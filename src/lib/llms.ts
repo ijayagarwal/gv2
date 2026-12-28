@@ -138,10 +138,6 @@ function table({ caption, columns, rows }: ComparisonTable): string[] {
     ];
 }
 
-// "Up to 80% off shipping" is disputed on the site (60–80 / 80 / 90%) and
-// stays out of AI-facing text until the owner confirms one number.
-const withoutDisputedSavings = (s: string) => s.replace(/,\s*up to \d+% off shipping/i, "");
-
 export function buildLlmsFullTxt(): string {
     return [
         `# ${SITE_NAME}: full fact sheet`,
@@ -179,7 +175,7 @@ export function buildLlmsFullTxt(): string {
         "",
         "Assurances:",
         "",
-        ...SOURCING_ASSURANCES.map((a) => `- ${a.title}: ${withoutDisputedSavings(a.desc)}`),
+        ...SOURCING_ASSURANCES.map((a) => `- ${a.title}: ${a.desc}`),
         "",
         ...table(PROXY_VS_SOURCING),
         "",

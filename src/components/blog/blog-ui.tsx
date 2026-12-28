@@ -3,7 +3,14 @@ import { ArrowRight, Clock } from "lucide-react";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { blogCategory } from "@/content/blog/categories";
 import type { BlogPostMeta } from "@/lib/blog";
-import { DASHBOARD_URL, SITE_URL, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import {
+    DASHBOARD_URL,
+    OFFICES_DISPLAY,
+    SITE_URL,
+    SOURCING_FEE_FIRST_ORDER,
+    SOURCING_FEE_REPEAT_ORDER,
+    WHATSAPP_MESSAGES,
+} from "@/lib/site-config";
 
 export function formatDate(iso: string) {
     return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -85,10 +92,10 @@ export function ShareLinks({ path, title }: { path: string; title: string }) {
 }
 
 /** End-of-post call to action. Sourcing posts lead with WhatsApp; shipping posts with sign-up. */
-export function PostCta({ category }: { category: string }) {
+export function PostCta({ category, path }: { category: string; path: string }) {
     const sourcing = category === "sourcing-and-b2b";
     return (
-        <section className="mt-16 rounded-3xl bg-navy p-8 text-white md:p-12" aria-labelledby="post-cta-title" data-cta-scope="blog" data-cta-location="blog-post-end">
+        <section className="mt-16 rounded-3xl bg-navy p-8 text-white md:p-12" aria-labelledby="post-cta-title" data-cta-scope="blog" data-cta-location="blog_post_end">
             <h2 id="post-cta-title" className="font-serif text-2xl font-bold md:text-3xl">
                 {sourcing ? "Need something made or sourced in India?" : "Ready to shop India from anywhere?"}
             </h2>
@@ -97,6 +104,12 @@ export function PostCta({ category }: { category: string }) {
                     ? "Send Ganges a photo, link or description on WhatsApp. We find the maker, inspect the goods and ship them to you."
                     : "Get a free Indian address in minutes, shop any Indian store, and Ganges consolidates and ships your parcels to your door."}
             </p>
+            {sourcing && (
+                <p className="mt-3 max-w-2xl text-white/75">
+                    <strong className="font-semibold text-saffron">Our fee: {SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order, {SOURCING_FEE_REPEAT_ORDER}% from your second.</strong>{" "}
+                    Quotes are free. Our team works from {OFFICES_DISPLAY}.
+                </p>
+            )}
             <div className="mt-8 flex flex-wrap gap-4">
                 {sourcing ? (
                     <>
@@ -116,7 +129,7 @@ export function PostCta({ category }: { category: string }) {
                         >
                             Get your free Indian address <ArrowRight className="h-4 w-4" aria-hidden />
                         </a>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} variant="outline" size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.guide(`${SITE_URL}${path}`)} variant="outline" size="lg">
                             Ask on WhatsApp
                         </WhatsAppButton>
                     </>

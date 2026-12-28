@@ -164,7 +164,7 @@ export default function NewsroomPage() {
             </section>
 
             {/* 4. Newsletter CTA */}
-            <section className="bg-saffron py-20 px-6 text-center">
+            <section data-cta-location="final_cta" className="bg-saffron py-20 px-6 text-center">
                 <div className="max-w-3xl mx-auto">
                     <Newspaper className="w-12 h-12 text-navy mx-auto mb-6" />
                     <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">

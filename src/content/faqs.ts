@@ -16,11 +16,14 @@ import {
     LEGAL_NAME,
     LOCATION,
     OFFICES_DISPLAY,
+    SOURCING_FEE_FIRST_ORDER,
+    SOURCING_FEE_REPEAT_ORDER,
     SUPPORT_EMAIL,
+    SUPPORT_HOURS,
     WHATSAPP_DISPLAY,
 } from "@/lib/site-config";
 
-export const FAQ_LAST_REVIEWED = "2026-12-08";
+export const FAQ_LAST_REVIEWED = "2026-12-28";
 
 export interface FaqItem {
     id: string;
@@ -66,7 +69,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
             {
                 id: "contact-ganges",
                 question: "How do I contact Ganges?",
-                answer: `The fastest way is WhatsApp on ${WHATSAPP_DISPLAY}, which is also the Ganges phone number. You can email ${SUPPORT_EMAIL} for support, shipping questions or sourcing requests. The WhatsApp button on every page of the website opens a chat with the team.`,
+                answer: `The fastest way is WhatsApp on ${WHATSAPP_DISPLAY}, which is also the Ganges phone number. You can email ${SUPPORT_EMAIL} for support, shipping questions or sourcing requests. The team is available ${SUPPORT_HOURS}. The WhatsApp button on every page of the website opens a chat.`,
                 link: { href: "/about#contact", label: "All contact details" },
             },
         ],
@@ -194,6 +197,12 @@ export const FAQ_GROUPS: FaqGroup[] = [
                 link: { href: "/sourcing", label: "Sourcing categories" },
             },
             {
+                id: "sourcing-fee",
+                question: "How much does the Ganges sourcing service cost?",
+                answer: `The sourcing fee is ${SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order and ${SOURCING_FEE_REPEAT_ORDER}% from your second order onwards. Quotes are free. International shipping, customs duties and taxes are billed separately.`,
+                link: { href: "/sourcing#fees", label: "See the fees and an example" },
+            },
+            {
                 id: "sourcing-quality",
                 question: "How does Ganges check the quality of sourced products?",
                 answer: "You approve a sample before a full production run, and every order gets photo and video quality checks before it leaves India. Ganges buys at local rupee prices, the same a local buyer pays, and shows you the supplier invoice so you can see what the goods cost.",
@@ -228,10 +237,7 @@ export function faqItems(ids: string[]): FaqItem[] {
  * Each needs an owner decision (see seo/AUDIT.md §12).
  */
 export const OPEN_QUESTIONS = [
-    "How long does delivery from India take? (site says both 3–5 and 3–6 days)",
-    "How much can I save with consolidation? (site says 60–80%, up to 80% and up to 90%)",
+    "How much can I save with consolidation? (percentages removed 2026-12-28; needs real orders)",
     "Who pays customs duties and import taxes — Ganges (DDP) or the recipient (DAP)?",
     "What are the storage fees after the free period?",
-    "What does the sourcing service cost (commission or flat fee)?",
-    "What are support hours? (site says 8–23 IST, Mon–Fri 9–6 IST, 7 days a week, and 24/7)",
 ] as const;

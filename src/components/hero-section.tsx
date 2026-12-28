@@ -42,7 +42,7 @@ export function HeroSection() {
     }, []);
 
     return (
-        <section className="relative min-h-[100svh] lg:min-h-[100vh] flex items-center bg-navy overflow-hidden pt-20">
+        <section data-cta-location="hero" className="relative min-h-[100svh] lg:min-h-[100vh] flex items-center bg-navy overflow-hidden pt-20">
             {/* Background Video */}
             <div className="absolute top-0 left-0 w-full h-full z-0 overflow-hidden bg-navy pointer-events-none">
                 {isMounted && (

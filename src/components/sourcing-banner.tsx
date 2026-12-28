@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Hammer, PackageSearch, ShieldCheck } from "lucide-react";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { OFFICES_DISPLAY, SOURCING_FEE_FIRST_ORDER, SOURCING_FEE_REPEAT_ORDER, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 /**
@@ -16,7 +16,7 @@ export function SourcingBanner({ countryName }: { countryName?: string }) {
         : WHATSAPP_MESSAGES.sourcing;
 
     return (
-        <section className="py-16 sm:py-20 px-4 sm:px-6 md:px-12 bg-cream">
+        <section data-cta-location="sourcing_banner" className="py-16 sm:py-20 px-4 sm:px-6 md:px-12 bg-cream">
             <div className="max-w-7xl mx-auto">
                 <div className="rounded-3xl bg-white border border-navy/10 shadow-sm overflow-hidden">
                     <div className="grid grid-cols-1 lg:grid-cols-5">
@@ -43,6 +43,11 @@ export function SourcingBanner({ countryName }: { countryName?: string }) {
                                 <BannerPoint icon={<Hammer />} text="Custom manufacturing and private label" />
                                 <BannerPoint icon={<ShieldCheck />} text="Quality checks before dispatch" />
                             </ul>
+
+                            <p className="mb-6 rounded-2xl border border-saffron/30 bg-saffron/10 px-5 py-4 text-sm sm:text-base leading-relaxed text-navy/80">
+                                <strong className="text-navy font-semibold">Our fee: {SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order, {SOURCING_FEE_REPEAT_ORDER}% from your second.</strong>{" "}
+                                Quotes are free. Our team works from {OFFICES_DISPLAY}.
+                            </p>
 
                             <div className="flex flex-col sm:flex-row gap-3">
                                 <WhatsAppButton message={message} size="md" className="w-full sm:w-auto">

@@ -32,7 +32,7 @@ export function ContentSection() {
                 </div>
 
                 {/* Global Hub Visual (Abstract) */}
-                <div className="bg-navy rounded-2xl p-6 sm:p-8 md:p-12 text-center relative overflow-hidden text-white">
+                <div data-cta-location="ready_to_experience" className="bg-navy rounded-2xl p-6 sm:p-8 md:p-12 text-center relative overflow-hidden text-white">
                     <div className="absolute inset-0 opacity-10 bg-[url('/images/Ganges_logo.png')] bg-center bg-no-repeat bg-contain transform scale-150"></div>
                     <div className="relative z-10">
                         <h3 className="text-2xl sm:text-3xl font-serif mb-4 sm:mb-6">Ready to Experience Ganges?</h3>

@@ -20,7 +20,7 @@ import {
 import { LogoMarquee } from "@/components/logo-marquee";
 import { SourcingBanner } from "@/components/sourcing-banner";
 import { WhatsAppButton } from "@/components/whatsapp-button";
-import { DASHBOARD_URL, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { DASHBOARD_URL, DELIVERY_TIME, WHATSAPP_MESSAGES } from "@/lib/site-config";
 
 /**
  * Shared template for every "Shop from India and ship to <country>" page.
@@ -32,7 +32,7 @@ export function CountryPage({ country }: { country: CountryData }) {
     return (
         <main className="min-h-screen bg-cream overflow-hidden">
             {/* 1. Hero Section */}
-            <section className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
+            <section data-cta-location="hero" className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
                 <div className="absolute inset-0 opacity-20 bg-noise pointer-events-none"></div>
                 <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-saffron/10 rounded-full blur-[120px]" />
 
@@ -78,7 +78,7 @@ export function CountryPage({ country }: { country: CountryData }) {
                         <a href={DASHBOARD_URL} className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
                             Get Your Free Indian Address <ArrowRight className="w-5 h-5" aria-hidden="true" />
                         </a>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.country(country.name)} size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.country(place)} size="lg">
                             Chat on WhatsApp
                         </WhatsAppButton>
                     </div>
@@ -124,7 +124,7 @@ export function CountryPage({ country }: { country: CountryData }) {
                         <StepCard number="01" title="Get Address" desc="Sign up and get your FREE virtual Indian shipping address instantly." />
                         <StepCard number="02" title="Shop Online" desc="Shop from Amazon.in, Myntra, etc. and ship to your Ganges address." />
                         <StepCard number="03" title="We Receive" desc="We receive, inspect, and store your packages for up to 20 days FREE." />
-                        <StepCard number="04" title="We Ship" desc={`We consolidate and ship to ${place} in 3-6 days.`} />
+                        <StepCard number="04" title="We Ship" desc={`We consolidate and ship to ${place} in ${DELIVERY_TIME}.`} />
                     </ol>
                 </div>
             </section>
@@ -136,9 +136,9 @@ export function CountryPage({ country }: { country: CountryData }) {
                     <span className="text-saffron font-bold tracking-wider uppercase">Exclusive Benefits</span>
                 </div>
                 <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <BenefitItem icon={<ShoppingBag />} title="Consolidation" desc="Combine packages, save up to 80%." />
+                    <BenefitItem icon={<ShoppingBag />} title="Consolidation" desc="Combine packages and pay for one shipment." />
                     <BenefitItem icon={<Clock />} title="20-Day Free Storage" desc="Store for free, shop at your pace." />
-                    <BenefitItem icon={<Plane />} title="Fast Shipping" desc="Global delivery in 3-6 days." />
+                    <BenefitItem icon={<Plane />} title="Fast Shipping" desc={`Global delivery in ${DELIVERY_TIME}.`} />
                     <BenefitItem icon={<MapPin />} title="Virtual Address" desc="Your own locker in India." />
                     <BenefitItem icon={<ShieldCheck />} title="Photo Updates" desc="See items before we ship." />
                     <BenefitItem icon={<DollarSign />} title="Low Rates" desc="Competitive international shipping rates." />
@@ -146,7 +146,7 @@ export function CountryPage({ country }: { country: CountryData }) {
             </section>
 
             {/* 4b. Sourcing Agent Service */}
-            <SourcingBanner countryName={country.name} />
+            <SourcingBanner countryName={place} />
 
             {/* 5. Stores Marquee */}
             <LogoMarquee />

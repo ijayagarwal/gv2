@@ -4,7 +4,7 @@
 
 const OFFERS = [
     "❤️ from India to the World",
-    "Save up to 80% on International Shipping",
+    "Combine Parcels, Pay for One Shipment",
     "Your Trusted Sourcing Agent in India",
     "Shop Single Items or Bulk B2B",
     "Custom-Crafted Products, Made to Your Spec",
