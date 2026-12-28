@@ -45,7 +45,8 @@ export default function Page() {
                     ),
                 ]}
             />
-            <SourcingPage>
+            {/* Built without RESEND_API_KEY, the page has no form: it could not deliver anything. */}
+            <SourcingPage enquiryForm={Boolean(process.env.RESEND_API_KEY?.trim())}>
                 <SourcingKnowledge />
             </SourcingPage>
         </>

@@ -35,8 +35,10 @@ import { COUNTRIES, flagAt } from "@/lib/country-data";
 import {
     SOURCING_FEE_FIRST_ORDER as FEE_FIRST,
     SOURCING_FEE_REPEAT_ORDER as FEE_REPEAT,
+    SUPPORT_HOURS,
     WHATSAPP_MESSAGES,
 } from "@/lib/site-config";
+import { EnquiryForm } from "@/components/enquiry-form";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { LogoMarquee } from "@/components/logo-marquee";
 import {
@@ -71,17 +73,18 @@ const ASSURANCES = SOURCING_ASSURANCES.map((item, i) => ({
     icon: [BadgeIndianRupee, ClipboardCheck, Camera, PackageCheck][i],
 }));
 
-/** "See our fees": smooth-scroll to #fees (instant if the visitor prefers less motion) and move focus there. */
-function scrollToFees(e: React.MouseEvent<HTMLAnchorElement>) {
+/** For "#section" links: smooth-scroll there (instant if the visitor prefers less motion) and focus its "#section-heading". */
+function scrollToSection(e: React.MouseEvent<HTMLAnchorElement>) {
     if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    const section = document.getElementById("fees");
+    const id = e.currentTarget.hash.slice(1);
+    const section = document.getElementById(id);
     if (!section) return;
     e.preventDefault();
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     // "instant", not "auto": <html> has scroll-smooth, which "auto" would inherit.
     section.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth", block: "start" });
-    window.history.pushState(null, "", "#fees");
-    document.getElementById("fees-heading")?.focus({ preventScroll: true });
+    window.history.pushState(null, "", `#${id}`);
+    document.getElementById(`${id}-heading`)?.focus({ preventScroll: true });
 }
 
 /** Splits "₹15,000 (15%)" so the percentage can drop to its own line on narrow screens. */
@@ -95,15 +98,18 @@ function FeeCell({ value }: { value: string }) {
     );
 }
 
-/** `children` is server-rendered explainer/FAQ content, placed before the closing CTA. */
-export default function SourcingPage({ children }: { children?: React.ReactNode }) {
+/**
+ * `children` is server-rendered explainer/FAQ content, placed before the closing CTA.
+ * `enquiryForm` shows the form; it stays off until email delivery is set up.
+ */
+export default function SourcingPage({ children, enquiryForm = false }: { children?: React.ReactNode; enquiryForm?: boolean }) {
     const [, ...exampleHeaders] = SOURCING_FEE_EXAMPLE.columns;
     const lastExampleRow = SOURCING_FEE_EXAMPLE.rows.length - 1;
 
     return (
         <main className="min-h-screen bg-cream overflow-hidden">
             {/* 1. Hero */}
-            <section className="relative pt-32 pb-20 px-4 sm:px-6 md:px-12 bg-navy text-white overflow-hidden">
+            <section data-cta-location="hero" className="relative pt-32 pb-20 px-4 sm:px-6 md:px-12 bg-navy text-white overflow-hidden">
                 <div className="absolute inset-0 opacity-20 bg-noise pointer-events-none" />
                 <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-saffron/10 rounded-full blur-[120px]" />
                 <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-sky-500/10 rounded-full blur-[100px]" />
@@ -153,7 +159,7 @@ export default function SourcingPage({ children }: { children?: React.ReactNode 
                         </span>
                         <a
                             href="#fees"
-                            onClick={scrollToFees}
+                            onClick={scrollToSection}
                             className="inline-flex items-center gap-1 rounded font-semibold text-saffron underline underline-offset-4 decoration-saffron/50 hover:decoration-saffron focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron"
                         >
                             See our fees <ArrowDown className="w-4 h-4" aria-hidden="true" />
@@ -177,8 +183,20 @@ export default function SourcingPage({ children }: { children?: React.ReactNode 
                         </Link>
                     </motion.div>
 
+                    {enquiryForm && (
+                        <p className="mt-6">
+                            <a
+                                href="#enquiry"
+                                onClick={scrollToSection}
+                                className="inline-flex items-center gap-1 rounded font-semibold text-white underline underline-offset-4 decoration-white/50 hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron"
+                            >
+                                Prefer email? Fill in a short form <ArrowDown className="w-4 h-4" aria-hidden="true" />
+                            </a>
+                        </p>
+                    )}
+
                     <p className="text-white/60 text-sm mt-6">
-                        Free quote · No minimum order for most categories · Replies within a few hours, 7 days a week
+                        Free quote · No minimum order for most categories · Support {SUPPORT_HOURS}
                     </p>
                 </div>
             </section>
@@ -401,8 +419,46 @@ export default function SourcingPage({ children }: { children?: React.ReactNode 
                 </div>
             </section>
 
+            {/* 4b. Enquiry form, beside WhatsApp */}
+            {enquiryForm && (
+                <section
+                    id="enquiry"
+                    aria-labelledby="enquiry-heading"
+                    className="scroll-mt-28 py-20 px-4 sm:px-6 md:px-12 bg-cream border-t border-navy/10"
+                >
+                    <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14">
+                        <div className="lg:col-span-2 lg:pt-6">
+                            <h2
+                                id="enquiry-heading"
+                                tabIndex={-1}
+                                className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4 outline-none"
+                            >
+                                Tell Us What You Need
+                            </h2>
+                            <p className="text-navy/75 text-lg leading-relaxed">
+                                Fill in this short form and we will reply by email with questions or a quote. The quote is
+                                free.
+                            </p>
+                            <div className="mt-8 rounded-2xl border border-navy/10 bg-white p-6">
+                                <h3 className="font-bold text-navy">Prefer WhatsApp?</h3>
+                                <p className="mt-1.5 mb-5 text-sm text-navy/75">
+                                    Send a photo or a link and chat with our team. {SUPPORT_HOURS}.
+                                </p>
+                                <WhatsAppButton message={WHATSAPP_MESSAGES.sourcing} className="w-full sm:w-auto">
+                                    Send Your Requirement
+                                </WhatsAppButton>
+                            </div>
+                        </div>
+                        <div className="lg:col-span-3">
+                            <EnquiryForm />
+                        </div>
+                    </div>
+                </section>
+            )}
+
             {/* 5. Buying for a business */}
             <section
+                data-cta-location="business"
                 aria-labelledby="business-heading"
                 className="relative py-16 md:py-20 px-4 sm:px-6 md:px-12 bg-navy text-white overflow-hidden"
             >
@@ -438,7 +494,7 @@ export default function SourcingPage({ children }: { children?: React.ReactNode 
             </section>
 
             {/* 6. Two ways to buy */}
-            <section className="py-20 px-4 sm:px-6 md:px-12 bg-white">
+            <section data-cta-location="two_ways_to_buy" className="py-20 px-4 sm:px-6 md:px-12 bg-white">
                 <div className="max-w-7xl mx-auto">
                     <div className="text-center max-w-3xl mx-auto mb-14">
                         <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">
@@ -495,7 +551,7 @@ export default function SourcingPage({ children }: { children?: React.ReactNode 
             </section>
 
             {/* 7. Categories */}
-            <section className="py-20 px-4 sm:px-6 md:px-12 bg-navy/5">
+            <section data-cta-location="categories" className="py-20 px-4 sm:px-6 md:px-12 bg-navy/5">
                 <div className="max-w-7xl mx-auto">
                     <div className="text-center max-w-3xl mx-auto mb-14">
                         <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">
@@ -561,7 +617,7 @@ export default function SourcingPage({ children }: { children?: React.ReactNode 
             {children}
 
             {/* 10. Final CTA */}
-            <section className="py-20 px-4 sm:px-6 bg-saffron relative overflow-hidden">
+            <section data-cta-location="final_cta" className="py-20 px-4 sm:px-6 bg-saffron relative overflow-hidden">
                 <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
                 <div className="max-w-4xl mx-auto text-center relative z-10">
                     <h2 className="text-3xl md:text-5xl font-serif font-bold text-navy mb-6">
