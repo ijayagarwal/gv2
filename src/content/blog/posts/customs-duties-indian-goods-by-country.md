@@ -6,7 +6,7 @@ tags: ["customs", "import duty", "international shipping"]
 keyword: "customs duty on indian goods by country"
 secondaryKeywords: ["do i pay customs on parcels from india", "import duty from india", "de minimis threshold", "customs duty on gifts from india"]
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-28"
 pillar: true
 ogHeadline: "Customs duty on parcels from India, country by country"
 faq:
@@ -75,7 +75,7 @@ A **de minimis threshold** is a value below which some or all of these aren't co
 
 The US suspended **de minimis duty-free treatment** (the rule that once let parcels under US$800 in free) for imports from all countries from 29 August 2025, and has since kept it suspended. Parcels from India are therefore generally **dutiable regardless of value**.
 
-The duty itself is the normal tariff rate for the product, plus any extra tariffs in force on Indian goods at the time. These changed several times during 2026, so check CBP or your carrier for the current position before buying high-value items. Food also needs FDA prior notice in most cases. See our [USA shipping guide](/blog/ship-from-india-to-usa-guide).
+The duty is the normal rate for the product plus an [extra 10% on Indian goods](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm), charged since 24 July 2026. Some copper and brass household items pay a 50% metal tariff instead of the 10%. More changes were proposed in December 2026, so check again before buying high-value items. Food also needs FDA prior notice in most cases. See our [USA shipping guide](/blog/ship-from-india-to-usa-guide).
 
 ## European Union (Germany, Italy, France, Netherlands, Spain and others)
 
@@ -85,7 +85,7 @@ VAT rates differ by country (19% in Germany, 22% in Italy, for example). See [Ge
 
 ## United Kingdom
 
-Goods worth **£135 or less** currently pay **no customs duty**, but VAT applies. For parcels above £135, duty and VAT are collected at import. The government has confirmed it will remove the £135 duty relief **by October 2028 at the latest**, shifting collection to sellers and marketplaces. More in the [UK guide](/blog/ship-from-india-to-uk-guide).
+Goods worth **£135 or less** currently pay **no customs duty**, but VAT applies. For parcels above £135, duty and VAT are collected at import. Since 15 July 2026, goods that qualify as Indian under the UK-India trade agreement can enter at [0% duty with proof of origin](https://www.gov.uk/guidance/import-and-export-goods-using-preference-agreements). The government has confirmed it will remove the £135 duty relief **by October 2028 at the latest**, shifting collection to sellers and marketplaces. More in the [UK guide](/blog/ship-from-india-to-uk-guide).
 
 ## Canada
 

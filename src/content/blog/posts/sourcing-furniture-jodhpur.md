@@ -1,12 +1,12 @@
 ---
 title: "Sourcing Furniture from Jodhpur: Woods, Quality and Freight"
-description: "How to source solid-wood and iron furniture from Jodhpur: sheesham, mango and acacia, moisture content, timber rules, export packing and sea freight."
+description: "How to source furniture from Jodhpur: wood types, moisture checks, sheesham export permits, US and UK duty, sea freight, and when not to import at all."
 category: sourcing-and-b2b
 tags: ["furniture", "Jodhpur", "wood", "sourcing", "sea freight"]
 keyword: "furniture sourcing india"
 secondaryKeywords: ["jodhpur furniture exporter", "sheesham furniture wholesale", "mango wood furniture manufacturer india", "indian furniture import"]
 published: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-28"
 faq:
   - q: "Why is Jodhpur known for furniture?"
     a: "Jodhpur in Rajasthan is one of India's largest furniture export hubs, with many workshops making solid-wood, reclaimed-wood and wrought-iron furniture in traditional and modern designs, plus a mature export ecosystem."
@@ -17,17 +17,27 @@ faq:
   - q: "Can I mix different furniture designs in one container?"
     a: "Usually yes. Many Jodhpur workshops and agents consolidate mixed designs, sometimes from several workshops, into one LCL or FCL shipment."
 sources:
+  - label: "Government of India (PIB): sheesham export rules after CITES CoP19"
+    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1877691"
+  - label: "White House: tariffs on upholstered furniture, cabinets and vanities"
+    url: "https://www.whitehouse.gov/?p=32531"
+  - label: "US Trade Representative: 10% additional duty on products of India"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm"
+  - label: "UK Trade Tariff: wooden furniture, 9403"
+    url: "https://www.trade-tariff.service.gov.uk/headings/9403"
+  - label: "GOV.UK: timber regulations"
+    url: "https://www.gov.uk/guidance/regulations-timber-and-flegt-licences"
   - label: "USDA APHIS: Lacey Act plant declaration"
     url: "https://www.aphis.usda.gov/plant-imports/lacey-act"
   - label: "IPPC: ISPM 15 wood packaging"
     url: "https://www.ippc.int/en/publications/640/"
 factCheck:
-  - "Current CITES status of Dalbergia sissoo (sheesham)"
-  - "EU Deforestation Regulation (EUDR) application date and scope for furniture"
-  - "Verify APHIS Lacey Act URL"
+  - "Current CITES annotation for Dalbergia sissoo: cites.org refuses automated access; PIB source is from November 2022"
+  - "Owner to confirm: does Ganges arrange furniture freight? The prohibited list bans Bulk Furniture"
+  - "Upholstered furniture: US rate due to rise from 25% to 30% on 1 January 2027; recheck after that date"
 ---
 
-**Jodhpur** is one of India's biggest furniture export hubs, known for **solid sheesham, mango and acacia wood**, **reclaimed wood** and **wrought iron**. To source well, specify the **wood and finish**, insist on **kiln-dried timber** with a checked **moisture content**, approve a **sample**, meet your market's **timber rules**, and ship by **sea freight** with export-grade packing.
+**Jodhpur** makes solid **sheesham, mango and acacia** furniture, **reclaimed-wood** pieces and **iron** furniture. To buy well, choose the wood first, because it affects export permits. Then ask for **kiln-dried timber**, approve a **sample**, check the **moisture** before packing, and ship by **sea**. Large pieces are too heavy for parcel services, so importing one table rarely makes sense.
 
 ## Common materials
 
@@ -54,13 +64,24 @@ factCheck:
 
 Agree tolerances and a **golden sample**. See [quality inspection before shipping](/blog/quality-inspection-before-shipping-india).
 
-## Timber rules in your market
+## Sheesham needs extra care
 
-- **USA:** the **Lacey Act** requires a plant product declaration for many wood products, stating species and country of harvest.
-- **EU:** EU rules require importers to carry out due diligence on where wood comes from, and deforestation rules have been extended to more products. Check the current position before importing.
-- **UK:** timber due-diligence rules similar to the EU's.
-- **CITES:** some rosewood species have been CITES-listed at various times. Check the current status of the species you're buying.
-- **Biosecurity:** Australia and New Zealand inspect wood products closely; fumigation or heat-treatment certificates may be required.
+Sheesham (*Dalbergia sissoo*) is a protected trade species under CITES. In 2022 the Indian government said that [items with less than 10 kg of sheesham each](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1877691) can be exported in one shipment without CITES permits. Only the wood is weighed, not metal parts.
+
+- **A stool or a box** may be under 10 kg.
+- **A dining table or a bed** will usually be over it, so ask the exporter for the CITES papers **before** you pay.
+- **Mango and acacia** are simpler choices if you want to avoid this step.
+
+Ask the exporter to confirm the current rule, because it can change.
+
+## Duty and timber rules in your market
+
+| Market | Duty (checked 28 December 2026) | Wood rules |
+|---|---|---|
+| USA | The [extra 10% on Indian goods](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm) applies to most furniture, on top of any normal duty. Upholstered wooden furniture pays [25% instead, due to rise to 30% on 1 January 2027](https://www.whitehouse.gov/?p=32531) | The Lacey Act can require a declaration of species and country of harvest |
+| UK | [0% customs duty](https://www.trade-tariff.service.gov.uk/) on wooden furniture, plus 20% VAT | [Importers must make sure the timber is legal](https://www.gov.uk/guidance/regulations-timber-and-flegt-licences) |
+| EU | Check your country's tariff | Timber and deforestation rules are changing; check before you order |
+| Australia and New Zealand | Check your country's tariff | Wood is closely inspected; treatment certificates may be needed |
 
 ## Packing furniture for export
 
@@ -87,17 +108,17 @@ See [sea vs air freight from India](/blog/sea-vs-air-freight-from-india) and [In
 
 See [MOQs and negotiation](/blog/moq-negotiation-india-suppliers).
 
+## When you should not import furniture
+
+- **You want one large piece.** Sea freight, port fees and delivery can cost more than the furniture.
+- **You need it quickly.** Making, drying and sea freight take months, not weeks.
+- **You cannot check moisture before packing.** Wet wood can crack after it arrives.
+
+Small wooden items, samples and decor are easier to ship.
+
 ## Sourcing furniture through Ganges
 
-Ganges shortlists verified workshops in Rajasthan, negotiates local pricing and **shows you the invoice**, gets **samples approved before production**, **inspects every batch** (including moisture checks), and arranges packing and freight. [Send us your requirement](/sourcing), or read the [complete sourcing agent guide](/blog/sourcing-agent-india-guide).
-
-## Designing furniture for export
-
-- **Knock-down construction** (legs that unbolt, flat-pack shelves) can cut freight volume dramatically.
-- **Climate:** wood moves with humidity; allow for expansion in tabletops and drawers, especially for very dry or very humid markets.
-- **Finishes:** choose finishes that suit your market (low-VOC lacquers, oils, waxes) and are consistent batch to batch.
-- **Sizes:** check standard dimensions for your market (bed and mattress sizes differ between the UK, EU and US).
-- **Assembly instructions and hardware packs** for knock-down pieces.
+Our parcel service does **not** carry bulk furniture; see the [prohibited items list](/prohibited-items). For a furniture order, [send us the details first](/sourcing) with photos, sizes, quantity and your nearest port. We will tell you whether we can help before you pay anything. The sourcing fee is 15% of the product cost on a first order and 10% after that. New to this? Read the [complete sourcing agent guide](/blog/sourcing-agent-india-guide).
 
 ## Questions to ask a Jodhpur workshop
 

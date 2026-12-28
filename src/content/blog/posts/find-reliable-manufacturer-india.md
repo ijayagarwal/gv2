@@ -1,12 +1,12 @@
 ---
 title: "How to Find a Reliable Manufacturer in India"
-description: "Where to find manufacturers in India, how to vet them (GST, IEC, references, factory visits), what to ask before ordering, and the warning signs to walk away."
+description: "How to find and check a manufacturer in India: free GST and export code checks, a video call plan, a trial order example, red flags and when to walk away."
 category: sourcing-and-b2b
 tags: ["manufacturing", "supplier vetting", "sourcing"]
 keyword: "how to find a reliable manufacturer in india"
 secondaryKeywords: ["manufacturers in india", "verify indian supplier", "indian supplier due diligence", "custom manufacturing india"]
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-28"
 faq:
   - q: "How can I check if an Indian manufacturer is genuine?"
     a: "Ask for its GSTIN and check it on the GST portal, ask for its Importer-Exporter Code if it exports, compare the legal name with the bank account you'll pay, request references from export buyers, and verify the factory address with a video call, site visit or third-party audit."
@@ -21,14 +21,16 @@ faq:
   - q: "Do Indian manufacturers accept small first orders?"
     a: "Many do, especially artisan workshops and small units, though often at a higher unit price. Factories using moulds, custom fabrics or printed packaging usually have higher minimums. Ask about minimum order quantities at the start, before samples."
 sources:
-  - label: "GST portal: search taxpayer by GSTIN"
+  - label: "GST portal: search a taxpayer by GSTIN"
     url: "https://services.gst.gov.in/services/searchtp"
-  - label: "DGFT: Importer-Exporter Code (IEC)"
-    url: "https://www.dgft.gov.in/"
+  - label: "DGFT: View Any IEC (Importer-Exporter Code)"
+    url: "https://www.dgft.gov.in/CP/?opt=view-any-ice"
+  - label: "IndiaMART Help: what TrustSEAL Pro checks"
+    url: "https://help.indiamart.com/knowledge-base/trustseal/"
 factCheck: []
 ---
 
-To find a reliable manufacturer in India, **build a long list** from B2B marketplaces, export councils, trade fairs and referrals, then **vet hard**: verify the **GSTIN** on the GST portal, check the **IEC** if they export, match the legal name to the **bank account**, ask for **export references**, see the factory (in person, by video or by audit) and **approve a sample** before you pay for production.
+To find a reliable manufacturer in India, ask **three suppliers** to quote on the same written specification. Then make four checks: look up the **GST number**, look up the **export code**, see the workshop on a **live video call**, and match the **bank account name** to the company. Approve a **sample**, start with a **small order**, and have it inspected before the final payment. The two government checks are free and take a few minutes.
 
 ## Where to look
 
@@ -50,6 +52,25 @@ Many listings are **traders** who buy from factories and resell. That's not nece
 - "Is this your own facility? Can you show me the production floor on a video call now?"
 - "Which machines do you have, and what's your monthly capacity?"
 - "Which parts of production do you outsource?"
+
+## Two free government checks
+
+### 1. GST number
+
+Ask for the supplier's **GSTIN**, the 15-character tax number. Enter it on the [GST portal](https://services.gst.gov.in/services/searchtp). Compare the legal name, the status and the address with the quote.
+
+### 2. Export code
+
+If the supplier exports, ask for its **Importer-Exporter Code (IEC)**. The government's ["View Any IEC" service](https://www.dgft.gov.in/CP/?opt=view-any-ice) asks for the code and at least the first three letters of the company name. It also shows whether the company is on the Denied Entity List.
+
+| What you find | What to do |
+|---|---|
+| Names match on GST, IEC, quote and bank account | Go on to the video call |
+| GST registration is cancelled or suspended | Stop |
+| The bank account is in a person's name | Stop, unless it is a sole proprietor and the GST record shows the same name |
+| No export code | Not always bad: they may sell through an exporter. Ask who will export |
+
+These checks prove that the business is registered. They do not prove that it makes good products.
 
 ## How to run a factory video call
 
@@ -87,14 +108,6 @@ When you receive several quotes, make sure you're comparing the same thing:
 - **Same lead time**
 
 A low quote with an EXW term and 100% advance payment may cost more in reality than a slightly higher FOB quote with staged payments.
-
-## Signs of a good long-term supplier
-
-- Asks clarifying questions about your specification
-- Points out problems with your design before production
-- Sends updates without being chased
-- Is honest about capacity and timelines
-- Handles defects without argument
 
 ## The vetting checklist
 
@@ -139,10 +152,24 @@ A low quote with an EXW term and 100% advance payment may cost more in reality t
 
 See [how to avoid export scams](/blog/avoid-export-scams-india) for more.
 
-## Start small, then scale
+## Start with a trial order
 
-Place a **trial order**: small, with a pre-shipment inspection. If quality, communication and timing are right, scale up. Keep the **approved sample** (a "golden sample") as the reference for every future order.
+> **This is an illustration, not a real order.** The numbers show one way to limit your risk.
 
-## Or let someone else do the vetting
+You plan to buy 1,000 bags at ₹300 each, worth ₹3,00,000.
 
-A sourcing agent who already works with makers in your category can shortcut weeks of searching. Ganges shortlists verified makers across India, gets samples made, inspects every batch and ships to you. See the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [Ganges sourcing](/sourcing).
+| Step | You pay | Your money at risk |
+|---|---|---|
+| Two paid samples | ₹2,000 | ₹2,000 |
+| Trial order of 100 bags: 30% deposit | ₹9,000 | ₹11,000 |
+| Inspection passes, then the other 70% | ₹21,000 | You have checked goods |
+| Full order after the trial sells | From ₹3,00,000 | Lower, with a proven maker |
+
+If the maker fails at the trial stage, you risk about **₹11,000**. A 30% deposit on the full order would have put **₹90,000** at risk. A small run often costs more per piece, and that is the price of testing. Keep the approved sample and compare every later order with it.
+
+## When you do not need an agent
+
+If you can visit India, speak with makers directly and arrange your own inspection and export, you can do all of this yourself. An agent is worth the fee when you cannot check the goods, or when several makers must ship together.
+
+Ganges finds makers, arranges samples, checks the goods and ships to you for **15% of the product cost on your first order and 10% from your second**. See the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [how our sourcing works](/sourcing).
+
