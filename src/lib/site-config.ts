@@ -69,6 +69,12 @@ export const FOUNDED_DISPLAY = "late 2025";
 export const SOURCING_FEE_FIRST_ORDER = 15;
 export const SOURCING_FEE_REPEAT_ORDER = 10;
 
+/** Support hours on WhatsApp, phone and email (owner-confirmed 2026-12-28). */
+export const SUPPORT_HOURS = "8:00–23:00 IST, 7 days a week";
+
+/** Delivery time worldwide (owner-confirmed 2026-12-28). */
+export const DELIVERY_TIME = "3–6 days";
+
 /** Free storage period in the India warehouse (owner-confirmed 2026-12-08; matches /refund). */
 export const FREE_STORAGE_DAYS = 20;
 
@@ -98,6 +104,11 @@ export const WHATSAPP_MESSAGES = {
         `Hi Ganges! I am in ${name} and I want to shop and ship from India.`,
     countrySourcing: (name: string) =>
         `Hi Ganges! I am in ${name} and I need a sourcing agent in India for the following products:`,
+    howItWorks: "Hi Ganges! I want to shop from Indian stores and ship to my country. How do I start?",
+    store: (store: string) => `Hi Ganges! I want to buy from ${store} and ship it to my country.`,
+    itemCheck: "Hi Ganges! Can I ship this item from India?",
+    faq: "Hi Ganges! I have a question that I could not find in your FAQ:",
+    guide: (url: string) => `Hi Ganges! I have a question about your guide: ${url}`,
 } as const;
 
 export const SUPPORT_EMAIL = "support@ganges.world";

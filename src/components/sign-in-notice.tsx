@@ -5,6 +5,8 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Check, ChevronDown, Copy, Mail, MapPin, Package, Phone, Settings, UserPlus, X } from "lucide-react";
+import { ANALYTICS_EVENTS } from "@/lib/analytics-config";
+import { leadParams, track } from "@/lib/track";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import {
     DASHBOARD_MAINTENANCE,
@@ -143,6 +145,7 @@ export function DashboardMaintenanceGate() {
     }
 
     async function copyEmail() {
+        track(ANALYTICS_EVENTS.email, { ...leadParams("proxy", "maintenance_popup"), method: "copy" });
         try {
             await navigator.clipboard.writeText(SUPPORT_EMAIL);
         } catch {

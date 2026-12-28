@@ -1,15 +1,15 @@
 /* eslint-disable @next/next/no-img-element -- logo and partner badge are small fixed-size images */
 import Link from "next/link";
 import { Facebook, Instagram, Linkedin, Twitter, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
+import { PageWhatsAppLink } from "@/components/page-whatsapp-link";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { COUNTRIES } from "@/lib/country-data";
 import {
     HAAT_URL,
     SOCIAL_PROFILES,
     SUPPORT_EMAIL,
+    SUPPORT_HOURS,
     WHATSAPP_DISPLAY,
-    WHATSAPP_MESSAGES,
-    whatsappLink,
 } from "@/lib/site-config";
 
 /** Destinations linked from every page (the full list lives on /how-it-works#destinations). */
@@ -21,7 +21,7 @@ export function Footer() {
     );
 
     return (
-        <footer className="bg-[#0f172a] text-white/80 pt-14 sm:pt-16 md:pt-20 pb-8 md:pb-10 border-t border-white/5 font-sans">
+        <footer data-cta-location="footer" className="bg-[#0f172a] text-white/80 pt-14 sm:pt-16 md:pt-20 pb-8 md:pb-10 border-t border-white/5 font-sans">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
 
                 {/* Top Section: Brand & Newsletter */}
@@ -49,19 +49,18 @@ export function Footer() {
                         <h2 className="text-sm font-bold text-white uppercase tracking-wider mb-4">Stay Connected</h2>
 
                         {/* Primary WhatsApp CTA — reachable from the footer of every page */}
-                        <a
-                            href={whatsappLink(WHATSAPP_MESSAGES.general)}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                        <PageWhatsAppLink
                             className="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#1EBE5B] text-white font-bold py-3 px-6 rounded-full shadow-lg transition-all hover:-translate-y-0.5 mb-5"
                         >
                             <WhatsAppIcon className="w-5 h-5" />
                             <span>Chat on WhatsApp</span>
                             <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                        </a>
+                        </PageWhatsAppLink>
 
                         <div className="flex gap-3 sm:gap-4">
-                            <SocialIcon href={whatsappLink(WHATSAPP_MESSAGES.general)} label="WhatsApp" icon={<WhatsAppIcon className="w-5 h-5" />} />
+                            <PageWhatsAppLink aria-label="WhatsApp" title="WhatsApp" className={SOCIAL_ICON}>
+                                <WhatsAppIcon className="w-5 h-5" />
+                            </PageWhatsAppLink>
                             <SocialIcon href={SOCIAL_PROFILES.instagram} label="Ganges on Instagram" icon={<Instagram className="w-5 h-5" />} />
                             <SocialIcon href={SOCIAL_PROFILES.linkedin} label="Ganges on LinkedIn" icon={<Linkedin className="w-5 h-5" />} />
                             <SocialIcon href={SOCIAL_PROFILES.x} label="Ganges on X" icon={<Twitter className="w-5 h-5" />} />
@@ -129,14 +128,12 @@ export function Footer() {
                         <ul className="space-y-6">
                             <li className="flex items-start gap-3">
                                 <WhatsAppIcon className="w-5 h-5 text-[#25D366] mt-1 shrink-0" />
-                                <a
-                                    href={whatsappLink(WHATSAPP_MESSAGES.general)}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="hover:text-white transition-colors"
-                                >
-                                    WhatsApp {WHATSAPP_DISPLAY}
-                                </a>
+                                <span>
+                                    <PageWhatsAppLink className="hover:text-white transition-colors">
+                                        WhatsApp {WHATSAPP_DISPLAY}
+                                    </PageWhatsAppLink>
+                                    <span className="block text-sm text-white/60">{SUPPORT_HOURS}</span>
+                                </span>
                             </li>
                             <li className="flex items-start gap-3">
                                 <Phone className="w-5 h-5 text-saffron mt-1 shrink-0" aria-hidden="true" />
@@ -190,6 +187,9 @@ function FooterLink({ href, children }: { href: string; children: React.ReactNod
     );
 }
 
+const SOCIAL_ICON =
+    "w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-saffron hover:text-navy transition-all duration-300 hover:-translate-y-1";
+
 function SocialIcon({ href, icon, label }: { href: string; icon: React.ReactNode; label: string }) {
     return (
         <a
@@ -198,7 +198,7 @@ function SocialIcon({ href, icon, label }: { href: string; icon: React.ReactNode
             rel="noopener noreferrer"
             aria-label={label}
             title={label}
-            className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-saffron hover:text-navy transition-all duration-300 hover:-translate-y-1"
+            className={SOCIAL_ICON}
         >
             {icon}
         </a>
