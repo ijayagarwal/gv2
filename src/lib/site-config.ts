@@ -71,6 +71,9 @@ export const SOURCING_FEE_REPEAT_ORDER = 10;
 
 /** Support hours on WhatsApp, phone and email (owner-confirmed 2026-12-28). */
 export const SUPPORT_HOURS = "8:00–23:00 IST, 7 days a week";
+/** The same hours for structured data, with the India time offset. */
+export const SUPPORT_OPENS = "08:00:00+05:30";
+export const SUPPORT_CLOSES = "23:00:00+05:30";
 
 /** Delivery time worldwide (owner-confirmed 2026-12-28). */
 export const DELIVERY_TIME = "3–6 days";
