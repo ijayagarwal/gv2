@@ -110,6 +110,19 @@ export function PostCta({ category, path }: { category: string; path: string }) 
                     Quotes are free. Our team works from {OFFICES_DISPLAY}.
                 </p>
             )}
+            {!sourcing && (
+                <p className="mt-3 max-w-2xl text-white/75">
+                    New to Ganges? See{" "}
+                    <Link href="/how-it-works" className="font-semibold text-white underline underline-offset-4 hover:text-saffron">
+                        how it works
+                    </Link>
+                    . Not sold online? Our{" "}
+                    <Link href="/sourcing" className="font-semibold text-white underline underline-offset-4 hover:text-saffron">
+                        sourcing agents in India
+                    </Link>{" "}
+                    can find it or have it made. The fee is {SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order.
+                </p>
+            )}
             <div className="mt-8 flex flex-wrap gap-4">
                 {sourcing ? (
                     <>
@@ -136,6 +149,32 @@ export function PostCta({ category, path }: { category: string; path: string }) 
                 )}
             </div>
         </section>
+    );
+}
+
+/**
+ * Shown on customs guides, which describe each country's rules. Ganges has its
+ * own, stricter list, so the reader must check that too before buying.
+ */
+export function GuideServiceNote({ slug, place }: { slug: string; place: string }) {
+    const link = "font-semibold text-navy underline underline-offset-4 hover:text-saffron-dark";
+    return (
+        <aside className="mt-12 rounded-2xl border border-saffron/40 bg-saffron/10 p-6 leading-relaxed text-navy/80" aria-labelledby="guide-service">
+            <h2 id="guide-service" className="font-serif text-xl font-bold text-navy">
+                Before you buy: check our list too
+            </h2>
+            <p className="mt-2">
+                This guide covers the customs rules in {place}. Some items that customs may allow are still on the Ganges{" "}
+                <Link href="/prohibited-items" className={link}>
+                    prohibited items list
+                </Link>
+                , such as coffee, rice and lentils. For our services and fees, see{" "}
+                <Link href={`/${slug}`} className={link}>
+                    shipping and sourcing for {place}
+                </Link>
+                .
+            </p>
+        </aside>
     );
 }
 

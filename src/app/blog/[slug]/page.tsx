@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Clock } from "lucide-react";
-import { Breadcrumbs, PostCard, PostCta, ShareLinks, formatDate } from "@/components/blog/blog-ui";
+import { Breadcrumbs, GuideServiceNote, PostCard, PostCta, ShareLinks, formatDate } from "@/components/blog/blog-ui";
 import { JsonLd } from "@/components/seo/json-ld";
 import { blogCategory } from "@/content/blog/categories";
-import { getAllPosts, getPost, relatedPosts, tagSlug } from "@/lib/blog";
+import { getAllPosts, getPost, guideCountry, relatedPosts, tagSlug } from "@/lib/blog";
+import { countryInSentence } from "@/lib/country-data";
 import { blogPostingSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { buildMetadata, ogImagePath } from "@/lib/seo";
 import { SITE_NAME } from "@/lib/site-config";
@@ -50,6 +51,7 @@ export default async function BlogPostPage({ params }: Props) {
     const category = blogCategory(post.category);
     const path = `/blog/${post.slug}`;
     const related = relatedPosts(post);
+    const country = guideCountry(post.slug);
 
     return (
         <main className="min-h-screen bg-cream" data-page-service={post.category === "sourcing-and-b2b" ? "sourcing" : "proxy"}>
@@ -121,6 +123,8 @@ export default async function BlogPostPage({ params }: Props) {
                     )}
 
                     <div className="blog-prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+
+                    {country && <GuideServiceNote slug={country.slug} place={countryInSentence(country)} />}
 
                     <section className="mt-14" aria-labelledby="faq-title">
                         <h2 id="faq-title" className="font-serif text-2xl font-bold text-navy md:text-3xl">
