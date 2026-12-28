@@ -164,30 +164,15 @@ export default function NewsroomPage() {
             </section>
 
             {/* 4. Newsletter CTA */}
-            <section className="bg-saffron py-20 px-6 text-center">
+            <section data-cta-location="final_cta" className="bg-saffron py-20 px-6 text-center">
                 <div className="max-w-3xl mx-auto">
                     <Newspaper className="w-12 h-12 text-navy mx-auto mb-6" />
                     <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">
-                        Stay Ahead of the Curve
+                        Questions About Buying From India?
                     </h2>
-                    <p className="text-navy/80 text-lg mb-8">
-                        Get the latest Ganges updates and trade insights delivered directly to your inbox.
-                    </p>
-                    <form className="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
-                        <input
-                            type="email"
-                            placeholder="Enter your email address"
-                            className="flex-1 px-6 py-4 rounded-full bg-white/90 border-0 text-navy placeholder:text-gray-400 focus:ring-2 focus:ring-navy outline-none"
-                        />
-                        <button className="bg-navy text-white font-bold py-4 px-8 rounded-full hover:bg-navy-light transition-colors">
-                            Subscribe
-                        </button>
-                    </form>
-                    <p className="text-navy/50 text-xs mt-4">We respect your privacy. Unsubscribe at any time.</p>
-
-                    <div className="mt-8 pt-8 border-t border-navy/10">
-                        <p className="text-navy/70 font-medium mb-4">
-                            Prefer to talk? Message our team on WhatsApp — for shipping, or to have
+                    <div>
+                        <p className="text-navy/80 text-lg mb-8">
+                            Message our team on WhatsApp — for shipping, or to have
                             something sourced and crafted in India.
                         </p>
                         <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg" variant="light">

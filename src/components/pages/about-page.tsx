@@ -17,7 +17,7 @@ import {
     Factory
 } from "lucide-react";
 import Image from "next/image";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { SOCIAL_PROFILES, SUPPORT_HOURS, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { SourcingBanner } from "@/components/sourcing-banner";
 
@@ -27,7 +27,7 @@ export default function AboutPage({ children }: { children?: React.ReactNode }) 
         <main className="min-h-screen bg-white">
 
             {/* 1. HERO SECTION: The Mission */}
-            <section className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
+            <section data-cta-location="hero" className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
                 <div className="absolute inset-0 bg-noise opacity-20 pointer-events-none"></div>
                 <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-saffron/10 rounded-full blur-[150px] animate-pulse" />
 
@@ -227,7 +227,7 @@ export default function AboutPage({ children }: { children?: React.ReactNode }) 
                                 { title: "The Economy", desc: "Showcase the power of Make in India to a global audience." }
                             ].map((item, i) => (
                                 <div key={i} className="bg-white/5 border border-white/5 p-6 rounded-2xl hover:bg-white/10 transition-colors">
-                                    <h4 className="text-lg font-bold text-saffron mb-2">{item.title}</h4>
+                                    <h3 className="text-lg font-bold text-saffron mb-2">{item.title}</h3>
                                     <p className="text-white/70">{item.desc}</p>
                                 </div>
                             ))}
@@ -294,20 +294,20 @@ export default function AboutPage({ children }: { children?: React.ReactNode }) 
                                         Send a Sourcing Request
                                     </WhatsAppButton>
                                 </div>
-                                <p className="text-gray-400 text-sm mt-4">Available Mon-Fri, 9am - 6pm IST</p>
+                                <p className="text-gray-400 text-sm mt-4">Available {SUPPORT_HOURS}</p>
                             </div>
 
                             <div className="flex justify-center gap-6">
-                                <a href="#" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
+                                <a href={SOCIAL_PROFILES.linkedin} target="_blank" rel="noopener noreferrer" aria-label="Ganges on LinkedIn" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
                                     <Linkedin className="w-5 h-5" />
                                 </a>
-                                <a href="#" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
+                                <a href={SOCIAL_PROFILES.x} target="_blank" rel="noopener noreferrer" aria-label="Ganges on X" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
                                     <Twitter className="w-5 h-5" />
                                 </a>
-                                <a href="#" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
+                                <a href={SOCIAL_PROFILES.instagram} target="_blank" rel="noopener noreferrer" aria-label="Ganges on Instagram" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
                                     <Instagram className="w-5 h-5" />
                                 </a>
-                                <a href="#" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
+                                <a href={SOCIAL_PROFILES.facebook} target="_blank" rel="noopener noreferrer" aria-label="Ganges on Facebook" className="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center hover:bg-saffron transition-colors">
                                     <Facebook className="w-5 h-5" />
                                 </a>
                             </div>

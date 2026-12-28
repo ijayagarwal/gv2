@@ -4,7 +4,8 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowRight, Volume2, VolumeX } from "lucide-react";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { DASHBOARD_MAINTENANCE, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { cn } from "@/lib/utils";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 
@@ -42,7 +43,7 @@ export function HeroSection() {
     }, []);
 
     return (
-        <section className="relative min-h-[100svh] lg:min-h-[100vh] flex items-center bg-navy overflow-hidden pt-20">
+        <section data-cta-location="hero" className="relative min-h-[100svh] lg:min-h-[100vh] flex items-center bg-navy overflow-hidden pt-20">
             {/* Background Video */}
             <div className="absolute top-0 left-0 w-full h-full z-0 overflow-hidden bg-navy pointer-events-none">
                 {isMounted && (
@@ -83,7 +84,8 @@ export function HeroSection() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-20 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-16 sm:py-20">
                 {/* Text Content */}
                 <motion.div
-                    initial={{ opacity: 0, y: 30 }}
+                    // Not faded in: the headline must be visible before JavaScript loads.
+                    initial={false}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="w-full max-w-2xl flex flex-col items-start text-left"
@@ -109,23 +111,29 @@ export function HeroSection() {
                         And beyond proxy shopping, we are your <strong className="text-saffron font-semibold">trusted sourcing agent in India</strong> — whatever you want from India, we help you source it and get it crafted your way.
                     </p>
 
-                    <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-stretch sm:items-center self-stretch sm:self-start">
+                    <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 w-full sm:w-auto items-stretch sm:items-center self-stretch sm:self-start">
+                        {/* While the dashboard is down, WhatsApp comes first and this link turns into a quiet second button. */}
                         <Link
                             href="https://dashboard.ganges.world"
-                            className="group inline-flex items-center justify-center gap-3 bg-saffron hover:bg-saffron-light text-navy text-base sm:text-lg font-bold py-4 px-8 sm:px-10 rounded-full shadow-[0_0_40px_rgba(245,158,11,0.3)] hover:shadow-[0_0_60px_rgba(245,158,11,0.5)] transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto"
+                            className={cn(
+                                "group inline-flex items-center justify-center gap-3 whitespace-nowrap text-base sm:text-lg rounded-full transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto",
+                                DASHBOARD_MAINTENANCE
+                                    ? "order-2 bg-white/10 hover:bg-white/20 text-white font-medium py-4 px-8 border border-white/20 backdrop-blur-md"
+                                    : "bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 sm:px-10 shadow-[0_0_40px_rgba(245,158,11,0.3)] hover:shadow-[0_0_60px_rgba(245,158,11,0.5)]",
+                            )}
                         >
                             Start Global Shopping <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </Link>
                         <WhatsAppButton
                             message={WHATSAPP_MESSAGES.general}
                             size="lg"
-                            className="w-full sm:w-auto"
+                            className={cn("w-full sm:w-auto", DASHBOARD_MAINTENANCE && "order-1 whitespace-nowrap")}
                         >
                             Chat on WhatsApp
                         </WhatsAppButton>
                         <Link
                             href="/how-it-works"
-                            className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white text-base sm:text-lg font-medium py-4 px-8 rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto"
+                            className="order-3 inline-flex items-center justify-center gap-2 whitespace-nowrap bg-white/10 hover:bg-white/20 text-white text-base sm:text-lg font-medium py-4 px-8 rounded-full border border-white/20 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto"
                         >
                             How it works
                         </Link>

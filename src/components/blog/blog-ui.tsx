@@ -3,7 +3,14 @@ import { ArrowRight, Clock } from "lucide-react";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { blogCategory } from "@/content/blog/categories";
 import type { BlogPostMeta } from "@/lib/blog";
-import { DASHBOARD_URL, SITE_URL, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import {
+    DASHBOARD_URL,
+    OFFICES_DISPLAY,
+    SITE_URL,
+    SOURCING_FEE_FIRST_ORDER,
+    SOURCING_FEE_REPEAT_ORDER,
+    WHATSAPP_MESSAGES,
+} from "@/lib/site-config";
 
 export function formatDate(iso: string) {
     return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -85,10 +92,10 @@ export function ShareLinks({ path, title }: { path: string; title: string }) {
 }
 
 /** End-of-post call to action. Sourcing posts lead with WhatsApp; shipping posts with sign-up. */
-export function PostCta({ category }: { category: string }) {
+export function PostCta({ category, path }: { category: string; path: string }) {
     const sourcing = category === "sourcing-and-b2b";
     return (
-        <section className="mt-16 rounded-3xl bg-navy p-8 text-white md:p-12" aria-labelledby="post-cta-title" data-cta-scope="blog" data-cta-location="blog-post-end">
+        <section className="mt-16 rounded-3xl bg-navy p-8 text-white md:p-12" aria-labelledby="post-cta-title" data-cta-scope="blog" data-cta-location="blog_post_end">
             <h2 id="post-cta-title" className="font-serif text-2xl font-bold md:text-3xl">
                 {sourcing ? "Need something made or sourced in India?" : "Ready to shop India from anywhere?"}
             </h2>
@@ -97,6 +104,25 @@ export function PostCta({ category }: { category: string }) {
                     ? "Send Ganges a photo, link or description on WhatsApp. We find the maker, inspect the goods and ship them to you."
                     : "Get a free Indian address in minutes, shop any Indian store, and Ganges consolidates and ships your parcels to your door."}
             </p>
+            {sourcing && (
+                <p className="mt-3 max-w-2xl text-white/75">
+                    <strong className="font-semibold text-saffron">Our fee: {SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order, {SOURCING_FEE_REPEAT_ORDER}% from your second.</strong>{" "}
+                    Quotes are free. Our team works from {OFFICES_DISPLAY}.
+                </p>
+            )}
+            {!sourcing && (
+                <p className="mt-3 max-w-2xl text-white/75">
+                    New to Ganges? See{" "}
+                    <Link href="/how-it-works" className="font-semibold text-white underline underline-offset-4 hover:text-saffron">
+                        how it works
+                    </Link>
+                    . Not sold online? Our{" "}
+                    <Link href="/sourcing" className="font-semibold text-white underline underline-offset-4 hover:text-saffron">
+                        sourcing agents in India
+                    </Link>{" "}
+                    can find it or have it made. The fee is {SOURCING_FEE_FIRST_ORDER}% of the product cost on your first order.
+                </p>
+            )}
             <div className="mt-8 flex flex-wrap gap-4">
                 {sourcing ? (
                     <>
@@ -116,13 +142,39 @@ export function PostCta({ category }: { category: string }) {
                         >
                             Get your free Indian address <ArrowRight className="h-4 w-4" aria-hidden />
                         </a>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} variant="outline" size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.guide(`${SITE_URL}${path}`)} variant="outline" size="lg">
                             Ask on WhatsApp
                         </WhatsAppButton>
                     </>
                 )}
             </div>
         </section>
+    );
+}
+
+/**
+ * Shown on customs guides, which describe each country's rules. Ganges has its
+ * own, stricter list, so the reader must check that too before buying.
+ */
+export function GuideServiceNote({ slug, place }: { slug: string; place: string }) {
+    const link = "font-semibold text-navy underline underline-offset-4 hover:text-saffron-dark";
+    return (
+        <aside className="mt-12 rounded-2xl border border-saffron/40 bg-saffron/10 p-6 leading-relaxed text-navy/80" aria-labelledby="guide-service">
+            <h2 id="guide-service" className="font-serif text-xl font-bold text-navy">
+                Before you buy: check our list too
+            </h2>
+            <p className="mt-2">
+                This guide covers the customs rules in {place}. Some items that customs may allow are still on the Ganges{" "}
+                <Link href="/prohibited-items" className={link}>
+                    prohibited items list
+                </Link>
+                , such as coffee, rice and lentils. For our services and fees, see{" "}
+                <Link href={`/${slug}`} className={link}>
+                    shipping and sourcing for {place}
+                </Link>
+                .
+            </p>
+        </aside>
     );
 }
 

@@ -23,10 +23,8 @@ export const HAAT_URL = "https://haatglobal.com/";
  * Every claim here is already stated elsewhere on the site.
  */
 export const BRAND_DESCRIPTION =
-    "Ganges is an India-to-world cross-border shopping and sourcing service based in Jaipur and Delhi, India. " +
-    "It gives international customers a free virtual Indian address to shop Indian online stores, " +
-    "receives and consolidates their parcels, and ships them worldwide — and acts as a sourcing agent " +
-    "that finds, custom-makes, inspects and exports products from Indian makers.";
+    "Ganges (ganges.world) is a sourcing agent and parcel forwarding service based in Jaipur, India, " +
+    "that helps overseas buyers find, buy and ship products from India.";
 
 /** Official social profiles (used in the footer and Organization `sameAs`). */
 export const SOCIAL_PROFILES = {
@@ -57,6 +55,27 @@ export const LOCATION = {
 export const FOUNDING_YEAR = "2025";
 export const FOUNDED_DISPLAY = "late 2025";
 
+/**
+ * Sourcing Agent Service fee, as a percentage of the product cost only
+ * (owner-confirmed 2026-12-27). The single source for every page, FAQ,
+ * structured data and llms file that states the fee.
+ *  - Not charged on international shipping, customs duties or taxes (billed separately).
+ *  - Quotes are free; the fee is paid with the product cost after the customer approves the quote.
+ *  - The repeat rate applies to the same customer's second and all later sourcing orders, with no expiry.
+ *  - Applies only to the Sourcing Agent Service, not to Proxy Shopping.
+ */
+export const SOURCING_FEE_FIRST_ORDER = 15;
+export const SOURCING_FEE_REPEAT_ORDER = 10;
+
+/** Support hours on WhatsApp, phone and email (owner-confirmed 2026-12-28). */
+export const SUPPORT_HOURS = "8:00–23:00 IST, 7 days a week";
+/** The same hours for structured data, with the India time offset. */
+export const SUPPORT_OPENS = "08:00:00+05:30";
+export const SUPPORT_CLOSES = "23:00:00+05:30";
+
+/** Delivery time worldwide (owner-confirmed 2026-12-28). */
+export const DELIVERY_TIME = "3–6 days";
+
 /** Free storage period in the India warehouse (owner-confirmed 2026-12-08; matches /refund). */
 export const FREE_STORAGE_DAYS = 20;
 
@@ -86,6 +105,11 @@ export const WHATSAPP_MESSAGES = {
         `Hi Ganges! I am in ${name} and I want to shop and ship from India.`,
     countrySourcing: (name: string) =>
         `Hi Ganges! I am in ${name} and I need a sourcing agent in India for the following products:`,
+    howItWorks: "Hi Ganges! I want to shop from Indian stores and ship to my country. How do I start?",
+    store: (store: string) => `Hi Ganges! I want to buy from ${store} and ship it to my country.`,
+    itemCheck: "Hi Ganges! Can I ship this item from India?",
+    faq: "Hi Ganges! I have a question that I could not find in your FAQ:",
+    guide: (url: string) => `Hi Ganges! I have a question about your guide: ${url}`,
 } as const;
 
 export const SUPPORT_EMAIL = "support@ganges.world";

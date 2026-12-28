@@ -1,36 +1,44 @@
 ---
 title: "Shipping from India to the UK: Duty, VAT and Food Rules (2026)"
-description: "A practical guide to receiving parcels from India in the UK: the £135 rule, VAT, the planned end of duty relief, banned foods like meat and dairy, and tips."
+description: "UK customs on parcels from India: the £135 rule, 20% VAT, 0% duty on many Indian-made goods since July 2026, proof of origin, food rules and examples."
 category: country-guides
 tags: ["UK", "customs", "international shipping"]
 keyword: "customs rules shipping from india to uk"
 secondaryKeywords: ["customs duty on clothes from india to uk", "can i send spices from india to uk", "courier from india to uk", "import vat uk parcels"]
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-28"
 faq:
   - q: "Do I pay customs on a parcel from India to the UK?"
-    a: "For goods worth £135 or less there is currently no customs duty, but VAT applies, usually collected by the seller or the carrier. Above £135, both customs duty and import VAT are charged. The UK plans to end the £135 duty relief by October 2028 at the latest."
+    a: "For goods worth £135 or less there is no customs duty, but VAT applies. Above £135 you pay VAT, and customs duty at the rate for the product. Many Indian-made goods can enter at 0% duty if you have proof of origin."
+  - q: "What is the UK duty on clothes from India?"
+    a: "The normal rate for the woven cotton clothes we checked is 12%. Since 15 July 2026 the rate is 0% for goods that qualify as Indian under the UK-India trade agreement and have proof of origin. VAT of 20% still applies to adult clothes."
   - q: "Can I send ghee or paneer from India to the UK?"
-    a: "Generally not as a personal import. Great Britain bans personal imports of meat and most dairy products from outside the EU, and that includes milk products such as ghee and paneer. Packaged, shelf-stable vegetarian foods such as spices, tea and snacks are usually fine."
-  - q: "Is customs duty on Indian clothes high in the UK?"
-    a: "Clothing under £135 pays no customs duty today, only VAT. Above £135 the duty rate depends on the garment, and India-specific preferential rates may apply under UK trade arrangements. Check the UK Trade Tariff for the exact commodity code."
+    a: "Generally not. Great Britain restricts personal imports of meat and most dairy products from outside the EU, and Ganges does not ship ghee or foods made with milk."
   - q: "How do I pay VAT on a parcel from India?"
-    a: "If VAT wasn't charged when you bought, the carrier will usually send a card, text or email asking you to pay VAT (and duty over £135) plus a handling fee, often online. The parcel is delivered once it's paid."
+    a: "If you bought goods worth £135 or less, the seller should have included VAT. For goods above £135, the delivery company asks you to pay VAT and any duty, usually with a handling fee, before it delivers the parcel."
 sources:
-  - label: "GOV.UK: Tax and customs for goods sent from abroad"
-    url: "https://www.gov.uk/goods-sent-from-abroad"
-  - label: "GOV.UK: Reforming the customs treatment of low-value imports"
+  - label: "GOV.UK: tax and duty on goods sent from abroad"
+    url: "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty"
+  - label: "UK Trade Tariff: official duty rates by product"
+    url: "https://www.trade-tariff.service.gov.uk/"
+  - label: "GOV.UK: UK trade agreements in effect"
+    url: "https://www.gov.uk/guidance/uk-trade-agreements-in-effect"
+  - label: "GOV.UK: pay less Customs Duty with a trade agreement"
+    url: "https://www.gov.uk/guidance/import-and-export-goods-using-preference-agreements"
+  - label: "GOV.UK: VAT rates on different goods"
+    url: "https://www.gov.uk/guidance/rates-of-vat-on-different-goods-and-services"
+  - label: "GOV.UK: reforming the customs treatment of low-value imports"
     url: "https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports"
   - label: "GOV.UK: Bringing food into Great Britain"
     url: "https://www.gov.uk/bringing-food-into-great-britain"
-  - label: "UK Trade Tariff"
-    url: "https://www.trade-tariff.service.gov.uk/"
 factCheck:
   - "Whether the GB meat/dairy personal-import ban applies identically to postal/courier parcels"
-  - "Status of the UK–India trade agreement (CETA) tariff reductions for consumer goods in Dec 2026"
+  - "How a forwarded retail order can carry valid UK-India proof of origin in practice"
 ---
 
-Parcels from India to the UK worth **£135 or less** currently pay **no customs duty**, though **VAT** applies. Above £135, duty and VAT are both charged at import. The bigger trap is food: Great Britain **bans personal imports of meat and most dairy** from outside the EU, which rules out ghee and paneer. Spices, tea and sealed snacks are usually fine.
+Parcels from India to the UK worth **£135 or less** pay **no customs duty**, but VAT applies. Above £135 you pay **20% VAT** on most goods, and duty at the rate for the product. Since **15 July 2026**, many goods made in India can enter at **0% duty**, but only with **proof of origin**. Without it, cotton clothes usually pay 12%.
+
+*Rates checked on 28 December 2026.*
 
 ## Getting Indian products to the UK
 
@@ -38,24 +46,37 @@ Most Indian stores deliver only within India, so UK shoppers use a package forwa
 
 ## UK duty and VAT on parcels from India
 
-### Up to £135: no duty, but VAT
+### £135 or less
 
-For consignments of goods worth **£135 or less**:
+- **No customs duty**, except on goods such as alcohol and tobacco.
+- **VAT applies.** GOV.UK says that when you buy goods worth £135 or less yourself, [the seller will have included VAT](https://www.gov.uk/goods-sent-from-abroad/tax-and-duty). Many Indian stores do not sell to the UK, so ask us or the carrier how VAT will be collected on a forwarded parcel.
 
-- **No customs duty** is charged (except on excise goods such as alcohol and tobacco).
-- **VAT** is due. When you buy from a business, VAT is meant to be charged at the point of sale; otherwise the carrier collects it before delivery, usually with a handling fee.
+### More than £135
 
-### Over £135: duty and VAT
+- **Customs duty** is charged on the price you paid **plus postage, packaging and insurance**.
+- **Import VAT** is then added. The delivery company collects both.
 
-Above £135, **customs duty** (by commodity code) and **import VAT** are charged at the border, usually collected by the carrier with a fee. Use the [UK Trade Tariff](https://www.trade-tariff.service.gov.uk/) to look up a specific product.
+### 0% duty for goods made in India
+
+The UK-India trade agreement is now [in effect](https://www.gov.uk/guidance/uk-trade-agreements-in-effect). The UK Trade Tariff shows these rates:
+
+| Product | Normal rate | Rate for qualifying Indian goods |
+|---|---|---|
+| Women's cotton dresses and blouses (woven) | 12% | 0% |
+| Cotton cushion covers and table linen (woven) | 12% | 0% |
+| Hand-made brass or copper household items | 0% | 0% |
+| Wooden furniture | 0% | 0% |
+| Books | 0% | 0% |
+
+**The 0% rate is not automatic.** The goods must meet the rules of origin, and you must [hold proof and keep it](https://www.gov.uk/guidance/import-and-export-goods-using-preference-agreements). Being posted from India is not enough. A maker or exporter can often supply this for a sourcing order. A normal online store usually will not, so plan for the full rate on shopping parcels. If you get valid proof later, you may be able to claim the duty back.
 
 ### The £135 relief is ending
 
-The government has confirmed it will **remove the £135 customs duty relief by October 2028 at the latest**, making sellers and marketplaces responsible for collecting duty on low-value goods. Until then, the current rules apply.
+The government plans to [remove the £135 duty relief](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports) by October 2028 at the latest.
 
 ### Gifts
 
-Genuine gifts sent between private individuals have their own, smaller allowance. Online purchases forwarded to yourself are **not gifts**, so declare them as goods.
+Real gifts worth £39 or less pay no VAT. An order you placed for yourself is **not a gift**.
 
 See how the UK compares with other countries in our [customs guide](/blog/customs-duties-indian-goods-by-country).
 
@@ -64,10 +85,10 @@ See how the UK compares with other countries in our [customs guide](/blog/custom
 | Usually fine (sealed, commercially packed) | Not allowed as personal imports |
 |---|---|
 | Spices and masalas | Meat and meat products (including some ready meals) |
-| Tea and coffee | Milk, ghee, paneer, butter, cheese |
+| Tea | Milk, ghee, paneer, butter, cheese |
 | Namkeen, biscuits, packaged sweets without dairy | Many sweets made with milk or khoya |
 | Pickles (vegetarian) | Fresh fruit and vegetables needing plant health checks |
-| Rice, lentils, flours | Seeds for planting |
+| Flours | Seeds for planting |
 
 Rules are set by DEFRA and change; check the official GOV.UK guidance before sending food. Our [food shipping guide](/blog/ship-spices-food-from-india-rules) covers other countries too.
 
@@ -80,14 +101,6 @@ Rules are set by DEFRA and change; check the official GOV.UK guidance before sen
 - **Electronics:** check voltage (UK 230 V matches India), but plugs differ (UK Type G).
 
 See the full [Ganges prohibited items list](/prohibited-items).
-
-## What UK shoppers commonly order from India
-
-- Wedding and festive outfits: lehengas, sarees, sherwanis ([wedding shopping guide](/blog/indian-wedding-shopping-from-abroad))
-- Everyday kurtas and ethnic wear from [Myntra](/shop-india/myntra) and [AJIO](/shop-india/ajio)
-- Indian books and stationery
-- Brass, copper and steel kitchenware
-- Ayurvedic personal care (check ingredients)
 
 ## Tips for UK shoppers
 
@@ -108,17 +121,23 @@ See the full [Ganges prohibited items list](/prohibited-items).
 7. **Pay VAT (and duty over £135)** when the carrier sends a payment request. Parcels aren't delivered until it's paid.
 8. **Check the parcel on arrival** and photograph any damage before unpacking fully.
 
-## Worked examples: what you'll pay in the UK
+## Worked examples: what you will pay in the UK
 
-UK import VAT is **20%** on most goods. Books and children's clothing are zero-rated.
+> **These are illustrations, not real orders.** Prices and shipping are examples.
 
-| Parcel | Customs duty | Import VAT | Plus |
+| | One cotton dress, no proof of origin | 100 cotton tops, no proof | 100 cotton tops, with proof |
 |---|---|---|---|
-| Three kurtas worth £90 in total | None (under £135) | 20% of the value | Carrier handling fee, if VAT is collected on delivery |
-| Books worth £60 | None | 0% (books are zero-rated) | Usually no fee if nothing is due |
-| A lehenga worth £300 | Duty at the rate for the garment's commodity code | 20% of value + shipping + duty | Carrier handling fee |
+| Goods | £300 | £1,000 | £1,000 |
+| Shipping | £30 | £120 | £120 |
+| Customs duty | 12% = £39.60 | 12% = £134.40 | 0% = £0 |
+| VAT at 20% | £73.92 | £250.88 | £224.00 |
+| **Duty and VAT** | **£113.52** | **£385.28** | **£224.00** |
 
-VAT on parcels above £135 is calculated on the **value plus shipping, insurance and duty**, so the total is a little higher than 20% of the item price. Check exact duty rates by commodity code in the UK Trade Tariff.
+Duty is worked out on goods plus shipping. VAT is worked out on goods, shipping and duty together. Your carrier may add a handling fee.
+
+In this example, proof of origin saves a shop **£161.28 on one order**. Ask for it before the goods leave India.
+
+[Children's clothes](https://www.gov.uk/guidance/rates-of-vat-on-different-goods-and-services) and books have 0% VAT. Use the [Trade Tariff](https://www.trade-tariff.service.gov.uk/) to check the rate for your own product.
 
 ## Why UK parcels from India get delayed
 
@@ -127,6 +146,14 @@ VAT on parcels above £135 is calculated on the **value plus shipping, insurance
 - **Missing or vague invoices** on higher-value parcels.
 - **Restricted cosmetics or medicines** flagged by Border Force.
 - **Peak season.** The weeks before Diwali and Christmas are the busiest for UK customs and carriers.
+
+## Selling the goods in the UK
+
+If you sell textiles, the label must [show the fibre content](https://www.gov.uk/guidance/textile-labelling). Agree the label text with the maker before production starts.
+
+## When you do not need a forwarder
+
+If the Indian store delivers to the UK and shows the full price with VAT, compare it first. For one small item it may be cheaper. A forwarder helps when the store does not ship abroad, or when you want several orders in one parcel.
 
 ## Checklist: shipping from India to the UK
 

@@ -64,7 +64,7 @@ export default async function ShopIndiaStorePage({ params }: Props) {
                 ]}
             />
 
-            <section className="bg-navy px-6 pb-16 pt-36 text-white md:px-12">
+            <section data-cta-location="hero" className="bg-navy px-6 pb-16 pt-36 text-white md:px-12">
                 <div className="mx-auto max-w-5xl">
                     <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Shop India", href: "/shop-india" }, { name: s.name }]} />
                     <p className="mt-6 text-sm font-bold uppercase tracking-widest text-saffron">{s.domain} · international shipping</p>
@@ -76,7 +76,7 @@ export default async function ShopIndiaStorePage({ params }: Props) {
                         <a href={DASHBOARD_URL} className="inline-flex items-center gap-2 rounded-full bg-saffron px-7 py-3.5 font-bold text-navy hover:bg-saffron-light">
                             Get your free Indian address <ArrowRight className="h-4 w-4" aria-hidden />
                         </a>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} variant="outline">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.store(s.name)} variant="outline">
                             Ask a question
                         </WhatsAppButton>
                     </div>

@@ -235,3 +235,41 @@ Rules and duties change often; re-check the country guides at least every quarte
 - [ ] Current CITES status of Dalbergia sissoo (sheesham)
 - [ ] EU Deforestation Regulation (EUDR) application date and scope for furniture
 - [ ] Verify APHIS Lacey Act URL
+
+---
+
+## Phase 4 update (28 December 2026)
+
+This replaces the older entries above for the USA, UK, Moradabad and Jodhpur guides.
+
+**Confirmed from official data**
+
+| Fact | Source |
+|---|---|
+| US: US$800 limit suspended indefinitely | CBP release, 24 June 2026 |
+| US: extra 10% on products of India since 24 July 2026 | Federal Register 2026-15181 |
+| US: up to 25% more proposed, or 17% with a trade agreement; comments close 5 January 2027 | Federal Register 2026-24550 |
+| US: copper and brass household articles (7418.10) at 50% | Federal Register 2026-11314, Annex I-A |
+| UK: 12% normal duty on the woven cotton goods listed; 0% preference for India from 15 July 2026 | UK Trade Tariff data service |
+| UK: £39 gift limit for VAT | GOV.UK |
+
+**Please open these in a normal browser.** They refuse automated access, so the links could not be tested as a visitor would see them:
+
+- UK Trade Tariff pages (the rates were read from its official data service)
+- hts.usitc.gov: confirm US normal rates 6204.42.30 (8.4%), 6206.30.30 (15.4%) and 6304.92.00 (6.3%). We used an official USTR list, which is older
+- USDA APHIS Lacey Act page
+
+**Recheck on these dates**
+
+| Date | What |
+|---|---|
+| 1 January 2027 | US upholstered furniture duty due to rise from 25% to 30% |
+| After 5 January 2027 | US decision on the extra India duty |
+| Every month | US and UK rates used in the worked examples |
+
+**Still open**
+
+- Whether Ganges arranges furniture freight, and whether silver jewellery can be sourced and shipped
+- US duty codes for decorative brass such as diyas and statues
+- How UK VAT is collected on forwarded parcels worth £135 or less
+- Current CITES wording for sheesham (the source is an Indian government release from November 2022)

@@ -20,8 +20,8 @@ const STEPS = [
         icon: ShoppingBag,
     },
     {
-        title: "Combine packages and save up to 90% of your shipping cost",
-        description: "We store your items for free for 20 days. Consolidate multiple purchases into one box to slash international shipping rates.",
+        title: "Combine packages and lower your shipping cost",
+        description: "We store your items for free for 20 days. Combine several purchases into one box, so you pay for one international shipment instead of many.",
         icon: PackageCheck,
     },
 ];
@@ -34,7 +34,7 @@ export function HowItWorks() {
     });
 
     return (
-        <section className="py-16 sm:py-20 md:py-24 bg-navy relative overflow-hidden">
+        <section data-cta-location="how_it_works" className="py-16 sm:py-20 md:py-24 bg-navy relative overflow-hidden">
             <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
                 <div className="text-center mb-12 md:mb-20">
                     <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-white mb-4">How Ganges Works</h2>
@@ -65,7 +65,7 @@ export function HowItWorks() {
                             Sign Up Now, it&apos;s FREE
                         </Link>
                         <WhatsAppButton
-                            message={WHATSAPP_MESSAGES.general}
+                            message={WHATSAPP_MESSAGES.howItWorks}
                             size="lg"
                             className="w-full sm:w-auto max-w-sm mx-auto sm:mx-0"
                         >

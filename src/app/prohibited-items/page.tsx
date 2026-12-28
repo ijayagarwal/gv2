@@ -3,7 +3,7 @@ import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/seo/json-ld";
 import { BROKER_REQUIRED_COUNTRIES, NO_SHIPPING_COUNTRIES, PROHIBITED_CATEGORIES } from "@/content/prohibited-items";
 import { XCircle, Mail } from "lucide-react";
-import { SUPPORT_EMAIL, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { SUPPORT_EMAIL, SUPPORT_HOURS, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 const PAGE_TITLE = "Prohibited Items: What You Can't Ship from India | Ganges";
@@ -39,7 +39,7 @@ export default function ProhibitedItemsPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
                     {PROHIBITED_CATEGORIES.map((category, idx) => (
                         <div key={idx} className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                            <h3 className="text-xl font-serif font-bold text-navy mb-4 border-b border-gray-50 pb-3">{category.title}</h3>
+                            <h2 className="text-xl font-serif font-bold text-navy mb-4 border-b border-gray-50 pb-3">{category.title}</h2>
                             <ul className="space-y-3">
                                 {category.items.map((item, i) => (
                                     <li key={i} className="flex items-start gap-3 text-gray-600">
@@ -69,20 +69,18 @@ export default function ProhibitedItemsPage() {
 
                     <h3 className="text-lg font-bold text-navy mt-8 mb-4">Countries we DO NOT ship to:</h3>
                     <p className="text-gray-600 leading-relaxed bg-gray-50 p-6 rounded-xl border border-gray-100">
-                        Afghanistan, Pakistan, Belarus, Cuba, Iran, Iraq, Libya, North Korea, Syria, My<p className="text-gray-600 leading-relaxed bg-gray-50 p-6 rounded-xl border border-gray-100">
                         {NO_SHIPPING_COUNTRIES.join(", ")}.
-                    </p>order because some sellers/e-commerce platforms do not accept the return of the products.
                     </p>
                 </div>
 
                 {/* Contact Section */}
-                <div className="bg-navy p-10 rounded-2xl text-center text-white">
+                <div data-cta-location="final_cta" className="bg-navy p-10 rounded-2xl text-center text-white">
                     <h2 className="text-3xl font-serif font-bold mb-4">Need Help or Clarification?</h2>
                     <p className="text-white/80 mb-8 max-w-lg mx-auto">
-                        If you are unsure whether your item is prohibited or restricted, our support team is available 24/7 to assist you.
+                        If you are unsure whether your item is prohibited or restricted, our support team can check it for you ({SUPPORT_HOURS}).
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.support} size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.itemCheck} size="lg">
                             WhatsApp Us
                         </WhatsAppButton>
                         <a href={`mailto:${SUPPORT_EMAIL}`} className="flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold py-4 px-8 rounded-full transition-transform transform hover:-translate-y-1">

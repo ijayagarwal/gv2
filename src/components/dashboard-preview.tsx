@@ -156,7 +156,7 @@ export function DashboardPreview() {
                   className="bg-white rounded-xl p-4 sm:p-5 md:p-6 mb-6 sm:mb-8 flex flex-col md:flex-row justify-between items-start md:items-center shadow-lg mx-1 gap-3 md:gap-0"
                 >
                   <div>
-                    <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-800 mb-1">Hello gangescompany</h2>
+                    <p className="text-lg sm:text-xl md:text-2xl font-bold text-slate-800 mb-1">Hello gangescompany</p>
                     <p className="text-xs sm:text-sm text-slate-500 font-medium">Your Locker ID: <span className="font-semibold text-slate-700">SF-27H21-451753</span></p>
                   </div>
                   <div className="md:text-right">
@@ -190,7 +190,7 @@ export function DashboardPreview() {
                       <Package size={80} />
                     </div>
                     <Package size={36} className="text-white mx-auto mb-3 relative z-10" />
-                    <h4 className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</h4>
+                    <p className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</p>
                     <p className="text-white/90 text-xs font-bold tracking-wider mb-5 relative z-10">PACKAGES IN LOCKER</p>
                     <button className="bg-black text-white text-xs font-bold py-2.5 px-6 rounded-md w-full hover:bg-gray-900 transition-colors relative z-10 shadow-md">
                       VIEW LOCKER
@@ -209,7 +209,7 @@ export function DashboardPreview() {
                       <Truck size={80} />
                     </div>
                     <Truck size={36} className="text-white mx-auto mb-3 relative z-10" />
-                    <h4 className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</h4>
+                    <p className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</p>
                     <p className="text-white/90 text-xs font-bold tracking-wider mb-5 relative z-10">SHIPMENTS IN TRANSIT</p>
                     <button className="bg-black text-white text-xs font-bold py-2.5 px-6 rounded-md w-full hover:bg-gray-900 transition-colors relative z-10 shadow-md">
                       TRACK NOW
@@ -228,7 +228,7 @@ export function DashboardPreview() {
                       <ShoppingCart size={80} />
                     </div>
                     <ShoppingCart size={36} className="text-white mx-auto mb-3 relative z-10" />
-                    <h4 className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</h4>
+                    <p className="text-3xl sm:text-4xl font-bold text-white mb-2 relative z-10">0</p>
                     <p className="text-white/90 text-xs font-bold tracking-wider mb-5 relative z-10">PERSONAL SHOPPER</p>
                     <button className="bg-black text-white text-xs font-bold py-2.5 px-6 rounded-md w-full hover:bg-gray-900 transition-colors relative z-10 shadow-md">
                       CREATE ORDER

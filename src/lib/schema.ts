@@ -3,7 +3,6 @@
  * the site. Render them with <JsonLd /> from src/components/seo/json-ld.tsx.
  *
  * Deliberately NOT included until the owner confirms the facts:
- * - opening hours (three different support-hours claims on the site)
  * - Review / AggregateRating (testimonials have no verifiable public source)
  */
 import {
@@ -15,7 +14,9 @@ import {
     SITE_NAME,
     SITE_URL,
     SOCIAL_PROFILES,
+    SUPPORT_CLOSES,
     SUPPORT_EMAIL,
+    SUPPORT_OPENS,
     WHATSAPP_URL,
 } from "@/lib/site-config";
 
@@ -31,6 +32,9 @@ export function organizationSchema(): SchemaNode {
         "@type": "Organization",
         "@id": ORGANIZATION_ID,
         name: SITE_NAME,
+        // The domain tells this Ganges apart from the river in search and AI answers.
+        alternateName: "ganges.world",
+        disambiguatingDescription: "Sourcing agent and parcel forwarding service based in Jaipur, India. Not the river Ganges.",
         legalName: LEGAL_NAME,
         url: SITE_URL,
         logo: {
@@ -63,6 +67,12 @@ export function organizationSchema(): SchemaNode {
                 url: WHATSAPP_URL,
                 availableLanguage: ["English"],
                 areaServed: "Worldwide",
+                hoursAvailable: {
+                    "@type": "OpeningHoursSpecification",
+                    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                    opens: SUPPORT_OPENS,
+                    closes: SUPPORT_CLOSES,
+                },
             },
         ],
     };
@@ -74,6 +84,7 @@ export function websiteSchema(): SchemaNode {
         "@id": WEBSITE_ID,
         url: SITE_URL,
         name: SITE_NAME,
+        alternateName: "ganges.world",
         description: BRAND_DESCRIPTION,
         inLanguage: "en",
         publisher: { "@id": ORGANIZATION_ID },

@@ -31,8 +31,8 @@ Things code can't do. Work top to bottom: sections A–C in launch week, the res
 
 ## D. Google Analytics 4 (week 1)
 
-- [ ] Admin → Events: mark **`sign_up_click`**, **`whatsapp_click`**, **`source_from_india_click`** as **key events**.
-- [ ] Admin → Custom definitions: add event-scoped dimensions **`page_path`**, **`cta_location`**, **`whatsapp_topic`**.
+- [ ] Admin → Events: mark **`generate_lead`**, **`whatsapp_click`**, **`email_click`**, **`phone_click`** and **`sign_up_click`** as **key events**.
+- [ ] Admin → Custom definitions: add event-scoped dimensions **`page_path`**, **`service`**, **`cta_location`**, **`page_country`**.
 - [ ] Admin → Data streams → Configure tag settings → **Configure your domains**: add `ganges.world` and `dashboard.ganges.world`.
 - [ ] Make sure the **dashboard** uses the same GA4 property, so sign-ups complete the journey.
 - [ ] If you serve the EU/UK: add a **cookie-consent banner** with Consent Mode.

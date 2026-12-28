@@ -1,32 +1,38 @@
 ---
 title: "Sourcing Agent in India: The Complete Guide for Buyers"
-description: "What a sourcing agent in India does, when you need one, how they're paid, how to vet them, and how the process runs from first brief to delivered shipment."
+description: "What a sourcing agent in India does, what it costs with a worked example, the steps and risks, how to vet one, and when you do not need an agent at all."
 category: sourcing-and-b2b
 tags: ["sourcing agent", "B2B", "manufacturing", "bulk sourcing"]
 keyword: "sourcing agent india guide"
 secondaryKeywords: ["sourcing agent in india", "buying agent india", "custom manufacturing india", "bulk sourcing from india", "export agent india"]
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-28"
 pillar: true
 ogHeadline: "Sourcing agent in India: the complete guide"
 faq:
   - q: "What does a sourcing agent in India do?"
-    a: "A sourcing agent finds suitable Indian manufacturers, artisans or wholesalers for your product, negotiates price and terms, arranges samples, follows production, inspects quality and organises export and shipping. They act as your team on the ground so you don't have to travel or manage suppliers directly."
-  - q: "How are sourcing agents in India paid?"
-    a: "Common models are a percentage commission on the order value, a fixed fee per project or order, or a retainer for ongoing work. Ask exactly what's included (samples, inspection, documentation, shipping) and whether the agent also takes money from suppliers, which can create a conflict of interest."
+    a: "A sourcing agent finds makers or wholesalers for your product, negotiates the price, arranges samples, follows production, checks the goods and organises export. They act as your team in India, so you do not have to travel or manage each supplier yourself."
+  - q: "How much does a sourcing agent in India cost?"
+    a: "Agents charge a percentage of the order, a fixed project fee or a monthly retainer. Ganges charges 15% of the product cost on your first order and 10% from your second. Shipping, duties and taxes are separate, and the quote is free."
   - q: "Is there a minimum order when using a sourcing agent?"
-    a: "It depends on the product and the maker. Many factories have minimum order quantities, but artisans and small workshops can often make small batches. Ganges has no minimum order for most categories, from a single custom piece to a full container."
+    a: "It depends on the product and the maker. Factories often set a minimum, while small workshops can make short runs. Ganges has no minimum order for most categories, but tells you the maker's minimum in the quote."
+  - q: "When do I not need a sourcing agent?"
+    a: "You do not need one if the product is sold in an Indian online store, if you already have a supplier you trust who exports, or if the order is so small that the fee and shipping cost more than the goods are worth to you."
   - q: "How do I know a sourcing agent is trustworthy?"
-    a: "Check that the business is registered, that it shows you supplier invoices, that it lets you approve samples before production, and that it sends photo or video inspection reports. Start with a small order, and pay into a business account in the company's name."
+    a: "Check the business registration, ask to see supplier invoices, approve a sample in writing, and ask for photos or video of the finished goods. Start with a small order, and pay a business account in the company's name."
 sources:
-  - label: "Ganges sourcing service"
-    url: "https://www.ganges.world/sourcing"
+  - label: "US Trade Representative: 10% additional duty on products of India (Federal Register, 28 July 2026)"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm"
+  - label: "US Trade Representative: list of normal duty rates (cotton blouses 15.4%)"
+    url: "https://ustr.gov/sites/default/files/files/gsp/Dutiable%20products%20not%20eligible%20for%20GSP.pdf"
+  - label: "UK Trade Tariff: women's cotton blouses, 6206 30"
+    url: "https://www.trade-tariff.service.gov.uk/headings/6206"
+  - label: "GST portal: search a taxpayer by GSTIN"
+    url: "https://services.gst.gov.in/services/searchtp"
 factCheck: []
 ---
 
-A **sourcing agent in India** is your team on the ground: they find the right manufacturer or artisan, negotiate price, arrange samples, follow production, **inspect quality** and handle **export and shipping**. You need one when your product isn't sold online, needs to be **custom-made**, or is wanted **in bulk**, and when you can't easily travel to India to manage suppliers yourself.
-
-This guide explains how the process works, what it costs, how to vet an agent and how to avoid the usual pitfalls.
+A **sourcing agent in India** finds a maker for your product, agrees the price, checks the goods and ships them to you. Expect to pay the agent a percentage, a fixed fee or a retainer. Ganges charges **15% of the product cost on your first order and 10% from your second**. You need an agent for custom, bulk or multi-supplier orders. You do **not** need one for something you can buy in an Indian online store.
 
 ## When you need a sourcing agent (and when you don't)
 
@@ -82,21 +88,45 @@ Ganges, based in Jaipur and Delhi, runs exactly this process:
 
 We buy at the **local price** and **show you the invoice**, ask you to **approve a sample before scale**, and there's **no minimum order** for most categories. See [Ganges sourcing](/sourcing).
 
-## What sourcing agents cost
-
-Common models:
+## What a sourcing agent costs
 
 | Model | How it works | Good for |
 |---|---|---|
-| Commission | A percentage of the order value | Ongoing orders |
-| Fixed fee | A set fee per project or order | One-off custom projects |
-| Retainer | Monthly fee for ongoing sourcing | Brands with regular needs |
+| Percentage | A share of the product cost | Most orders |
+| Fixed fee | A set price per project | One custom project |
+| Retainer | A monthly fee | Brands that order all the time |
 
-Whatever the model, ask:
+Ganges uses the first model: **15%** of the product cost on your first order, **10%** from your second. The fee is not charged on shipping or tax.
 
-- What **exactly** is included: samples, inspection, documentation, consolidation?
-- Do you see **supplier invoices**?
-- Does the agent **also take commission from suppliers**? Agents paid by both sides have a conflict of interest.
+Whatever the model, ask what is included, whether you will see supplier invoices, and whether the agent also takes money from suppliers. An agent paid by both sides has a conflict of interest.
+
+### Example: 100 cotton tops, delivered
+
+> **This is an illustration, not a real order.** The goods and shipping prices are made up to show the arithmetic. The duty rates were checked on 28 December 2026.
+
+| Line | To the USA | To the UK |
+|---|---|---|
+| Product cost | US$1,000 | £1,000 |
+| Sourcing fee, first order (15%) | US$150 | £150 |
+| Shipping (example figure) | US$200 | £120 |
+| Customs duty | US$254 | £0 with proof of origin |
+| Import VAT | None | £224 |
+| **Total** | **US$1,604** | **£1,494** |
+| **Per top** | **US$16.04** | **£14.94** |
+
+- **USA:** woven cotton blouses pay [15.4% normal duty](https://ustr.gov/sites/default/files/files/gsp/Dutiable%20products%20not%20eligible%20for%20GSP.pdf), plus the [extra 10% on Indian goods](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm) in force since 24 July 2026.
+- **UK:** the [normal rate is 12%](https://www.trade-tariff.service.gov.uk/headings/6206), but goods that qualify as Indian pay 0% under the UK-India trade agreement. VAT is 20% of the goods plus shipping.
+- On a repeat order the fee falls to 10%, which saves US$50 or £50 here.
+- Your carrier or customs broker may add a clearance fee. A customs broker can also tell you whether the sourcing fee counts towards the customs value.
+
+The lesson: **shipping and duty can cost more than the agent**. Ask for the full delivered cost per piece, not only the factory price.
+
+## When you do not need us
+
+- **It is sold online in India.** Use an Indian address and forwarding instead. There is no sourcing fee.
+- **You already trust a supplier who exports.** Pay for an inspection only.
+- **You want one cheap, standard item.** The shipping may cost more than the product.
+- **You need a full container of a standard product and have a buying team.** Going direct can be cheaper.
 
 ## How to vet a sourcing agent
 
@@ -112,16 +142,19 @@ More on payments and red flags in [paying Indian suppliers safely](/blog/safe-pa
 
 ## What can be sourced from India
 
-India is strong in **textiles and apparel**, **home textiles**, **handicrafts and décor**, **jewellery**, **leather goods**, **furniture**, **spices, tea and Ayurvedic products**, and **engineering and auto components**. Many categories are concentrated in specific clusters; see [buying handicrafts and textiles from India](/blog/buying-handicrafts-textiles-from-india).
+India is strong in **textiles and apparel**, **home textiles**, **handicrafts and décor**, **fashion jewellery**, **leather goods**, **furniture**, **spices, tea and Ayurvedic products**, and **engineering and auto components**. Many categories are concentrated in specific clusters; see [buying handicrafts and textiles from India](/blog/buying-handicrafts-textiles-from-india).
 
-## Common pitfalls
+## Main risks, and how to reduce them
 
-1. **Vague briefs** lead to wrong samples and wasted weeks. Write a specification.
-2. **Skipping samples** to save time, then rejecting a production run.
-3. **Paying 100% upfront** to an unvetted supplier.
-4. **No inspection** before dispatch.
-5. **Ignoring destination rules:** labelling, materials and import restrictions in your country.
-6. **Unrealistic timelines** around Indian festival seasons, when workshops slow down.
+| Risk | What to do |
+|---|---|
+| The goods do not match the sample | Keep a signed sample and check the goods against it before the final payment |
+| The supplier takes the money and disappears | Check the GSTIN, match the bank account name, and never pay 100% in advance |
+| Duty is higher than you expected | Get the customs code and rate before you order |
+| Your country refuses the goods | Check labelling, wood, food and safety rules first |
+| The order arrives late | Avoid deadlines close to Diwali, when many workshops close |
+
+Being able to source a product does not mean every carrier can ship it. Check the [Ganges prohibited items list](/prohibited-items) before you order, especially for precious metals, food, cosmetics and large furniture.
 
 ## How to write a sourcing brief that gets good quotes
 
@@ -142,17 +175,19 @@ A good brief saves weeks. Include:
 
 The more precise you are, the fewer sample rounds you'll need.
 
-## Realistic timelines
+## How long it takes
 
-Every product differs, but plan around these stages:
+These are planning figures, not promises. Your maker confirms the real dates in the quote.
 
-1. **Supplier search and quotes:** days to a couple of weeks, depending on how specialised the product is
-2. **Sampling:** often one to three weeks per round; complex or custom items take longer
-3. **Production:** depends on quantity, materials and the maker's workload
-4. **Inspection and packing:** a few days
-5. **Shipping and customs:** depends on the destination and on air vs sea freight
+| Stage | Plan for | What slows it down |
+|---|---|---|
+| Finding makers and quotes | A few days to 2 weeks | An unclear brief |
+| Samples | 1 to 3 weeks per round | New moulds, blocks or fabrics |
+| Production | Depends on quantity | Diwali, monsoon, wedding season |
+| Checks and packing | A few days | Defects that need rework |
+| Delivery by Ganges after dispatch | 3–6 days | Customs checks |
 
-Add buffer around **Diwali**, when many workshops close, and the **wedding season**, when textile and jewellery capacity is stretched.
+Sea freight takes weeks, not days. Add extra time before a fixed date such as a shop opening.
 
 ## Air or sea freight?
 
@@ -164,13 +199,6 @@ Add buffer around **Diwali**, when many workshops close, and the **wedding seaso
 | Minimums | None really | Shared container (LCL) or full container (FCL) |
 
 For most first orders, samples and small runs travel by **air**. As volumes grow, **sea freight** becomes worth it.
-
-## Working with your agent over time
-
-- **Share sell-through data** so the agent can plan repeat orders and negotiate better.
-- **Keep golden samples** and specifications up to date as products evolve.
-- **Review each shipment's inspection report** and agree fixes for recurring issues.
-- **Plan the calendar together**: festive closures, your peak season and lead times.
 
 ## Getting started
 

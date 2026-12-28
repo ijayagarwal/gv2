@@ -32,7 +32,7 @@ export function ContentSection() {
                 </div>
 
                 {/* Global Hub Visual (Abstract) */}
-                <div className="bg-navy rounded-2xl p-6 sm:p-8 md:p-12 text-center relative overflow-hidden text-white">
+                <div data-cta-location="ready_to_experience" className="bg-navy rounded-2xl p-6 sm:p-8 md:p-12 text-center relative overflow-hidden text-white">
                     <div className="absolute inset-0 opacity-10 bg-[url('/images/Ganges_logo.png')] bg-center bg-no-repeat bg-contain transform scale-150"></div>
                     <div className="relative z-10">
                         <h3 className="text-2xl sm:text-3xl font-serif mb-4 sm:mb-6">Ready to Experience Ganges?</h3>
@@ -57,7 +57,7 @@ export function ContentSection() {
 function FeatureCard({ title, description }: { title: string, description: string }) {
     return (
         <div className="p-6 sm:p-8 border border-gray-100 rounded-xl bg-cream hover:shadow-xl transition-shadow duration-300">
-            <h4 className="text-xl sm:text-2xl font-serif text-navy mb-3 sm:mb-4 font-semibold">{title}</h4>
+            <h3 className="text-xl sm:text-2xl font-serif text-navy mb-3 sm:mb-4 font-semibold">{title}</h3>
             <p className="font-sans text-sm sm:text-base text-gray-600 leading-relaxed">{description}</p>
         </div>
     );

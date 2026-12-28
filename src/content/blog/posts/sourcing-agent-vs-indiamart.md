@@ -1,12 +1,12 @@
 ---
 title: "Sourcing Agent vs IndiaMART: Which Should You Use?"
-description: "Comparing a sourcing agent with buying directly on IndiaMART or TradeIndia: cost, control, risk, quality checks, small orders and export, with when to use each."
+description: "Sourcing agent or IndiaMART? A fair comparison of cost, checks, payment protection and risk, with a worked example and clear cases for using each one."
 category: sourcing-and-b2b
 tags: ["sourcing agent", "IndiaMART", "B2B", "comparison"]
 keyword: "sourcing agent vs indiamart"
 secondaryKeywords: ["indiamart alternative for buyers abroad", "buy from indiamart from abroad", "b2b marketplace india", "tradeindia vs sourcing agent"]
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-28"
 faq:
   - q: "Can I buy on IndiaMART from outside India?"
     a: "You can find and contact suppliers on IndiaMART from anywhere, and some list export capabilities. But IndiaMART is mainly a directory connecting buyers and sellers. Vetting, negotiation, payment terms, inspection and export shipping are between you and the supplier."
@@ -19,15 +19,19 @@ faq:
   - q: "Do sourcing agents only handle large orders?"
     a: "No. Some focus on container loads, but others, including Ganges, handle small batches. Ganges has no minimum order for most categories, from a single custom piece to a full container."
 sources:
+  - label: "IndiaMART Help: what TrustSEAL Pro checks"
+    url: "https://help.indiamart.com/knowledge-base/trustseal/"
   - label: "IndiaMART"
     url: "https://www.indiamart.com/"
   - label: "TradeIndia"
     url: "https://www.tradeindia.com/"
+  - label: "GST portal: search a taxpayer by GSTIN"
+    url: "https://services.gst.gov.in/services/searchtp"
 factCheck:
-  - "IndiaMART TrustSEAL / verification features: re-check before updates"
+  - "Whether IndiaMART's payment protection covers buyers outside India (not stated on the page we read)"
 ---
 
-**IndiaMART** and **TradeIndia** are B2B marketplaces: huge directories where you find and contact Indian suppliers yourself. A **sourcing agent** does the finding **and** the vetting, negotiation, sampling, inspection and export for you. Use a marketplace when you know the product, can vet suppliers and can manage quality and shipping. Use an agent for **custom, small-batch, multi-supplier or first-time** orders.
+**Use IndiaMART** if you want a standard product, can check suppliers yourself and can arrange export. **Use a sourcing agent** if the product is custom, comes from several makers, or is your first order from India. IndiaMART is a marketplace: it connects you with suppliers, and you manage the rest. An agent does that work for a fee. Ganges is a sourcing agent, so read this as our view; we also list the cases where you do not need us.
 
 ## The short comparison
 
@@ -69,16 +73,38 @@ factCheck:
 - **Local pricing:** negotiation in the local market and language
 - **Export:** paperwork and shipping handled
 
-## The cost question
+## What a TrustSEAL badge does and does not tell you
 
-An agent's fee is visible; the costs it prevents usually aren't:
+IndiaMART says its [TrustSEAL Pro check](https://help.indiamart.com/knowledge-base/trustseal/) covers the GST number, the bank account name and a video call about identity, products and location. It also advertises payment protection of up to ₹5 lakh against non-delivery.
 
-- A failed production run because nobody checked the bulk against the sample
-- Paying an inflated "export price" instead of the local price
-- Shipping several small consignments instead of one consolidated one
-- Time spent sorting suppliers and chasing updates
+- **It tells you** that the business exists and passed those checks.
+- **It does not tell you** whether your goods will match your sample.
+- **It is a paid service** for sellers, so a supplier without a badge is not always a bad one.
+- **Ask IndiaMART** whether payment protection covers a buyer outside India. The page we read does not say.
 
-For a **standard, repeat order** from a supplier you already trust, going direct is often cheaper. For anything **new, custom or multi-supplier**, an agent often wins on total landed cost and risk.
+## What each route costs
+
+> **This is an illustration, not a real order.** The inspection and courier prices are made-up examples. Replace them with your own quotes.
+
+An order worth ₹1,00,000 from two suppliers:
+
+| Cost | Going direct | Through Ganges (first order) |
+|---|---|---|
+| Goods | ₹1,00,000 | ₹1,00,000 |
+| Finding and comparing suppliers | Your time | In the fee |
+| Independent inspection, two visits | ₹16,000 (example) | In the fee |
+| Combining goods from two cities | ₹4,000 (example) | In the fee |
+| Sourcing fee | None | ₹15,000 (15%) |
+| **Total before shipping and duty** | **₹1,20,000** | **₹1,15,000** |
+
+**Now remove the inspections**, because you trust both suppliers. Going direct costs ₹1,04,000 and is cheaper. That is the real question: do you need someone to check and combine the goods?
+
+## When IndiaMART is the better choice
+
+- You buy a **standard catalogue item** and know its fair price.
+- The supplier **already exports** to your country and gives references.
+- You have **someone in India** who can check the goods.
+- It is a **repeat order** from a supplier you trust.
 
 ## A hybrid approach
 
@@ -101,18 +127,6 @@ If you go direct on IndiaMART, TradeIndia or similar platforms:
 7. **Arrange inspection** before paying the balance, through an agent or a third-party firm.
 8. **Arrange freight and export** with the supplier or your own freight forwarder.
 
-## Questions to ask any sourcing agent
-
-- **How are you paid?** Commission, fixed fee or retainer? Do you take commission from suppliers too?
-- **Will I see supplier invoices?**
-- **How do you choose suppliers** for my category?
-- **What do your inspection reports include?** Photos, measurements, AQL?
-- **Who handles export documents** and shipping?
-- **What happens if the goods fail inspection?**
-- **Can I start with a small trial order?**
-
-Clear answers to these are a good sign. Vague ones are a warning.
-
 ## A worked scenario
 
 **Scenario:** a boutique in Canada wants 150 block-printed cotton dresses in three prints, with its own labels.
@@ -130,4 +144,4 @@ Going direct can work, but it takes more time, more coordination and more risk f
 
 ## How Ganges works as your sourcing agent
 
-Send a photo, link, sketch or description on WhatsApp. Ganges shortlists verified makers across India, negotiates **local prices** and **shows you the invoice**, gets **samples approved before scale**, **inspects every batch** with photos before dispatch, and **consolidates and ships** goods from several suppliers. There's **no minimum order** for most categories. Read the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [start with Ganges sourcing](/sourcing).
+Send a photo, link, sketch or description on WhatsApp. Ganges shortlists verified makers across India, negotiates **local prices** and **shows you the invoice**, gets **samples approved before scale**, **inspects every batch** with photos before dispatch, and **consolidates and ships** goods from several suppliers. There's **no minimum order** for most categories. The fee is **15% of the product cost on your first order and 10% from your second**. Read the [complete sourcing agent guide](/blog/sourcing-agent-india-guide) or [start with Ganges sourcing](/sourcing).

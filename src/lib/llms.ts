@@ -20,6 +20,7 @@ import { SHOP_INDIA_STORES } from "@/content/shop-india/stores";
 import {
     BRAND_DESCRIPTION,
     DASHBOARD_URL,
+    DELIVERY_TIME,
     FOUNDED_DISPLAY,
     FREE_STORAGE_DAYS,
     HAAT_URL,
@@ -30,7 +31,10 @@ import {
     SITE_NAME,
     SITE_URL,
     SOCIAL_PROFILES,
+    SOURCING_FEE_FIRST_ORDER,
+    SOURCING_FEE_REPEAT_ORDER,
     SUPPORT_EMAIL,
+    SUPPORT_HOURS,
     WHATSAPP_DISPLAY,
     WHATSAPP_URL,
 } from "@/lib/site-config";
@@ -52,6 +56,9 @@ const KEY_FACTS = [
     "International shipping is charged on the greater of actual weight and volumetric (dimensional) weight.",
     "Optional insurance: INR 120 for each INR 6,000 of insured value.",
     "The sourcing agent service has no minimum order for most product categories.",
+    `Sourcing fee: ${SOURCING_FEE_FIRST_ORDER}% of the product cost on the first order and ${SOURCING_FEE_REPEAT_ORDER}% from the second order. Quotes are free. Shipping, duties and taxes are separate. The fee does not apply to proxy shopping.`,
+    `Delivery takes ${DELIVERY_TIME} after dispatch.`,
+    `Support hours: ${SUPPORT_HOURS}.`,
     `Sister marketplace: Ganges Haat (${HAAT_URL}), for Indian products sold directly.`,
 ];
 
@@ -138,10 +145,6 @@ function table({ caption, columns, rows }: ComparisonTable): string[] {
     ];
 }
 
-// "Up to 80% off shipping" is disputed on the site (60–80 / 80 / 90%) and
-// stays out of AI-facing text until the owner confirms one number.
-const withoutDisputedSavings = (s: string) => s.replace(/,\s*up to \d+% off shipping/i, "");
-
 export function buildLlmsFullTxt(): string {
     return [
         `# ${SITE_NAME}: full fact sheet`,
@@ -179,7 +182,7 @@ export function buildLlmsFullTxt(): string {
         "",
         "Assurances:",
         "",
-        ...SOURCING_ASSURANCES.map((a) => `- ${a.title}: ${withoutDisputedSavings(a.desc)}`),
+        ...SOURCING_ASSURANCES.map((a) => `- ${a.title}: ${a.desc}`),
         "",
         ...table(PROXY_VS_SOURCING),
         "",

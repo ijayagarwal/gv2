@@ -2,34 +2,30 @@
 
 import { useEffect } from "react";
 import { ANALYTICS_EVENTS } from "@/lib/analytics-config";
+import { serviceFromMessage, type LeadService } from "@/lib/leads";
+import { DASHBOARD_MAINTENANCE, SUPPORT_EMAIL, WHATSAPP_NUMBER } from "@/lib/site-config";
+import { currentPageService, leadParams, track } from "@/lib/track";
 
 /**
  * One delegated click listener for the whole site, so CTAs don't each need
  * their own tracking code. It:
- *  - sends GA4 events for sign-up, WhatsApp, sourcing and blog CTA clicks
+ *  - sends GA4 events for WhatsApp, email, phone, sign-up, sourcing and blog CTA clicks
  *  - remembers UTM parameters from the landing URL (first and last touch)
  *    and appends them to dashboard sign-up links, so sign-ups can be
  *    attributed to the campaign that brought the visitor.
  *
+ * Every event carries page_path, service, cta_location and page_country.
+ *
  * Optional markup hooks:
  *  - data-cta-scope="blog" on a container → clicks inside also send blog_cta_click
  *  - data-cta-location="hero" on a container → sent as cta_location
+ *  - data-page-service="sourcing" on a page → service, when the link itself doesn't say
  */
 
 const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"] as const;
 const FIRST_TOUCH_KEY = "ganges_utm_first";
 const LAST_TOUCH_KEY = "ganges_utm_last";
 const DASHBOARD_HOST = "dashboard.ganges.world";
-const SOURCING_HINT = /sourc|custom|bulk|b2b|manufactur/i;
-
-type Gtag = (command: "event", name: string, params: Record<string, unknown>) => void;
-
-function send(name: string, params: Record<string, unknown>) {
-    const w = window as unknown as { gtag?: Gtag; dataLayer?: unknown[] };
-    const payload = { ...params, transport_type: "beacon" };
-    if (typeof w.gtag === "function") w.gtag("event", name, payload);
-    else (w.dataLayer ??= []).push({ event: name, ...payload });
-}
 
 function readUtm(search: string): Record<string, string> | null {
     const q = new URLSearchParams(search);
@@ -61,6 +57,29 @@ function rememberUtm() {
     }
 }
 
+/** Where on the page a link sits: an explicit label, else the section's id or heading. */
+function ctaLocation(el: Element): string {
+    const labelled = el.closest<HTMLElement>("[data-cta-location]")?.dataset.ctaLocation;
+    if (labelled) return labelled;
+    const section = el.closest("section");
+    if (section?.id) return section.id;
+    const heading = section?.querySelector("h1, h2, h3")?.textContent ?? "";
+    const slug = heading.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 60);
+    return slug || "page_body";
+}
+
+type Contact = "whatsapp" | "email" | "phone";
+
+/** Which Ganges contact route a link opens. "Share this guide" links go to nobody in particular, so they don't count. */
+function contactRoute(url: URL): Contact | null {
+    if (url.protocol === "tel:") return "phone";
+    if (url.protocol === "mailto:") return url.pathname.toLowerCase() === SUPPORT_EMAIL ? "email" : null;
+    if (url.hostname === "wa.me") return url.pathname === `/${WHATSAPP_NUMBER}` ? "whatsapp" : null;
+    // Gmail / Outlook compose links in the maintenance popup.
+    if (url.searchParams.get("to")?.toLowerCase() === SUPPORT_EMAIL) return "email";
+    return null;
+}
+
 export function ClickTracker() {
     useEffect(() => {
         rememberUtm();
@@ -77,20 +96,26 @@ export function ClickTracker() {
                 return;
             }
 
-            const base = {
-                link_url: url.origin + url.pathname,
-                link_text: (a.textContent ?? "").replace(/\s+/g, " ").trim().slice(0, 100),
-                page_path: window.location.pathname,
-                cta_location: (a.closest("[data-cta-location]") as HTMLElement | null)?.dataset.ctaLocation ?? a.closest("section[id]")?.id ?? undefined,
-            };
+            const location = ctaLocation(a);
+            const linkText = (a.textContent ?? "").replace(/\s+/g, " ").trim().slice(0, 100);
+            const params = (service: LeadService) => ({ ...leadParams(service, location), link_text: linkText });
 
-            const isWhatsApp = url.hostname === "wa.me" || url.hostname.endsWith("whatsapp.com");
+            const contact = contactRoute(url);
             const isSignUp = url.hostname === DASHBOARD_HOST;
             const isSourcingPage = url.origin === window.location.origin && url.pathname.startsWith("/sourcing");
-            const waText = isWhatsApp ? url.searchParams.get("text") ?? "" : "";
+            let service: LeadService = isSignUp ? "proxy" : isSourcingPage ? "sourcing" : currentPageService();
+
+            if (contact === "whatsapp") {
+                service = serviceFromMessage(url.searchParams.get("text") ?? "") ?? service;
+                track(ANALYTICS_EVENTS.whatsApp, params(service));
+            }
+            // No link_text here: it is an email address or a phone number.
+            if (contact === "email") track(ANALYTICS_EVENTS.email, leadParams(service, location));
+            if (contact === "phone") track(ANALYTICS_EVENTS.phone, leadParams(service, location));
 
             if (isSignUp) {
-                send(ANALYTICS_EVENTS.signUp, base);
+                // While the maintenance popup blocks the dashboard, a click is not a sign-up.
+                track(DASHBOARD_MAINTENANCE ? ANALYTICS_EVENTS.signUpBlocked : ANALYTICS_EVENTS.signUp, params(service));
                 // Carry the campaign through to the dashboard sign-up.
                 const utm = storedUtm();
                 if (utm && !url.searchParams.has("utm_source")) {
@@ -98,9 +123,11 @@ export function ClickTracker() {
                     a.href = url.toString();
                 }
             }
-            if (isWhatsApp) send(ANALYTICS_EVENTS.whatsApp, { ...base, link_url: "https://wa.me", whatsapp_topic: SOURCING_HINT.test(waText) ? "sourcing" : "general" });
-            if (isSourcingPage || (isWhatsApp && SOURCING_HINT.test(waText))) send(ANALYTICS_EVENTS.sourceFromIndia, base);
-            if (a.closest('[data-cta-scope="blog"]')) send(ANALYTICS_EVENTS.blogCta, base);
+
+            if (isSourcingPage || (contact === "whatsapp" && (service === "sourcing" || service === "b2b"))) {
+                track(ANALYTICS_EVENTS.sourceFromIndia, params(service));
+            }
+            if (a.closest('[data-cta-scope="blog"]')) track(ANALYTICS_EVENTS.blogCta, params(service));
         }
 
         document.addEventListener("click", onClick, { capture: true });

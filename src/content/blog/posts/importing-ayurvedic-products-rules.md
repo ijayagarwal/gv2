@@ -1,5 +1,5 @@
 ---
-title: "Importing Ayurvedic Products: Rules in the US, UK, EU and Australia"
+title: "Importing Ayurvedic Products: US, UK, EU & Australia Rules"
 description: "Can you ship Ayurvedic medicines, supplements and personal care from India? How the US, UK, EU, Canada and Australia treat them, personal limits and safety."
 category: shipping-from-india
 tags: ["Ayurveda", "health products", "customs"]

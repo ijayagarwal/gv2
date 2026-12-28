@@ -37,9 +37,24 @@ All optional, set as environment variables in the host (e.g. Vercel → Settings
 | `GOOGLE_SITE_VERIFICATION` | Search Console HTML-tag verification token |
 | `BING_SITE_VERIFICATION` | Bing Webmaster Tools `msvalidate.01` token |
 
-**Events** (sent automatically by `src/components/analytics/click-tracker.tsx`): `sign_up_click`, `whatsapp_click`, `source_from_india_click`, `blog_cta_click`. Mark the first three as **key events** in GA4 (Admin → Events), and register `page_path`, `cta_location` and `whatsapp_topic` as custom dimensions. UTM parameters are carried through to dashboard sign-up links, and GA4 cross-domain measurement covers `dashboard.ganges.world`. Details: `seo/TRACKER.md`.
+Google Analytics runs on `www.ganges.world` only. On localhost and preview deployments events stop at `window.dataLayer`, so you can check them in the browser console and nothing is counted.
+
+| Event | Sent when |
+|---|---|
+| `generate_lead` | The sourcing form was delivered |
+| `whatsapp_click`, `email_click`, `phone_click` | A visitor opens one of our contact routes ("share this guide" links don't count) |
+| `sign_up_click` | A dashboard link is opened |
+| `sign_up_blocked` | A dashboard link is clicked while the maintenance popup is on (`DASHBOARD_MAINTENANCE`) |
+| `source_from_india_click`, `blog_cta_click` | A sourcing link, or a call to action in a blog post |
+| `enquiry_form_start`, `enquiry_form_error` | The form is started, or fails (`error_type`) |
+
+Every event carries `page_path`, `service` (`sourcing`, `b2b`, `proxy`, `support`, `general`), `cta_location` and `page_country`. Register these as custom dimensions in GA4, and mark `generate_lead`, `whatsapp_click`, `email_click`, `phone_click` and `sign_up_click` as **key events**. Never send anything a visitor typed. UTM parameters are carried through to dashboard sign-up links, and GA4 cross-domain measurement covers `dashboard.ganges.world`. Details: `seo/TRACKER.md`.
 
 > Privacy: if you serve visitors in the EU/UK, add a cookie-consent banner and Google Consent Mode before relying on GA4 data there.
+
+## Enquiry form
+
+The form on `/sourcing` posts to `src/app/api/enquiry/route.ts`, which emails `support@ganges.world` through [Resend](https://resend.com). It appears only when the site is built with `RESEND_API_KEY`; see `.env.example`. Nothing is stored: if an email is not delivered, the visitor is told and can send the same details on WhatsApp.
 
 ## Search Console report
 

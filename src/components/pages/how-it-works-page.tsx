@@ -15,7 +15,7 @@ import {
     ArrowRight
 } from "lucide-react";
 import { COUNTRIES, INDIA_FLAG_URL, flagAt } from "@/lib/country-data";
-import { WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { DELIVERY_TIME, SUPPORT_HOURS, WHATSAPP_MESSAGES } from "@/lib/site-config";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { SourcingBanner } from "@/components/sourcing-banner";
 
@@ -24,7 +24,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
     return (
         <main className="min-h-screen bg-cream overflow-hidden">
             {/* 1. Hero Section */}
-            <section className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
+            <section data-cta-location="hero" className="relative pt-32 pb-20 px-6 md:px-12 bg-navy text-white overflow-hidden">
                 {/* Background Noise & Gradients */}
                 <div className="absolute inset-0 opacity-20 bg-noise pointer-events-none"></div>
                 <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-saffron/10 rounded-full blur-[120px]" />
@@ -78,7 +78,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
                             Get Your Free Address <ArrowRight className="w-5 h-5" />
                         </Link>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.howItWorks} size="lg">
                             Chat on WhatsApp
                         </WhatsAppButton>
                     </motion.div>
@@ -86,8 +86,11 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
             </section>
 
             {/* 2. The 4 Steps Process */}
-            <section className="py-24 px-6 md:px-12 relative">
+            <section aria-labelledby="four-steps-heading" className="py-24 px-6 md:px-12 relative">
                 <div className="max-w-7xl mx-auto">
+                    <h2 id="four-steps-heading" className="sr-only">
+                        Shop from India in four steps
+                    </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {/* Step 1 */}
                         <StepCard
@@ -113,7 +116,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <StepCard
                             number="03"
                             title="Store & Consolidate"
-                            description="We receive your packages, inspect them, and combine multiple boxes into one to save up to 80% on shipping."
+                            description="We receive your packages, inspect them, and combine multiple boxes into one, so you pay for one shipment."
                             icon={<Package className="w-8 h-8 text-white" />}
                             color="bg-orange-500"
                             delay={0.3}
@@ -123,7 +126,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <StepCard
                             number="04"
                             title="Ship Global"
-                            description="Choose your carrier and we ship your consolidated parcel to your doorstep in 3-5 days."
+                            description={`Choose your carrier and we ship your consolidated parcel to your doorstep in ${DELIVERY_TIME}.`}
                             icon={<Plane className="w-8 h-8 text-white" />}
                             color="bg-green-600"
                             delay={0.4}
@@ -167,7 +170,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <BenefitCard
                             icon={<ShoppingBag className="text-purple-500" />}
                             title="Consolidation"
-                            desc="Combine your packages from multiple stores to one tracking number, save upto 60-80% on shipping rates!"
+                            desc="Combine your packages from multiple stores into one shipment with one tracking number."
                             delay={0.3}
                         />
 
@@ -175,15 +178,15 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <BenefitCard
                             icon={<Package className="text-orange-500" />}
                             title="Re-Packaging Service"
-                            desc="We’ll repack and consolidate your items into one shipment saving 60-80% on your shipping cost."
+                            desc="We’ll repack your items to remove empty space, which can lower your shipping cost."
                             delay={0.4}
                         />
 
                         {/* 5. Affordable Rates */}
                         <BenefitCard
                             icon={<CreditCard className="text-green-600" />}
-                            title="Most Affordable Rates"
-                            desc="Ganges provides the cheapest international shipping rates in the market."
+                            title="Choice of Carriers"
+                            desc="Choose the carrier that suits your budget and your delivery date."
                             delay={0.5}
                         />
 
@@ -199,7 +202,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <BenefitCard
                             icon={<Globe className="text-indigo-500" />}
                             title="Door to Door Delivery"
-                            desc="Reliable, cost effective and hassle free door to door service, Worldwide delivery in 3-6 days."
+                            desc={`Reliable, cost effective and hassle free door to door service. Worldwide delivery in ${DELIVERY_TIME}.`}
                             delay={0.7}
                         />
 
@@ -207,7 +210,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <BenefitCard
                             icon={<Clock className="text-rose-500" />}
                             title="Online Support"
-                            desc="Ganges helps you with shopping, shipping, packaging & more. Our support is available from 8-23 IST."
+                            desc={`Ganges helps you with shopping, shipping, packaging & more. Support: ${SUPPORT_HOURS}.`}
                             delay={0.8}
                         />
 
@@ -255,7 +258,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
             {children}
 
             {/* 6. CTA Footer Banner */}
-            <section className="py-20 px-6 bg-saffron relative overflow-hidden">
+            <section data-cta-location="final_cta" className="py-20 px-6 bg-saffron relative overflow-hidden">
                 <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
                 <div className="max-w-4xl mx-auto text-center relative z-10">
                     <h2 className="text-3xl md:text-5xl font-serif font-bold text-navy mb-6">Ready to unbox India?</h2>
@@ -264,7 +267,7 @@ export default function HowItWorksPage({ children }: { children?: React.ReactNod
                         <Link href="https://dashboard.ganges.world" className="inline-flex items-center justify-center bg-navy text-white font-bold text-lg py-4 px-10 rounded-full shadow-2xl hover:scale-105 hover:shadow-navy/20 transition-all">
                             Get Started for Free
                         </Link>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg" variant="light">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.howItWorks} size="lg" variant="light">
                             Talk to Us on WhatsApp
                         </WhatsAppButton>
                     </div>
@@ -305,7 +308,7 @@ function BenefitCard({ icon, title, desc, delay = 0 }: { icon: React.ReactNode, 
             className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
         >
             <div className="mb-4 [&>svg]:w-10 [&>svg]:h-10 p-4 bg-gray-50 rounded-full group-hover:bg-navy/5 transition-colors">{icon}</div>
-            <h4 className="font-bold text-navy text-xl mb-3">{title}</h4>
+            <h3 className="font-bold text-navy text-xl mb-3">{title}</h3>
             <p className="text-sm text-gray-500 leading-relaxed">{desc}</p>
         </motion.div>
     )

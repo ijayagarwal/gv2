@@ -71,7 +71,7 @@ export default function FaqPage() {
                     ))}
                 </div>
 
-                <section className="mt-20 rounded-3xl bg-navy text-white p-8 md:p-12 text-center">
+                <section data-cta-location="final_cta" className="mt-20 rounded-3xl bg-navy text-white p-8 md:p-12 text-center">
                     <h2 className="text-2xl md:text-3xl font-serif font-bold">Didn&apos;t find your answer?</h2>
                     <p className="mt-3 text-white/75">
                         Message the Ganges team on WhatsApp, or look up a term in the{" "}
@@ -81,7 +81,7 @@ export default function FaqPage() {
                         .
                     </p>
                     <div className="mt-8 flex justify-center">
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.general} size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.faq} size="lg">
                             Ask on WhatsApp
                         </WhatsAppButton>
                     </div>
