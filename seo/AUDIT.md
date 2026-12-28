@@ -146,6 +146,14 @@ CLS was measured on this computer, live site against a local build, one load eac
 
 The other 30 country pages are still very similar to each other. Page ownership, weak pages and open conflicts are in [keyword-map.md](keyword-map.md).
 
+**Done in Phase 4**
+
+- Rewrote or improved the nine pages named in the brief: `/sourcing`, the sourcing, manufacturer and IndiaMART guides, the Jaipur, Moradabad and Jodhpur guides, and the USA and UK guides.
+- Added worked examples with numbers, each labelled as an illustration, and a "when you do not need us" part on every page.
+- Replaced the news article in the USA guide with official sources. Added the UK 0% rate for qualifying Indian goods and the US 50% tariff on brass household items.
+- One identity sentence now appears on the homepage, `/about`, Organization data, `llms.txt` and `llms-full.txt`. The llms files now include the fee, support hours and delivery time.
+- Planning files: [original-assets.md](original-assets.md) and [case-study-template.md](case-study-template.md). Open fact checks are at the end of [FACT-CHECK.md](FACT-CHECK.md).
+
 **GA4 snapshot, Ganges property, 27 December (owner screenshot):** 7 active users, 10 views, 31 events. The Sessions card lists AI Assistant 4, Direct 2, Unassigned 2, Organic Search 1, Organic Social 1; its date range is not visible. A page titled "404: This page could…" has 19 views. The numbers are too small to show trends, and local tests on this computer ran that day with the tag active.
 
 **Still open:** newsroom `noindex` (owner decision), `noindex` for the dashboard homepage (separate codebase), the claims listed in section D that have no proof yet, and the addresses behind the 404 views.
