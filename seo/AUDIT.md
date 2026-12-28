@@ -44,7 +44,7 @@ The ranking is a judgement. Re-rank it when Search Console and GA4 data arrive.
 - **Newsroom is indexable** with mostly third-party news. The earlier `noindex` recommendation still needs a decision.
 - **The top banner is in the HTML four times**, and none of the copies is hidden from screen readers. (`src/components/notification-bar.tsx`)
 - **`dashboard.ganges.world` has no `noindex` or canonical** on its homepage, so it can compete with this site. It is a separate codebase.
-- **Four titles are over 65 characters:** `/about`, `/blog` and two posts.
+- **One title is over 65 characters:** the Ayurvedic products post (67). An earlier version of this list said four; the crawl had counted `&amp;` as five characters.
 - **Page speed is unknown.** Lab runs here varied too much to use, because the test browser draws the large blur effects slowly. The YouTube video in the homepage hero and those blurs are the first things to check. HYPOTHESIS.
 
 ### Checked and healthy
@@ -116,6 +116,28 @@ Founder or team names; real orders; customer reviews with permission; shipping r
 - Terms §7 describes consolidation and export only, not sourcing or its fee.
 - The Refund page has no rule for sourcing orders that are cancelled, not delivered or fail inspection.
 - The Refund page assumes the customer buys the goods. In sourcing, Ganges buys them.
+
+## H. Progress (28 December 2026)
+
+**Done in Phase 1:** issues 2, 3 and 4, and part of 7. The enquiry form stays hidden until `RESEND_API_KEY` is set. Sign-up stays off because the dashboard is not working (owner, 28 December), so WhatsApp is now the main homepage button.
+
+**Done in Phase 2**
+
+| Problem | Before | After |
+|---|---|---|
+| Homepage headline hidden until JavaScript loads | First large paint was the banner text | First large paint is the H1 |
+| Floating WhatsApp bubble moved the page on phones (CLS, lower is better; Google's "good" limit is 0.1) | 0.046 to 0.051 on four pages | 0.000 to 0.005 |
+| Banner text repeated | 4 readable copies | 1 readable copy, 1 hidden copy for the loop |
+| Social links on `/about` | 4 links went nowhere | Go to the real profiles |
+| Newsroom "Subscribe" form | Discarded addresses | Removed; WhatsApp remains |
+| Heading levels skipped | 5 pages | `/refund` only (legal page, not edited) |
+| Organization data | No hours, no line about the river | `alternateName`, `disambiguatingDescription`, support hours |
+
+CLS was measured on this computer, live site against a local build, one load each at normal speed. Load times are not reported: results varied too much. No review or rating markup is used.
+
+**GA4 snapshot, Ganges property, 27 December (owner screenshot):** 7 active users, 10 views, 31 events. The Sessions card lists AI Assistant 4, Direct 2, Unassigned 2, Organic Search 1, Organic Social 1; its date range is not visible. A page titled "404: This page could…" has 19 views. The numbers are too small to show trends, and local tests on this computer ran that day with the tag active.
+
+**Still open:** newsroom `noindex` (owner decision), `noindex` for the dashboard homepage (separate codebase), the claims listed in section D that have no proof yet, and the addresses behind the 404 views.
 
 ---
 
