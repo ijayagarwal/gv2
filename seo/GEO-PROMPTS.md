@@ -1,5 +1,7 @@
 # GEO prompt test: is Ganges mentioned by AI assistants?
 
+**Since 28 December 2026 the monthly test is the shorter list in [ai-visibility.md](ai-visibility.md). This list is optional.**
+
 Run these 40 prompts **every week** (at minimum the 10 marked ★ if time is short; the full set monthly) in **ChatGPT, Claude, Perplexity and Gemini**, plus Google AI Overviews where a prompt triggers one. Use a logged-out or fresh session with no custom instructions, and don't mention Ganges in earlier messages: we want what a normal buyer sees.
 
 For each answer, record: was Ganges **mentioned**, was a ganges.world URL **cited**, was Ganges **recommended** (named as a good option, not just listed), which URL, and which **competitors** appeared. Copy citations into the `ai_cited_*` columns of [tracker.csv](tracker.csv).

@@ -1,6 +1,6 @@
 # GEO Playbook — getting Ganges cited by AI assistants
 
-*Last updated: 2026-12-08. Owner: Ganges team. Companion to [AUDIT.md](AUDIT.md).*
+*Last updated: 2026-12-28. Owner: Ganges team. Companion to [AUDIT.md](AUDIT.md). **The current 90-day plan is [offsite-plan.md](offsite-plan.md); where the two differ, follow that one.***
 
 AI assistants (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews, Copilot)
 answer from two sources: what they can **crawl** on ganges.world, and what the
@@ -37,28 +37,28 @@ Phone:       +91 82098 93843 (also WhatsApp)
 Email:       support@ganges.world
 Website:     https://www.ganges.world
 Founded:     late 2025                                ← TODO(owner): exact month
-Category:    Package forwarding service / Shipping service / Sourcing agent
-Short bio:   Ganges is an India-to-world shopping and sourcing service based in Jaipur and Delhi.
-             Get a free Indian address, shop any Indian store, and we consolidate and
-             ship your parcels worldwide. We also source custom and bulk products
-             from Indian makers.
+Category:    Sourcing agent / Parcel forwarding service
+Short bio:   Ganges (ganges.world) is a sourcing agent and parcel forwarding service
+             based in Jaipur, India, that helps overseas buyers find, buy and ship
+             products from India.
 ```
 
-Do **not** publish on any profile until the owner has settled these
-(they appear inconsistently on the site today; see AUDIT.md §12):
-savings %, delivery days, support hours, "50+ countries", pricing.
+Settled on 28 December 2026: support hours 8:00–23:00 IST, 7 days a week;
+delivery 3–6 days after dispatch; sourcing fee 15% on the first order and 10%
+from the second; no savings percentage. Do **not** publish "50+ countries" or
+other unproven numbers.
 
 ## 3. Checklist (in priority order)
 
 ### Tier 1: this month (high impact, free)
 
-- [ ] **Google Business Profile**: category "Shipping service" (secondary: "Courier service", "Sourcing agent" if offered). Use the NAP block exactly. A service-area business is fine if you don't want walk-ins at the address. Add photos of the real warehouse and packing.
+- [ ] **Google Business Profile**: only if customers visit you, or you visit them, in person during stated hours. Online-only businesses are not eligible, and an ineligible profile can be suspended. See [offsite-plan.md](offsite-plan.md), section 4.
 - [ ] **Bing Places for Business**: import from Google Business Profile. Copilot and ChatGPT search lean on Bing's index.
 - [ ] **Apple Business Connect**: same NAP; feeds Siri and Apple Maps.
 - [ ] **Google Search Console + Bing Webmaster Tools**: verify, submit `sitemap.xml` (set up in Phase 5).
 - [ ] **LinkedIn company page**: fill in the About section with the short bio, website, industry "Transportation, Logistics, Supply Chain", HQ Jaipur, founded 2025.
 - [ ] **Instagram / X / Facebook bios**: same one-line description and website link. Pin a post that explains the service.
-- [ ] **Reviews from real customers**: ask customers whose parcels were delivered to review on **Google** (and optionally **Trustpilot**). Send a direct link after delivery. Never pay for reviews or write them yourselves. (G2 and Capterra are software review sites and a poor fit.)
+- [ ] **Reviews from real customers**: ask every delivered customer in the same way, on **Trustpilot**. No incentives, and never only the happy ones. See [offsite-plan.md](offsite-plan.md), section 6.
 
 ### Tier 2: next 1–3 months
 
@@ -99,11 +99,10 @@ in GA4.
 Each of these, once confirmed, becomes a new FAQ answer (see `OPEN_QUESTIONS`
 in `src/content/faqs.ts`):
 
-1. Typical delivery time (3–5 or 3–6 working days, and to which countries).
-2. Consolidation savings: one honest figure, ideally with a worked example.
-3. Who pays import duty and tax (DDP or DAP), per country if it differs.
-4. Storage fee after the 20 free days.
-5. Sourcing service fee (commission or flat).
-6. Support hours (one version).
-7. Founder name(s) and founding month, for /about and the Organization schema.
-8. Whether the testimonials on the home page are real customers who agreed to be quoted.
+1. Who pays import duty and tax (DDP or DAP), per country if it differs.
+2. Storage fee after the 20 free days.
+3. Founder name(s) and founding month, for /about and the Organization schema.
+4. One real order, with the customer's permission ([case-study-template.md](case-study-template.md)).
+
+Settled on 28 December 2026: delivery time, support hours, sourcing fee, no
+savings percentage, and the homepage testimonials are from real customers.

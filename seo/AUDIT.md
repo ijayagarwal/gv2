@@ -154,6 +154,12 @@ The other 30 country pages are still very similar to each other. Page ownership,
 - One identity sentence now appears on the homepage, `/about`, Organization data, `llms.txt` and `llms-full.txt`. The llms files now include the fee, support hours and delivery time.
 - Planning files: [original-assets.md](original-assets.md) and [case-study-template.md](case-study-template.md). Open fact checks are at the end of [FACT-CHECK.md](FACT-CHECK.md).
 
+**Done in Phase 5**
+
+- [offsite-plan.md](offsite-plan.md): 90-day plan with 20 outreach targets, a review process, company profiles, and Reddit and Quora rules. Nothing was posted or sent.
+- [ai-visibility.md](ai-visibility.md): 25 buyer questions to test each month. No test has been run.
+- Corrected older advice in the playbook and checklist: Google Business Profile is only for businesses that meet customers in person.
+
 **GA4 snapshot, Ganges property, 27 December (owner screenshot):** 7 active users, 10 views, 31 events. The Sessions card lists AI Assistant 4, Direct 2, Unassigned 2, Organic Search 1, Organic Social 1; its date range is not visible. A page titled "404: This page could…" has 19 views. The numbers are too small to show trends, and local tests on this computer ran that day with the tag active.
 
 **Still open:** newsroom `noindex` (owner decision), `noindex` for the dashboard homepage (separate codebase), the claims listed in section D that have no proof yet, and the addresses behind the 404 views.
