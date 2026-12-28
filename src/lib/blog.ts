@@ -14,7 +14,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { Marked, type Tokens } from "marked";
 import { BLOG_CATEGORIES } from "@/content/blog/categories";
-import { COUNTRIES } from "@/lib/country-data";
+import { COUNTRIES, type CountryData } from "@/lib/country-data";
 import { STATIC_ROUTES } from "@/lib/routes";
 import { SHOP_INDIA_SLUGS } from "@/content/shop-india/slugs";
 
@@ -227,6 +227,19 @@ export function getAllPosts(): BlogPost[] {
 
 export function getPost(slug: string): BlogPost | undefined {
     return getAllPosts().find((p) => p.slug === slug);
+}
+
+const COUNTRY_GUIDE = /^ship-from-india-to-(.+)-guide$/;
+
+/** The customs guide for a country page slug ("usa"), if one is published. */
+export function countryGuide(countrySlug: string): BlogPost | undefined {
+    return getPost(`ship-from-india-to-${countrySlug}-guide`);
+}
+
+/** The country a customs guide is about, or undefined for any other post. */
+export function guideCountry(postSlug: string): CountryData | undefined {
+    const slug = COUNTRY_GUIDE.exec(postSlug)?.[1];
+    return slug ? COUNTRIES.find((c) => c.slug === slug) : undefined;
 }
 
 export function postsInCategory(category: string): BlogPost[] {

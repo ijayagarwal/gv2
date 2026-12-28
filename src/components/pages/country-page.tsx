@@ -17,16 +17,33 @@ import {
     flagAt,
     type CountryData,
 } from "@/lib/country-data";
+import type { CountryContent } from "@/content/countries";
+import { FaqList } from "@/components/content/faq-list";
+import { formatDate } from "@/components/blog/blog-ui";
 import { LogoMarquee } from "@/components/logo-marquee";
 import { SourcingBanner } from "@/components/sourcing-banner";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { DASHBOARD_URL, DELIVERY_TIME, WHATSAPP_MESSAGES } from "@/lib/site-config";
 
+interface Guide {
+    href: string;
+    title: string;
+}
+
 /**
  * Shared template for every "Shop from India and ship to <country>" page.
  * Server component: only the WhatsApp button and logo marquee hydrate.
  */
-export function CountryPage({ country }: { country: CountryData }) {
+export function CountryPage({
+    country,
+    content,
+    guide,
+}: {
+    country: CountryData;
+    /** Only the priority countries have their own content. */
+    content?: CountryContent;
+    guide?: Guide;
+}) {
     const place = countryInSentence(country);
 
     return (
@@ -66,13 +83,17 @@ export function CountryPage({ country }: { country: CountryData }) {
                         <span className="text-white/60">and Ship to</span> <span className="text-saffron">{country.name}</span>
                     </h1>
 
-                    <p className="text-xl text-white/70 max-w-3xl mx-auto mb-10 leading-relaxed">
-                        We enable the <strong>Indian diaspora</strong> and international buyers in <strong>{place}</strong> to purchase anything from domestic marketplaces of India.
-                        <br className="hidden md:block" />
-                        Shop favorites from Myntra, Amazon.in, and Flipkart—we consolidate and ship to your doorstep.
-                        <br className="hidden md:block" />
-                        Not sold online? We are also your <strong>trusted sourcing agent in India</strong> — we source it, craft it to your spec, and ship it.
-                    </p>
+                    {content ? (
+                        <p className="text-xl text-white/70 max-w-3xl mx-auto mb-10 leading-relaxed">{content.lead}</p>
+                    ) : (
+                        <p className="text-xl text-white/70 max-w-3xl mx-auto mb-10 leading-relaxed">
+                            We enable the <strong>Indian diaspora</strong> and international buyers in <strong>{place}</strong> to purchase anything from domestic marketplaces of India.
+                            <br className="hidden md:block" />
+                            Shop favorites from Myntra, Amazon.in, and Flipkart—we consolidate and ship to your doorstep.
+                            <br className="hidden md:block" />
+                            Not sold online? We are also your <strong>trusted sourcing agent in India</strong> — we source it, craft it to your spec, and ship it.
+                        </p>
+                    )}
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
                         <a href={DASHBOARD_URL} className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
@@ -86,32 +107,36 @@ export function CountryPage({ country }: { country: CountryData }) {
             </section>
 
             {/* 2. Challenges Section */}
-            <section className="py-20 px-6 md:px-12 bg-white">
-                <div className="max-w-7xl mx-auto">
-                    <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">Challenges for Shoppers in {country.name}</h2>
-                        <p className="text-navy/60">Shopping from India shouldn&apos;t be hard. Here is what we solve.</p>
-                    </div>
+            {content ? (
+                <OffersSection content={content} countryName={place} />
+            ) : (
+                <section className="py-20 px-6 md:px-12 bg-white">
+                    <div className="max-w-7xl mx-auto">
+                        <div className="text-center mb-16">
+                            <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">Challenges for Shoppers in {country.name}</h2>
+                            <p className="text-navy/60">Shopping from India shouldn&apos;t be hard. Here is what we solve.</p>
+                        </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        <ChallengeCard
-                            icon={<MapPin className="text-red-500" />}
-                            title="No Indian Address"
-                            desc="Most Indian online stores only deliver locally. You need a local address to receive goods."
-                        />
-                        <ChallengeCard
-                            icon={<DollarSign className="text-red-500" />}
-                            title="Expensive Shipping"
-                            desc={`Shipping individual items directly from stores to ${place} costs a fortune.`}
-                        />
-                        <ChallengeCard
-                            icon={<FileText className="text-red-500" />}
-                            title="Customs Hassle"
-                            desc="Dealing with customs paperwork and clearance for every package is a nightmare."
-                        />
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <ChallengeCard
+                                icon={<MapPin className="text-red-500" />}
+                                title="No Indian Address"
+                                desc="Most Indian online stores only deliver locally. You need a local address to receive goods."
+                            />
+                            <ChallengeCard
+                                icon={<DollarSign className="text-red-500" />}
+                                title="Expensive Shipping"
+                                desc={`Shipping individual items directly from stores to ${place} costs a fortune.`}
+                            />
+                            <ChallengeCard
+                                icon={<FileText className="text-red-500" />}
+                                title="Customs Hassle"
+                                desc="Dealing with customs paperwork and clearance for every package is a nightmare."
+                            />
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
+            )}
 
             {/* 3. Steps Section */}
             <section className="py-20 px-6 md:px-12 bg-navy/5">
@@ -145,8 +170,31 @@ export function CountryPage({ country }: { country: CountryData }) {
                 </div>
             </section>
 
-            {/* 4b. Sourcing Agent Service */}
-            <SourcingBanner countryName={place} />
+            {/* 4b. Sourcing Agent Service (shown higher up on the priority pages) */}
+            {!content && <SourcingBanner countryName={place} />}
+
+            {/* 4c. Customs summary and FAQs, or a link to the guide */}
+            {content ? (
+                <>
+                    <CustomsSection content={content} countryName={place} guide={guide} />
+                    <section className="py-20 px-6 md:px-12 bg-white" aria-labelledby="country-faq">
+                        <div className="max-w-4xl mx-auto">
+                            <h2 id="country-faq" className="text-3xl md:text-4xl font-serif font-bold text-navy mb-10 text-center">
+                                Questions from buyers in {place}
+                            </h2>
+                            <FaqList items={content.faqs} tone="cream" />
+                        </div>
+                    </section>
+                </>
+            ) : (
+                guide && (
+                    <section className="pb-16 px-6 md:px-12 bg-cream">
+                        <div className="max-w-7xl mx-auto">
+                            <GuideLink guide={guide} countryName={place} />
+                        </div>
+                    </section>
+                )
+            )}
 
             {/* 5. Stores Marquee */}
             <LogoMarquee />
@@ -178,6 +226,81 @@ export function CountryPage({ country }: { country: CountryData }) {
                 </div>
             </section>
         </main>
+    );
+}
+
+/** Country-specific offers, then the sourcing fee band. */
+function OffersSection({ content, countryName }: { content: CountryContent; countryName: string }) {
+    return (
+        <>
+            <section className="py-20 px-6 md:px-12 bg-white">
+                <div className="max-w-7xl mx-auto">
+                    <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-12 text-center">{content.offersTitle}</h2>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        {content.offers.map((offer) => (
+                            <div key={offer.title} className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
+                                <h3 className="text-xl font-bold text-navy mb-3">{offer.title}</h3>
+                                <p className="text-gray-600 leading-relaxed">{offer.desc}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+            <SourcingBanner countryName={countryName} />
+        </>
+    );
+}
+
+/** Short customs summary. The full rules stay in the guide. */
+function CustomsSection({ content, countryName, guide }: { content: CountryContent; countryName: string; guide?: Guide }) {
+    const { points, sources, checked } = content.customs;
+    return (
+        <section className="py-20 px-6 md:px-12 bg-cream" aria-labelledby="country-customs">
+            <div className="max-w-7xl mx-auto">
+                <h2 id="country-customs" className="text-3xl md:text-4xl font-serif font-bold text-navy mb-4">
+                    Customs in {countryName}: what to know first
+                </h2>
+                <p className="text-navy/70 max-w-3xl mb-10">
+                    Duties and taxes are separate from our fee and from shipping. Rules change, so check the official source before a large order.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    {points.map((point) => (
+                        <div key={point.title} className="bg-white p-6 rounded-2xl border border-navy/10">
+                            <h3 className="text-lg font-bold text-navy mb-2">{point.title}</h3>
+                            <p className="text-gray-600 leading-relaxed">{point.desc}</p>
+                        </div>
+                    ))}
+                </div>
+                {guide && <GuideLink guide={guide} countryName={countryName} />}
+                <p className="mt-6 text-sm text-navy/70">
+                    {sources.length > 1 ? "Sources" : "Source"} checked on <time dateTime={checked}>{formatDate(checked)}</time>:{" "}
+                    {sources.map((source, i) => (
+                        <span key={source.url}>
+                            {i > 0 && "; "}
+                            <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-saffron-dark">
+                                {source.label}
+                            </a>
+                        </span>
+                    ))}
+                    .
+                </p>
+            </div>
+        </section>
+    );
+}
+
+function GuideLink({ guide, countryName }: { guide: Guide; countryName: string }) {
+    return (
+        <Link
+            href={guide.href}
+            className="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-navy/10 bg-white p-6 hover:border-saffron transition-colors"
+        >
+            <span>
+                <span className="block text-sm text-navy/70">Customs, tax and restricted items for {countryName}</span>
+                <span className="block font-bold text-navy group-hover:text-saffron-dark">{guide.title}</span>
+            </span>
+            <ArrowRight className="w-5 h-5 shrink-0 text-saffron" aria-hidden="true" />
+        </Link>
     );
 }
 
