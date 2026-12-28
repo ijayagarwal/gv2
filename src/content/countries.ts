@@ -67,8 +67,8 @@ export const COUNTRY_CONTENT: Record<string, CountryContent> = {
                     desc: "US customs still exempts genuine gifts worth US$100 or less. Goods you bought for yourself are not gifts.",
                 },
                 {
-                    title: "The product decides the duty",
-                    desc: "Material and use both matter. Ask us for a clear product description before you order, so you can check the rate.",
+                    title: "Indian goods pay an extra 10%",
+                    desc: "This is on top of the normal duty for the product. Some brass and copper household items pay 50% instead. Check the rate before you order.",
                 },
             ],
             sources: [
@@ -77,8 +77,12 @@ export const COUNTRY_CONTENT: Record<string, CountryContent> = {
                     url: "https://www.cbp.gov/newsroom/national-media-release/cbp-modernizes-low-value-shipment-processing",
                 },
                 {
-                    label: "Federal Register: suspension of the de minimis exemption",
-                    url: "https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other",
+                    label: "Federal Register: extra 10% duty on goods from India (28 July 2026)",
+                    url: "https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm",
+                },
+                {
+                    label: "Federal Register: metal tariff lists",
+                    url: "https://public-inspection.federalregister.gov/2026-11314.pdf",
                 },
             ],
         },
@@ -134,8 +138,8 @@ export const COUNTRY_CONTENT: Record<string, CountryContent> = {
                     desc: "VAT still applies. Above £135 you pay VAT and customs duty, and the duty rate depends on the type of goods and where they were made.",
                 },
                 {
-                    title: "Postage counts too",
-                    desc: "Customs duty is worked out on the price paid plus postage, packaging and insurance, not only on the price of the goods.",
+                    title: "0% duty with proof of origin",
+                    desc: "Since July 2026, many goods made in India can enter at 0% duty. You need proof of origin, so ask us about it before the goods leave India.",
                 },
                 {
                     title: "Gifts of £39 or less: no VAT",
@@ -144,6 +148,8 @@ export const COUNTRY_CONTENT: Record<string, CountryContent> = {
             ],
             sources: [
                 { label: "GOV.UK: tax and duty on goods sent from abroad", url: "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty" },
+                { label: "GOV.UK: UK trade agreements in effect", url: "https://www.gov.uk/guidance/uk-trade-agreements-in-effect" },
+                { label: "GOV.UK: proof of origin", url: "https://www.gov.uk/guidance/import-and-export-goods-using-preference-agreements" },
             ],
         },
         faqs: [
