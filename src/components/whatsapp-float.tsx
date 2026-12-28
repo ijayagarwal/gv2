@@ -22,7 +22,7 @@ export function WhatsAppFloat() {
     }, []);
 
     return (
-        <div data-cta-location="floating_button" className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[95] flex flex-col items-end gap-3 print:hidden">
+        <div data-cta-location="floating_button" className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[95] print:hidden">
             <AnimatePresence>
                 {showTeaser && !dismissed && (
                     <motion.div
@@ -30,7 +30,7 @@ export function WhatsAppFloat() {
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 10, scale: 0.9 }}
                         transition={{ type: "spring", stiffness: 260, damping: 22 }}
-                        className="relative max-w-[15rem] rounded-2xl rounded-br-sm bg-white shadow-2xl border border-navy/10 px-4 py-3 pr-8"
+                        className="absolute bottom-full right-0 mb-3 w-max max-w-[15rem] rounded-2xl rounded-br-sm bg-white shadow-2xl border border-navy/10 px-4 py-3 pr-8"
                     >
                         <button
                             onClick={() => setDismissed(true)}

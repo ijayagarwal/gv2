@@ -84,7 +84,8 @@ export function HeroSection() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-20 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-16 sm:py-20">
                 {/* Text Content */}
                 <motion.div
-                    initial={{ opacity: 0, y: 30 }}
+                    // Not faded in: the headline must be visible before JavaScript loads.
+                    initial={false}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="w-full max-w-2xl flex flex-col items-start text-left"
