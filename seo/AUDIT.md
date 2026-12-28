@@ -135,6 +135,17 @@ Founder or team names; real orders; customer reviews with permission; shipping r
 
 CLS was measured on this computer, live site against a local build, one load each at normal speed. Load times are not reported: results varied too much. No review or rating markup is used.
 
+**Done in Phase 3**
+
+| Problem | Before | After |
+|---|---|---|
+| Country pages nearly identical (shared four-word phrases with `/usa`) | 87% to 89% | 30% to 35% |
+| Country pages linking to their customs guide | 0 | 23 (the other 12 have no guide) |
+| Priority pages with their own offers, customs summary and FAQs | 0 | 5: USA, UK, UAE, Canada, Australia |
+| Shipping posts linking to `/sourcing` and `/how-it-works` | Few | All, in the closing block |
+
+The other 30 country pages are still very similar to each other. Page ownership, weak pages and open conflicts are in [keyword-map.md](keyword-map.md).
+
 **GA4 snapshot, Ganges property, 27 December (owner screenshot):** 7 active users, 10 views, 31 events. The Sessions card lists AI Assistant 4, Direct 2, Unassigned 2, Organic Search 1, Organic Social 1; its date range is not visible. A page titled "404: This page could…" has 19 views. The numbers are too small to show trends, and local tests on this computer ran that day with the tag active.
 
 **Still open:** newsroom `noindex` (owner decision), `noindex` for the dashboard homepage (separate codebase), the claims listed in section D that have no proof yet, and the addresses behind the 404 views.
