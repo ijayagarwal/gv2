@@ -214,4 +214,4 @@ A click is not a lead. Count an enquiry as a lead only when a person has told yo
 1. Who will be the named person for articles and community answers?
 2. Which makers would agree to be photographed and named?
 3. The details of one real order, with the customer's written permission. You agreed to share one; the list is in the [case study template](case-study-template.md).
-4. Do you want the GST number and Import Export Code shown on the About page? You have both. Buyers often check them.
+4. Settled on 29 December 2026: the GST number and Import Export Code are not shown on the website. Share them only when a buyer or council asks.

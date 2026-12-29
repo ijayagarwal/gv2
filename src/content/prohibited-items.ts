@@ -157,7 +157,7 @@ export const PROHIBITED_CATEGORIES: ProhibitedCategory[] = [
             "Glue,Fevikwik,Gums",
             "Mattress, coir",
             "Air conditioners, Air purifiers, Refrigerator any bulk appliances",
-            "Bulk Furniture"
+            "Furniture"
         ]
     },
     {

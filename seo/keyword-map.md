@@ -68,7 +68,7 @@ Nothing has been removed, redirected or hidden.
 
 | Page | Says | `/prohibited-items` says |
 |---|---|---|
-| `/blog/sourcing-furniture-jodhpur` | Fixed on 29 December 2026: says Ganges does not ship furniture | "Bulk Furniture" is prohibited |
+| `/blog/sourcing-furniture-jodhpur` | Fixed on 29 December 2026: says Ganges does not ship furniture | "Furniture" is prohibited |
 | `/blog/gold-silver-jewellery-from-india-rules` | Fixed on 29 December 2026: says Ganges does not ship gold, silver or plated items | Gold, silver and plated products are prohibited |
 | Country guides (USA, UK, Canada, Australia) | Coffee, rice or lentils are allowed by customs | Ganges does not ship them |
 
