@@ -54,7 +54,7 @@ To buy Indian handicrafts and textiles for resale, **source from the craft clust
 | Kanchipuram (Tamil Nadu) | Silk sarees |
 | Channapatna (Karnataka) | Lacquered wooden toys |
 
-Ganges is based in **Jaipur and Delhi**, with Jaipur at the heart of the block-print, gemstone and furniture trade. See [Ganges sourcing](/sourcing).
+Ganges is based in **Jaipur and Delhi**, with Jaipur at the heart of the block-print trade. We do not ship furniture, or gold, silver or plated jewellery. See [Ganges sourcing](/sourcing).
 
 ## Step by step: from idea to stock on your shelves
 

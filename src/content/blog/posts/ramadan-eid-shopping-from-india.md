@@ -41,7 +41,7 @@ factCheck:
 | Chikankari kurtas | Yes | Ask for photos to check the embroidery |
 | Prayer mats, tasbih, caps | Yes | Light and compact |
 | Islamic books and Qurans | Yes | Low VAT on books in many countries |
-| Bangles and jewellery | Yes, with care | Pack securely; declare and insure valuable pieces |
+| Glass bangles and fashion jewellery | Yes, with care | Pack securely. Ganges does not ship gold, silver or plated pieces |
 | Sewaiyan (vermicelli), dry fruits | Usually | Sealed and labelled; declare as food |
 | Dried henna powder | Usually | Labelled natural henna |
 | Henna cones (wet paste) | Risky | Can spoil or leak; buy locally |
@@ -96,7 +96,7 @@ Carrier volumes to the Gulf rise sharply before Eid, so earlier is safer.
 |---|---|
 | Small | Prayer caps, tasbih, attar-free gift sets, children's Eid books |
 | Medium | Chikankari kurtas, embroidered dupattas, decorative lanterns |
-| Larger | Silk sets, jewellery (declared and insured), embroidered shawls |
+| Larger | Silk sets, embroidered shawls |
 
 Order everything together and ship one parcel, cheaper than separate gifts.
 

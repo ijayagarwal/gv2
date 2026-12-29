@@ -147,7 +147,7 @@ Rules and duties change often; re-check the country guides at least every quarte
 
 **/blog/gold-silver-jewellery-from-india-rules**
 - [ ] Indian export rules for gold/silver jewellery by post/courier for individuals
-- [ ] Whether Ganges accepts gold jewellery (coins/bullion prohibited per site)
+- [x] Ganges does not ship gold, silver or plated jewellery (owner, 29 December 2026)
 
 **/blog/holi-supplies-shipping-rules**
 - [ ] Exact Holi 2027 date
@@ -269,7 +269,7 @@ This replaces the older entries above for the USA, UK, Moradabad and Jodhpur gui
 
 **Still open**
 
-- Whether Ganges arranges furniture freight, and whether silver jewellery can be sourced and shipped
+- Settled on 29 December 2026: Ganges does not ship furniture or silver jewellery
 - US duty codes for decorative brass such as diyas and statues
 - How UK VAT is collected on forwarded parcels worth £135 or less
 - Current CITES wording for sheesham (the source is an Indian government release from November 2022)

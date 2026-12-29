@@ -51,7 +51,7 @@ Nothing has been removed, redirected or hidden.
 
 | Pages | Why they are weak | Recommendation |
 |---|---|---|
-| `/newsroom` | Mostly other publishers' news | `noindex`, keep it open to visitors |
+| `/newsroom` | Mostly other publishers' news | Done on 29 December 2026: `noindex`, still open to visitors |
 | Thailand, South Korea, Denmark, Norway, Sri Lanka, Nigeria, Brazil, Hong Kong, Philippines, Maldives, Seychelles, Mauritius | Shared template, no guide | Keep for now. After 3 months of Search Console data, `noindex` those with no impressions and no enquiries |
 | Japan, South Africa, Brazil, Nigeria, Seychelles, Mauritius | `/prohibited-items` says these need a customs broker, but the pages do not | Add a broker note once the owner confirms the list |
 | The other 18 country pages with a guide | Shared template; now link to their guide | Add own content one at a time, only where Search Console shows demand |
@@ -68,8 +68,8 @@ Nothing has been removed, redirected or hidden.
 
 | Page | Says | `/prohibited-items` says |
 |---|---|---|
-| `/blog/sourcing-furniture-jodhpur` | Ganges sources furniture and arranges freight | "Bulk Furniture" is prohibited |
-| `/blog/gold-silver-jewellery-from-india-rules` | Silver jewellery ships "fairly easily" | Gold, silver and plated products are prohibited |
+| `/blog/sourcing-furniture-jodhpur` | Fixed on 29 December 2026: says Ganges does not ship furniture | "Furniture" is prohibited |
+| `/blog/gold-silver-jewellery-from-india-rules` | Fixed on 29 December 2026: says Ganges does not ship gold, silver or plated items | Gold, silver and plated products are prohibited |
 | Country guides (USA, UK, Canada, Australia) | Coffee, rice or lentils are allowed by customs | Ganges does not ship them |
 
 The third conflict is handled: all 23 country guides now tell readers to check the Ganges list first. The first two need a decision, because sourcing by freight may follow different rules from parcels.

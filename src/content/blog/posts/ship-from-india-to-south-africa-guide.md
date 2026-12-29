@@ -92,7 +92,7 @@ See the [Ganges prohibited items list](/prohibited-items).
 - Puja items, idols and religious books
 - Kitchenware (voltage matches; check plug types)
 - Indian-language books and music
-- Jewellery: declare and insure it
+- Fashion jewellery (Ganges does not ship gold, silver or plated pieces)
 
 ## Worked example (structure only)
 

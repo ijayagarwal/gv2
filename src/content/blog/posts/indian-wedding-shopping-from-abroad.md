@@ -1,19 +1,19 @@
 ---
 title: "Indian Wedding Shopping from Abroad: A Practical Guide"
-description: "Buying wedding outfits, jewellery and return gifts from India when you live abroad: what to buy online, timelines, tailoring, shipping, customs and insurance."
+description: "Buying wedding outfits, accessories and return gifts from India when you live abroad: what to buy online, timelines, tailoring, shipping, customs and insurance."
 category: gifting-and-festivals
 tags: ["weddings", "ethnic wear", "lehenga", "jewellery"]
 keyword: "indian wedding shopping from abroad"
 secondaryKeywords: ["buy lehenga from india ship to usa", "wedding outfits from india online", "indian bridal wear international shipping", "return gifts from india"]
 published: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-29"
 faq:
   - q: "Can I buy a bridal lehenga from India online and ship it abroad?"
     a: "Yes. Many Indian designers and stores sell lehengas online but deliver only within India. Order to a forwarder's Indian address, ask for photos before shipping, and insure the parcel. Leave extra time for any stitching or alterations, and check the store's measurement process carefully."
   - q: "How far in advance should I shop for an Indian wedding from abroad?"
     a: "For the couple's outfits, start months ahead if anything is made to measure. For guest outfits and return gifts, start several weeks ahead. Allow for delivery within India, tailoring, consolidation, international transit and customs."
-  - q: "Should I insure wedding outfits and jewellery shipped from India?"
-    a: "Yes, for anything valuable or irreplaceable. With Ganges, insurance is priced at INR 120 for each INR 6,000 of insured value. Declare the true value; some categories, such as jewellery, also carry liability limits, so read the policy first."
+  - q: "Should I insure wedding outfits shipped from India?"
+    a: "Yes, for anything valuable or irreplaceable. With Ganges, insurance is priced at INR 120 for each INR 6,000 of insured value. Declare the true value, and read the policy first because some goods have liability limits. Ganges does not ship gold, silver or plated jewellery."
   - q: "Is it cheaper to buy wedding outfits in India than abroad?"
     a: "Usually, yes: Indian prices and range are hard to match abroad. But add shipping, any import duty and tax in your country, and possible tailoring costs. Buying the whole family's outfits together and shipping them in one consolidated parcel keeps the extra cost per outfit low."
 sources:
@@ -30,7 +30,7 @@ Shopping for an Indian wedding from abroad works best in **two waves**: **made-t
 |---|---|---|
 | Bridal and groom outfits | Range, craftsmanship, price | Made-to-measure lead times |
 | Guest outfits (sarees, lehengas, sherwanis, kurtas) | Huge choice in every budget | Sizing varies by brand |
-| Jewellery (kundan, polki, imitation) | Styles unavailable abroad | Declare value; insure; liability limits |
+| Fashion jewellery | Styles unavailable abroad | Ganges does not ship gold, silver or plated pieces |
 | Footwear (juttis, mojaris, heels) | Designed to match outfits | Indian sizes differ |
 | Return gifts and favours | Price and variety | Volume adds weight |
 | Puja and ceremony items | Authentic and inexpensive | Check food and flammable items |
@@ -52,7 +52,7 @@ Shopping for an Indian wedding from abroad works best in **two waves**: **made-t
 **4–6 weeks before**
 
 - Check that all orders have arrived at the warehouse.
-- Ask for **photos** of each outfit and piece of jewellery.
+- Ask for **photos** of each outfit and accessory.
 - Request **consolidation and repacking**, insure the shipment, and ship.
 
 **2–4 weeks before**
@@ -73,16 +73,16 @@ Ganges stores parcels **free for 20 days** after arrival, which suits the "colle
 
 - **Heavy lehengas** can weigh several kilos; that's real weight, not volumetric.
 - **Fold, don't box**, where the garment allows; designer boxes add volumetric weight. See [volumetric weight explained](/blog/volumetric-weight-explained).
-- **Keep jewellery in its boxes** but pack them tightly inside the outer carton.
+- **Keep fashion jewellery in its boxes** but pack them tightly inside the outer carton.
 - **Insure.** With Ganges, insurance is INR 120 per INR 6,000 of insured value. Some categories, including jewellery, have liability limits regardless of insurance; read the [refund and claims policy](/refund) first.
 
 ## Customs on wedding purchases
 
-Wedding outfits and jewellery are **purchases**, not gifts, for customs purposes, even if they'll be gifted later. Expect duty and tax above your country's threshold, and declare real values. Some countries have special rules for jewellery and precious metals. Check our [customs guide by country](/blog/customs-duties-indian-goods-by-country).
+Wedding outfits and accessories are **purchases**, not gifts, for customs purposes, even if they'll be gifted later. Expect duty and tax above your country's threshold, and declare real values. Some countries have special rules for jewellery and precious metals. Check our [customs guide by country](/blog/customs-duties-indian-goods-by-country).
 
 ## Return gifts that ship well
 
-- Small brass or silver-plated items, well wrapped
+- Small brass items without silver plating, well wrapped
 - Potli bags and clutches
 - Decorative boxes and coasters
 - Packaged dry fruits in sealed boxes (check food rules for your country)
@@ -96,7 +96,7 @@ Avoid bulky, fragile or perishable favours; they're expensive to ship and risky 
 | Adult (women) | Mehendi, sangeet, wedding, reception | 2–4 outfits: lehenga or anarkali, saree, a lighter kurta set | Designer sites, [Myntra](/shop-india/myntra), boutiques |
 | Adult (men) | Sangeet, wedding, reception | Sherwani or bandhgala, 1–2 kurta sets, juttis | [AJIO](/shop-india/ajio), brand websites |
 | Children | All events | Festive kurta sets, lehenga-cholis | Kidswear brands, [Amazon India](/shop-india/amazon-india) |
-| Everyone | All events | Jewellery, footwear, clutches, safas or dupattas | Specialist stores, marketplaces |
+| Everyone | All events | Footwear, clutches, safas or dupattas | Specialist stores, marketplaces |
 
 Shopping as a family and consolidating everything into one parcel is far cheaper than each person shipping separately.
 
@@ -118,19 +118,19 @@ Many smaller designers sell through their own websites or Instagram and deliver 
 4. **If damage happened in transit**, file a claim within the carrier's time limit with photos and receipts. Ganges' [claims process](/refund) requires a claim form and supporting documents.
 5. **Use a local tailor** for fit issues; it's almost always faster than returning a garment to India.
 
-## Jewellery: extra care
+## Jewellery: check before you buy
 
-- **Declare it accurately**, including the material (gold, silver, imitation, kundan).
-- **Insure it**, and read the liability limits first.
-- **Keep certificates** for hallmarked gold or certified stones; customs may ask.
-- **Check your country's rules** on precious metals and stones, which can carry different duty from other goods.
+Ganges **does not ship gold, silver, or gold- and silver-plated items**. Many kundan and polki sets are plated or contain gold or silver, so ask the seller what the piece is made of before you order.
+
+- **Fashion jewellery without plating:** send us a photo and the material first.
+- **Gold, silver and plated pieces:** buy from a jeweller who ships abroad under their own arrangements, carry them yourself, or buy at home. See [buying gold and silver jewellery from India](/blog/gold-silver-jewellery-from-india-rules).
 
 ## Wedding shopping checklist
 
 - [ ] Made-to-measure outfits ordered 3–6 months ahead
 - [ ] Measurements taken by someone else and double-checked
 - [ ] All orders addressed to your Indian address with locker number
-- [ ] Photos requested for every outfit and jewellery piece
+- [ ] Photos requested for every outfit and accessory
 - [ ] Shipment consolidated, repacked and insured
 - [ ] Values declared accurately for customs
 - [ ] 2–4 weeks' buffer before the wedding

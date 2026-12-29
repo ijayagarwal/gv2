@@ -6,7 +6,7 @@ tags: ["furniture", "Jodhpur", "wood", "sourcing", "sea freight"]
 keyword: "furniture sourcing india"
 secondaryKeywords: ["jodhpur furniture exporter", "sheesham furniture wholesale", "mango wood furniture manufacturer india", "indian furniture import"]
 published: "2026-12-18"
-updated: "2026-12-28"
+updated: "2026-12-29"
 faq:
   - q: "Why is Jodhpur known for furniture?"
     a: "Jodhpur in Rajasthan is one of India's largest furniture export hubs, with many workshops making solid-wood, reclaimed-wood and wrought-iron furniture in traditional and modern designs, plus a mature export ecosystem."
@@ -33,11 +33,12 @@ sources:
     url: "https://www.ippc.int/en/publications/640/"
 factCheck:
   - "Current CITES annotation for Dalbergia sissoo: cites.org refuses automated access; PIB source is from November 2022"
-  - "Owner to confirm: does Ganges arrange furniture freight? The prohibited list bans Bulk Furniture"
   - "Upholstered furniture: US rate due to rise from 25% to 30% on 1 January 2027; recheck after that date"
 ---
 
 **Jodhpur** makes solid **sheesham, mango and acacia** furniture, **reclaimed-wood** pieces and **iron** furniture. To buy well, choose the wood first, because it affects export permits. Then ask for **kiln-dried timber**, approve a **sample**, check the **moisture** before packing, and ship by **sea**. Large pieces are too heavy for parcel services, so importing one table rarely makes sense.
+
+**Ganges does not ship furniture.** This guide is here to help you buy directly from a workshop.
 
 ## Common materials
 
@@ -116,9 +117,16 @@ See [MOQs and negotiation](/blog/moq-negotiation-india-suppliers).
 
 Small wooden items, samples and decor are easier to ship.
 
-## Sourcing furniture through Ganges
+## Can Ganges help with furniture?
 
-Our parcel service does **not** carry bulk furniture; see the [prohibited items list](/prohibited-items). For a furniture order, [send us the details first](/sourcing) with photos, sizes, quantity and your nearest port. We will tell you whether we can help before you pay anything. The sourcing fee is 15% of the product cost on a first order and 10% after that. New to this? Read the [complete sourcing agent guide](/blog/sourcing-agent-india-guide).
+No. We do not ship furniture, so we do not take furniture orders. For furniture you need two others:
+
+1. **A workshop that already exports.** Ask for recent export papers and a customer in your country you can contact.
+2. **A sea freight forwarder** who quotes the full cost to your door, including port fees and customs clearance.
+
+Before you pay a workshop, [check the supplier](/blog/find-reliable-manufacturer-india) and agree on a [safe way to pay](/blog/safe-payment-indian-suppliers).
+
+We can help with other goods from Rajasthan, such as [block-printed textiles](/blog/sourcing-block-print-textiles-jaipur) and small wooden decor. See [what we source](/sourcing).
 
 ## Questions to ask a Jodhpur workshop
 

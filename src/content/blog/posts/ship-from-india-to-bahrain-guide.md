@@ -95,7 +95,7 @@ Bahraini addresses use **block, road and building numbers**. Include:
 - Books and school supplies
 - Home textiles and kitchenware (230 V; Type G plugs)
 - Indian snacks and spices (see [food rules](/blog/ship-spices-food-from-india-rules))
-- Jewellery: declare and insure it
+- Fashion jewellery (Ganges does not ship gold, silver or plated pieces)
 
 ## Worked example with numbers
 
@@ -104,7 +104,7 @@ Illustrative figures only (duty at a commonly applied 5%).
 | Parcel | Value | Duty | VAT (10%) |
 |---|---|---|---|
 | Kurtas and books | BHD 60 | Below threshold | Below threshold |
-| Festive outfits and jewellery | BHD 180 | ≈ BHD 9.00 | ≈ BHD 18.90 (on value + duty) |
+| Festive outfits | BHD 180 | ≈ BHD 9.00 | ≈ BHD 18.90 (on value + duty) |
 
 ## Why parcels from India get held in Bahrain
 

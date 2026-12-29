@@ -92,7 +92,7 @@ When Ganges repacks your consolidated shipment, ask for fragile items to be wrap
 | Recipient | Gift ideas that ship well |
 |---|---|
 | Parents abroad | Silk stole or shawl, brass diya set (empty), framed family photo, Indian-language books |
-| Siblings and cousins | Kurta set, jewellery (declared and insured), personalised stationery |
+| Siblings and cousins | Kurta set, embroidered pouch or clutch, personalised stationery |
 | Children | Festive outfits, Indian comics and storybooks, board games with Indian themes |
 | Friends and colleagues | Dry fruit boxes (sealed), tea sampler, block-printed cushion covers |
 | Your own home abroad | Torans, rangoli stencils, puja thali, decorative lanterns |
@@ -110,7 +110,7 @@ If family members live in different countries, each parcel will need its own shi
 
 The cost of festive gifting is often more about **shipping and duty** than the gifts themselves. Keep it in check by:
 
-- **Choosing light, compact gifts**: textiles, jewellery and books over hampers and boxed sets
+- **Choosing light, compact gifts**: textiles and books over hampers and boxed sets
 - **Removing decorative packaging** that adds volume; wrap at the destination if possible
 - **Consolidating** all gifts for one address into one parcel
 - **Checking duty thresholds** so you're not surprised: see the [customs guide](/blog/customs-duties-indian-goods-by-country)

@@ -154,7 +154,7 @@ India is strong in **textiles and apparel**, **home textiles**, **handicrafts an
 | Your country refuses the goods | Check labelling, wood, food and safety rules first |
 | The order arrives late | Avoid deadlines close to Diwali, when many workshops close |
 
-Being able to source a product does not mean every carrier can ship it. Check the [Ganges prohibited items list](/prohibited-items) before you order, especially for precious metals, food, cosmetics and large furniture.
+Being able to source a product does not mean every carrier can ship it. Check the [Ganges prohibited items list](/prohibited-items) before you order, especially for food and cosmetics. Ganges does not ship furniture, or gold, silver or plated items.
 
 ## How to write a sourcing brief that gets good quotes
 

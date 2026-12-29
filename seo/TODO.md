@@ -16,7 +16,7 @@ These unlock new pages, FAQ answers and AI-assistant answers. Each has a ready-t
 - [ ] **Personal Shopper fee** (service confirmed; price not published).
 - [ ] **Sourcing service fee** (commission %, flat fee, or quote-based).
 - [ ] **Shipping rate card** or calculator figures for 1–10 kg to the top 5 countries.
-- [ ] **"50+ countries"** claim vs the 35 country pages: which is right?
+- [x] (confirmed by the owner, 29 December 2026) **"50+ countries"** claim vs the 35 country pages: which is right?
 - [ ] **"Most affordable rates" / "cheapest"** claim on How It Works: keep only if you can substantiate it; otherwise soften.
 - [ ] **Parcels delivered:** current figure (site shows 197) and the date it was counted. `src/lib/site-config.ts:52`
 - [ ] **Founding month** (site says "late 2025"). `src/lib/site-config.ts:45`
@@ -34,7 +34,7 @@ These unlock new pages, FAQ answers and AI-assistant answers. Each has a ready-t
 
 ## 3. Technical items in this repo
 
-- [ ] **Newsroom:** pulls third-party news client-side, so it has little original content. Recommendation: `noindex` until it carries Ganges' own updates. `src/app/newsroom/page.tsx:11`
+- [x] **Newsroom (done 29 December 2026):** pulls third-party news client-side, so it has little original content. Recommendation: `noindex` until it carries Ganges' own updates. `src/app/newsroom/page.tsx:11`
 - [ ] **Unused assets:** `public/frames/` (≈7.8 MB) and an unused flags image; delete if nothing else uses them.
 - [ ] **4 more store pages** (FirstCry, Pepperfry, JioMart, Purplle): scheduled in the content calendar.
 
@@ -146,7 +146,7 @@ From [FACT-CHECK.md](FACT-CHECK.md): mostly 2026 customs details that changed re
 
 **/blog/gold-silver-jewellery-from-india-rules**
 - [ ] Indian export rules for gold/silver jewellery by post/courier for individuals
-- [ ] Whether Ganges accepts gold jewellery (coins/bullion prohibited per site)
+- [x] Ganges does not ship gold, silver or plated jewellery (owner, 29 December 2026)
 
 **/blog/holi-supplies-shipping-rules**
 - [ ] Exact Holi 2027 date

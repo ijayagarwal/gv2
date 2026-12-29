@@ -80,7 +80,7 @@ These are **chapters**, not final codes. The full code depends on material, cons
 | Clothes | Women's woven cotton kurta (2) |
 | Gift | Brass diya, decorative, 15 cm (4) |
 | Food | Ground turmeric powder, sealed pack, 200 g (2) |
-| Jewellery | Silver-plated brass earrings, imitation (3 pairs) |
+| Jewellery | Glass bead earrings, imitation (3 pairs) |
 | Decoration | Hand-knotted wool rug, 120 × 180 cm |
 
 Good descriptions state **what it is, what it's made of, what it's for, and how many**. See [how to fill in a customs declaration](/blog/customs-declaration-cn22-cn23-guide).

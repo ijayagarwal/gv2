@@ -1,5 +1,7 @@
 # GEO prompt test: is Ganges mentioned by AI assistants?
 
+**Since 28 December 2026 the monthly test is the shorter list in [ai-visibility.md](ai-visibility.md). This list is optional.**
+
 Run these 40 prompts **every week** (at minimum the 10 marked ★ if time is short; the full set monthly) in **ChatGPT, Claude, Perplexity and Gemini**, plus Google AI Overviews where a prompt triggers one. Use a logged-out or fresh session with no custom instructions, and don't mention Ganges in earlier messages: we want what a normal buyer sees.
 
 For each answer, record: was Ganges **mentioned**, was a ganges.world URL **cited**, was Ganges **recommended** (named as a good option, not just listed), which URL, and which **competitors** appeared. Copy citations into the `ai_cited_*` columns of [tracker.csv](tracker.csv).
@@ -80,4 +82,4 @@ Add one row per prompt per engine per test date. Keep the sheet in Google Sheets
 - **Mentioned but not cited:** the assistant knows the brand from other sources. Strengthen the page that should be cited (answer-first paragraph, FAQ) and make sure it's indexed.
 - **Competitor cited for a topic we cover:** compare their page with ours. Is their answer more direct, more specific or more recent?
 - **Wrong facts about Ganges:** find where they come from (old pages, directories, reviews) and correct them at the source. Keep `/llms.txt` and the About page facts current.
-- **Nothing for brand prompts (37–40):** focus on the off-site work in [GEO-PLAYBOOK.md](GEO-PLAYBOOK.md), such as Google Business Profile, reviews and press. Assistants trust brands that others talk about.
+- **Nothing for brand prompts (37–40):** focus on the off-site work in [GEO-PLAYBOOK.md](GEO-PLAYBOOK.md), such as reviews, listings and press. Assistants trust brands that others talk about.

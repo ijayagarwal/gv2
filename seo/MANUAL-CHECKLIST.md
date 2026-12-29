@@ -42,9 +42,7 @@ Things code can't do. Work top to bottom: sections A–C in launch week, the res
 
 Use the exact name, address, phone and description block from [GEO-PLAYBOOK.md](GEO-PLAYBOOK.md) §2 everywhere.
 
-- [ ] **Google Business Profile** (category: shipping service; add real warehouse and packing photos)
-- [ ] **Bing Places** (import from Google)
-- [ ] **Apple Business Connect**
+- No Google Business Profile, Bing Places or Apple Business Connect: buyers do not visit the offices ([offsite-plan.md](offsite-plan.md), section 4)
 - [ ] **LinkedIn company page** (full About, website, Jaipur HQ, founded 2025)
 - [ ] **Crunchbase**
 - [ ] **IndiaMART** seller profile (for sourcing/B2B enquiries)
@@ -53,9 +51,9 @@ Use the exact name, address, phone and description block from [GEO-PLAYBOOK.md](
 
 ## F. Reviews (ongoing, start week 2)
 
-- [ ] After each delivered parcel, send customers a **direct link** to leave a Google (or Trustpilot) review.
+- [ ] After each delivery, send **every** customer the same neutral Trustpilot invitation ([offsite-plan.md](offsite-plan.md), section 6).
 - [ ] **Reply to every review**, good or bad, within a few days.
-- [ ] Never pay for reviews, offer discounts in exchange for positive ones, or write them yourself.
+- [ ] Never pay for reviews, offer anything in exchange for one, or write them yourself.
 - [ ] Once there are real, visible reviews on the site, ask the developer about adding review markup (only then).
 
 ## G. Backlinks and digital PR (weeks 2–12)
@@ -76,8 +74,8 @@ Use the exact name, address, phone and description block from [GEO-PLAYBOOK.md](
 
 ## I. Weekly and monthly routine
 
-- [ ] **Weekly:** `npm run seo:report` → act on the top 3 quick wins; run the ★ prompts in [GEO-PROMPTS.md](GEO-PROMPTS.md); publish the week's posts; `npm run seo:indexnow -- --since <date>`.
-- [ ] **Monthly:** `npm run seo:report -- --inspect`; the full 40-prompt test; re-verify the competitor table; review GA4 key events by page.
+- [ ] **Weekly:** `npm run seo:report` → act on the top 3 quick wins; publish the week's posts; `npm run seo:indexnow -- --since <date>`.
+- [ ] **Monthly:** `npm run seo:report -- --inspect`; the 25 questions in [ai-visibility.md](ai-visibility.md); re-verify the competitor table; review GA4 key events by page.
 - [ ] **Quarterly:** re-check customs rules in all country guides ([FACT-CHECK.md](FACT-CHECK.md)).
 
 ## J. Other codebases

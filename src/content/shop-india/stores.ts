@@ -153,7 +153,7 @@ export const SHOP_INDIA_STORES: ShopIndiaStore[] = [
         what: "India's leading online fashion store: Indian and international clothing, ethnic wear, footwear, accessories and beauty.",
         answer:
             "Save your free Ganges Indian address (with locker number) in your Myntra account and order as normal. Myntra delivers to the Ganges warehouse; Ganges photographs items on request, stores them free while you shop, then ships everything to you in one consolidated parcel.",
-        bestFor: ["Kurtas, sarees, lehengas and other ethnic wear", "Indian designer and high-street labels", "Festive and wedding outfits", "Footwear and jewellery"],
+        bestFor: ["Kurtas, sarees, lehengas and other ethnic wear", "Indian designer and high-street labels", "Festive and wedding outfits", "Footwear and accessories"],
         tips: [
             ADDRESS_TIP,
             {
