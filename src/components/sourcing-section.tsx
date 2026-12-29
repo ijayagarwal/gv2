@@ -116,8 +116,8 @@ export function SourcingSection() {
                                 Tell us what you need. We will source it from India.
                             </h3>
                             <p className="text-white/70 text-sm sm:text-base leading-relaxed">
-                                Textiles, jewellery, handicrafts, furniture, spices, machinery parts,
-                                packaging, private-label goods — if it is made in India, we can find it,
+                                Textiles, handicrafts, home décor, spices, machinery parts,
+                                packaging, private-label goods — tell us what you need, and we find it,
                                 get it crafted to your spec, inspect it and ship it to your door.
                             </p>
                             <p className="mt-4 text-white/80 text-sm sm:text-base leading-relaxed">

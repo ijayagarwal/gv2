@@ -6,37 +6,36 @@ tags: ["jewellery", "gold", "silver", "customs"]
 keyword: "can i ship gold jewellery from india"
 secondaryKeywords: ["buy gold jewellery india ship abroad", "bis hallmark huid", "silver jewellery from india", "import duty on jewellery from india"]
 published: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-29"
 faq:
   - q: "How do I know Indian gold jewellery is genuine?"
     a: "In India, gold jewellery sold by jewellers must carry a BIS hallmark, which includes the purity grade (such as 22K916 or 18K750) and a six-digit HUID (Hallmark Unique Identification) code. You can check a HUID with the BIS Care app. Always keep the invoice."
   - q: "Can gold jewellery be shipped from India by courier?"
-    a: "It's restricted. Many carriers won't accept gold, precious stones or high-value jewellery on standard services, and India's export rules for precious metals are tighter than for ordinary goods. Gold coins and bullion are on the Ganges prohibited list. Ask before buying gold to ship."
+    a: "It's restricted. Many carriers won't accept gold, precious stones or high-value jewellery on standard services, and India's export rules for precious metals are tighter than for ordinary goods. Ganges does not ship gold in any form, including plated pieces."
   - q: "Do I pay import duty on jewellery from India?"
     a: "Usually yes, above your country's threshold, plus VAT or GST. Precious-metal jewellery often has its own duty rates, and some countries require hallmarking or assay for resale. Declare the full value and keep the invoice."
   - q: "Is it cheaper to buy gold jewellery in India?"
     a: "Sometimes, for design choice and making charges, but gold prices are international, and Indian prices include GST. Add shipping restrictions, insurance, and your country's duty and VAT before comparing."
   - q: "Can I ship silver jewellery from India?"
-    a: "Silver jewellery is generally easier to ship than gold. Declare it with purity and value, pack it in individual pouches, and insure valuable pieces."
+    a: "Not with Ganges: we do not ship silver or silver-plated items. Some jewellers send silver abroad themselves. Ask how it travels, who insures it, and who pays the duty before you buy."
 sources:
   - label: "Bureau of Indian Standards: hallmarking"
     url: "https://www.bis.gov.in/hallmarking-overview/"
 factCheck:
   - "Indian export rules for gold/silver jewellery by post/courier for individuals"
-  - "Whether Ganges accepts gold jewellery (coins/bullion prohibited per site)"
 ---
 
-You can buy **silver and fashion jewellery** from India and ship it abroad fairly easily. **Gold jewellery** is harder: many carriers restrict it, India's export rules for precious metals are tighter, and **gold coins and bullion are prohibited** for Ganges shipments. If you do buy gold, check the **BIS hallmark and HUID**, keep the invoice, **ask before shipping**, **declare the full value** and **insure** it.
+**Ganges does not ship gold, silver, or gold- and silver-plated jewellery.** Many carriers restrict precious metals, and India's export rules for them are tighter than for ordinary goods. If you buy gold or silver in India, use a jeweller who ships abroad under their own arrangements, or carry it yourself. Check the **BIS hallmark and HUID**, keep the invoice, and **declare the full value**. We can ship **fashion jewellery** that has no gold, silver or plating.
 
 ## Types of Indian jewellery, and how easy they are to ship
 
-| Type | What it is | Shipping |
+| Type | What it is | Can Ganges ship it? |
 |---|---|---|
-| **Fashion / imitation** | Brass, copper or alloy, often plated; kundan-style, oxidised | Easy (declare as imitation) |
-| **Silver (925 / sterling)** | Hallmarked silver jewellery | Usually fine; declare and insure |
-| **Gold (22K / 18K)** | BIS-hallmarked gold jewellery | Restricted by many carriers; ask first |
-| **Kundan, polki, jadau** | Traditional set jewellery, sometimes with gold and uncut diamonds | High value; specialist handling |
-| **Gold coins, bars** | Investment gold | **Prohibited** on Ganges shipments |
+| **Fashion / imitation** | Brass, copper, alloy, glass or beads | Yes, if there is no gold or silver plating. Send us a photo first |
+| **Silver (925 / sterling)** | Hallmarked silver jewellery | **No** |
+| **Gold (22K / 18K)** | BIS-hallmarked gold jewellery | **No** |
+| **Kundan, polki, jadau** | Traditional set jewellery, sometimes with gold and uncut diamonds | **No**, if it contains or is plated with gold or silver |
+| **Gold coins, bars** | Investment gold | **No** |
 
 ## Checking authenticity: BIS hallmarks and HUID
 
@@ -53,9 +52,9 @@ You can verify a HUID with the **BIS Care** app. For silver, look for purity mar
 - **Carrier rules:** many express and postal services exclude or limit gold, precious stones and high-value jewellery.
 - **Indian export rules:** exporting precious metals and jewellery has specific requirements, stricter than for ordinary goods.
 - **Insurance limits:** standard carrier liability is low; jewellery often has **liability limits regardless of declared value** (Ganges' [refund policy](/refund) lists jewellery among such categories).
-- **Prohibited items:** gold coins, bullion and currency are on the [Ganges prohibited list](/prohibited-items).
+- **Prohibited items:** gold, silver and plated products are on the [Ganges prohibited list](/prohibited-items), along with coins and bullion.
 
-**Before buying gold to ship, ask Ganges on WhatsApp** whether and how that item can be shipped.
+**If a jeweller offers to ship it for you**, ask which carrier they use, who insures the parcel, what happens if it is lost, and who pays the duty. Get the answers in writing.
 
 ## Duty and tax at your end
 
@@ -72,14 +71,14 @@ Some countries also have **hallmarking or assay rules for selling** precious-met
 
 Wedding jewellery is often the most valuable part of a shopping trip. Plan it carefully:
 
-1. **Decide what really needs to come from India.** Imitation and silver pieces ship easily; gold may be easier to carry in person or buy locally.
+1. **Decide what really needs to come from India.** Gold and silver may be easier to carry in person or buy locally.
 2. **Get invoices and hallmark details** for everything.
-3. **Insure fully**, and read the liability limits.
+3. **Confirm the insurance** with whoever ships it, and read the liability limits.
 4. **Declare accurately**, including the metal and purity.
 
 See [Indian wedding shopping from abroad](/blog/indian-wedding-shopping-from-abroad).
 
-## Packing jewellery
+## Packing fashion jewellery
 
 - Keep pieces in **individual boxes or pouches** to prevent tangling and scratches.
 - Pack boxes **tightly inside** the outer carton.
@@ -113,6 +112,6 @@ Keep every document. You'll need them for customs, insurance and any future resa
 - [ ] Type identified (imitation, silver, gold)
 - [ ] BIS hallmark and HUID checked for gold
 - [ ] Invoice with weight and purity kept
-- [ ] Shipping confirmed with Ganges before buying gold
+- [ ] Gold, silver or plated: shipping arranged with the jeweller, not Ganges
 - [ ] Full value declared and insured
 - [ ] Destination duty and VAT budgeted

@@ -360,7 +360,7 @@ export const COUNTRY_CONTENT: Record<string, CountryContent> = {
             {
                 id: "australia-wood",
                 question: "Can you ship wooden handicrafts from India to Australia?",
-                answer: "Often yes, but ask before you order. Australia can inspect wooden and other plant-based goods, and may treat or refuse them. Send us a photo and the material, and check the import conditions first. We do not ship bulk furniture, plants, seeds or sandalwood.",
+                answer: "Often yes, but ask before you order. Australia can inspect wooden and other plant-based goods, and may treat or refuse them. Send us a photo and the material, and check the import conditions first. We do not ship furniture, plants, seeds or sandalwood.",
                 link: guide("australia", "Read the Australia biosecurity guide"),
             },
             {

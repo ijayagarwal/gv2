@@ -85,7 +85,7 @@ See the full [Ganges prohibited items list](/prohibited-items).
 - Wedding and festive outfits ([Indian ethnic wear guide](/blog/indian-ethnic-wear-abroad))
 - Kitchenware: steel, brass and copper (voltage matches; plugs don't)
 - Books and stationery
-- Jewellery (declare the value; insure it)
+- Fashion jewellery (Ganges does not ship gold, silver or plated pieces)
 - Home décor and textiles
 
 ## Tips for Australian shoppers
@@ -115,7 +115,7 @@ Australia's GST is **10%**.
 |---|---|---|
 | Clothes worth A$300 from a small Indian seller | No duty or GST collected | The A$1,000 low-value threshold applies |
 | Clothes worth A$300 from a GST-registered marketplace | GST charged at checkout | The seller collects it, not customs |
-| Furniture and textiles worth A$1,500 | Duty (if applicable) + 10% GST + import processing charge | You must clear the goods as the importer |
+| Textiles worth A$1,500 | Duty (if applicable) + 10% GST + import processing charge | You must clear the goods as the importer |
 | Spices worth A$50 | Biosecurity rules apply even though no tax is due | Declare them and check BICON |
 
 The key point for Australia: **tax is rarely the problem for small parcels; biosecurity is**.

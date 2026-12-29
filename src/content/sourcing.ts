@@ -87,8 +87,8 @@ export const SOURCING_SERVICES: TitledItem[] = [
 
 export const SOURCING_CATEGORIES: TitledItem[] = [
     { title: "Textiles & Apparel", desc: "Cotton, silk, khadi, block prints, ethnic wear, uniforms, private-label clothing." },
-    { title: "Jewellery & Accessories", desc: "Silver, kundan, imitation, beadwork and made-to-order bridal sets." },
-    { title: "Home, Decor & Furniture", desc: "Carpets, brassware, marble inlay, solid-wood and wrought-iron furniture." },
+    { title: "Fashion Jewellery & Accessories", desc: "Imitation and beadwork pieces. We do not ship gold, silver or plated items." },
+    { title: "Home & Decor", desc: "Carpets, brassware, marble inlay and small wooden decor. We do not ship furniture." },
     { title: "Spices, Food & Ayurveda", desc: "Spices, teas, herbal and ayurvedic products from certified suppliers." },
     { title: "Industrial & Auto Parts", desc: "Machinery spares, hardware, fittings and OEM components on drawing." },
     { title: "Bulk & Private Label", desc: "Wholesale consignments, custom packaging and your brand on the product." },

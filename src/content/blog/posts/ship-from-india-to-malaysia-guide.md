@@ -86,7 +86,7 @@ Deepavali (October/November) and Thaipusam (January/February) are peak shopping 
 - Puja items, brass lamps and kolam stencils
 - Tamil, Telugu and Malayalam books
 - Kitchenware (non-electric, or with adapters)
-- Jewellery: declare and insure it
+- Fashion jewellery (Ganges does not ship gold, silver or plated pieces)
 
 ## Worked example (structure only)
 

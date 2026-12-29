@@ -81,7 +81,7 @@ See the [Ganges prohibited items list](/prohibited-items).
 - Indian textiles: block-printed fabrics, cushion covers, bedspreads
 - Kitchenware and spice boxes
 - Books and religious items
-- Handicrafts and jewellery (declare and insure)
+- Handicrafts and home décor
 
 ## Tips for shoppers in Italy
 
@@ -133,7 +133,7 @@ Clear paperwork and prompt payment are the two biggest factors in how fast an It
 
 ## Choosing a service for Italy
 
-Express couriers generally clear customs faster and collect IVA through an online payment link. Postal parcels may need payment at delivery or collection from a post office. For valuable items like silk sarees or jewellery, choose express with tracking and insurance.
+Express couriers generally clear customs faster and collect IVA through an online payment link. Postal parcels may need payment at delivery or collection from a post office. For valuable items like silk sarees, choose express with tracking and insurance.
 
 ## Checklist: shipping from India to Italy
 

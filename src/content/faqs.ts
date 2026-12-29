@@ -193,7 +193,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
             {
                 id: "what-can-be-sourced",
                 question: "What products can Ganges source from India?",
-                answer: "Ganges sources textiles and apparel, jewellery and accessories, home décor and furniture, spices, food and ayurvedic products, industrial and auto parts, and bulk or private-label goods. If a product is made in India and isn't on that list, ask anyway — the answer is usually yes.",
+                answer: "Ganges sources textiles and apparel, fashion jewellery and accessories, home décor, spices, food and ayurvedic products, industrial and auto parts, and bulk or private-label goods. Ganges does not ship furniture, or gold, silver or plated items. If your product isn't on that list, ask us on WhatsApp.",
                 link: { href: "/sourcing", label: "Sourcing categories" },
             },
             {

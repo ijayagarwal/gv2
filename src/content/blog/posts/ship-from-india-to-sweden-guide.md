@@ -47,7 +47,7 @@ Sweden has the EU's highest standard VAT rate at **25%**. VAT is calculated on t
 | 3 kurtas, €75 | €3 (one category) | 25% |
 | Books, €40 | €3 (one category) | Reduced rate |
 | Packaged spices and tea, €30 | €3 (one category) | Reduced food rate |
-| Wool shawls + jewellery, €200 | Normal EU duty on each | 25% on value plus shipping and duty |
+| Wool shawls + cotton bedding, €200 | Normal EU duty on each | 25% on value plus shipping and duty |
 
 ### Handling fees
 

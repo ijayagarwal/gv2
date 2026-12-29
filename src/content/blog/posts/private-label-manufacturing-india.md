@@ -41,7 +41,7 @@ factCheck: []
 - **Bags and leather goods:** totes, wallets, belts
 - **Personal care:** handmade soaps, hair oils, herbal skincare (check cosmetics rules)
 - **Food:** spices, blends and teas (food labelling and import rules apply)
-- **Jewellery and accessories**
+- **Fashion jewellery and accessories** (Ganges does not ship gold, silver or plated items)
 - **Home décor:** brass, wood, ceramics, candles
 
 ## Step by step

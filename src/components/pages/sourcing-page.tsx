@@ -27,7 +27,7 @@ import {
     ReceiptText,
     Shirt,
     ShieldCheck,
-    Sofa,
+    Lamp,
     Truck,
     Wrench,
 } from "lucide-react";
@@ -65,7 +65,7 @@ const SERVICES = SOURCING_SERVICES.map((item, i) => ({
 
 const CATEGORIES = SOURCING_CATEGORIES.map((cat, i) => ({
     ...cat,
-    icon: [Shirt, Gem, Sofa, Leaf, Wrench, Boxes][i],
+    icon: [Shirt, Gem, Lamp, Leaf, Wrench, Boxes][i],
 }));
 
 const ASSURANCES = SOURCING_ASSURANCES.map((item, i) => ({
