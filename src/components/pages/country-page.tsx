@@ -23,7 +23,8 @@ import { formatDate } from "@/components/blog/blog-ui";
 import { LogoMarquee } from "@/components/logo-marquee";
 import { SourcingBanner } from "@/components/sourcing-banner";
 import { WhatsAppButton } from "@/components/whatsapp-button";
-import { DASHBOARD_URL, DELIVERY_TIME, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { DASHBOARD_MAINTENANCE, DASHBOARD_URL, DELIVERY_TIME, WHATSAPP_MESSAGES } from "@/lib/site-config";
+import { cn } from "@/lib/utils";
 
 interface Guide {
     href: string;
@@ -96,10 +97,19 @@ export function CountryPage({
                     )}
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
-                        <a href={DASHBOARD_URL} className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-navy font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                        {/* Same rule as the homepage: WhatsApp comes first while the dashboard is down. */}
+                        <a
+                            href={DASHBOARD_URL}
+                            className={cn(
+                                "inline-flex items-center justify-center gap-2 py-4 px-8 rounded-full transition-all duration-300",
+                                DASHBOARD_MAINTENANCE
+                                    ? "order-2 bg-white/10 hover:bg-white/20 text-white font-medium border border-white/20 backdrop-blur-md"
+                                    : "bg-saffron hover:bg-saffron-light text-navy font-bold shadow-lg hover:shadow-xl hover:scale-105",
+                            )}
+                        >
                             Get Your Free Indian Address <ArrowRight className="w-5 h-5" aria-hidden="true" />
                         </a>
-                        <WhatsAppButton message={WHATSAPP_MESSAGES.country(place)} size="lg">
+                        <WhatsAppButton message={WHATSAPP_MESSAGES.country(place)} size="lg" className={DASHBOARD_MAINTENANCE ? "order-1" : undefined}>
                             Chat on WhatsApp
                         </WhatsAppButton>
                     </div>

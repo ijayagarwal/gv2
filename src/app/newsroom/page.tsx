@@ -8,13 +8,13 @@ const TITLE = "Ganges Newsroom: India Trade, Export & Shipping Updates";
 const DESCRIPTION =
     "News and insights on India's cross-border trade, export policy, logistics and shipping, gathered for international shoppers and businesses buying from India.";
 
-// TODO(owner): articles here load client-side from third-party news, so the
-// page has little crawlable content of its own. See seo/AUDIT.md §7 — the
-// recommendation is noindex until it carries original Ganges updates.
+// noindex (owner decision, 29 December 2026): the articles come from other
+// publishers. Visitors can still open the page; it is left out of the sitemap.
 export const metadata = buildMetadata({
     title: TITLE,
     description: DESCRIPTION,
     path: PATH,
+    noindex: true,
     ogHeadline: "India trade, export and shipping updates",
     ogEyebrow: "Ganges Newsroom",
 });
