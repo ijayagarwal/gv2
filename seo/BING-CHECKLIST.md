@@ -14,7 +14,7 @@ Bing's index powers Bing search, **Microsoft Copilot**, DuckDuckGo and Yahoo res
 - [ ] **IndexNow:** Bing reads the key file at `https://www.ganges.world/<key>.txt` (the key is in `scripts/indexnow.mts`). Confirm it loads in a browser, then run `npm run seo:indexnow` once to submit every URL.
 - [ ] **URL Inspection:** inspect the homepage, `/how-it-works`, `/sourcing` and `/blog`; request indexing if any show as not indexed.
 - [ ] **Site Scan:** run one scan and fix anything flagged as an error.
-- [ ] **Bing Places for Business:** claim the Ganges listing (import from Google Business Profile once that exists) with the exact NAP from [GEO-PLAYBOOK.md](GEO-PLAYBOOK.md) §2.
+- **Bing Places:** skip it. Buyers do not visit the offices ([offsite-plan.md](offsite-plan.md), section 4).
 
 ## After every content deploy
 

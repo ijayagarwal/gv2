@@ -45,16 +45,15 @@ Short bio:   Ganges (ganges.world) is a sourcing agent and parcel forwarding ser
 
 Settled on 28 December 2026: support hours 8:00–23:00 IST, 7 days a week;
 delivery 3–6 days after dispatch; sourcing fee 15% on the first order and 10%
-from the second; no savings percentage. Do **not** publish "50+ countries" or
-other unproven numbers.
+from the second; no savings percentage. "50+ countries", "500+ master artisans"
+and "thousands of global shoppers" were confirmed by the owner on 29 December 2026;
+keep proof ready.
 
 ## 3. Checklist (in priority order)
 
 ### Tier 1: this month (high impact, free)
 
-- [ ] **Google Business Profile**: only if customers visit you, or you visit them, in person during stated hours. Online-only businesses are not eligible, and an ineligible profile can be suspended. See [offsite-plan.md](offsite-plan.md), section 4.
-- [ ] **Bing Places for Business**: import from Google Business Profile. Copilot and ChatGPT search lean on Bing's index.
-- [ ] **Apple Business Connect**: same NAP; feeds Siri and Apple Maps.
+- **Google Business Profile, Bing Places, Apple Business Connect:** do not create these. Buyers do not visit the offices (owner, 29 December 2026). See [offsite-plan.md](offsite-plan.md), section 4.
 - [ ] **Google Search Console + Bing Webmaster Tools**: verify, submit `sitemap.xml` (set up in Phase 5).
 - [ ] **LinkedIn company page**: fill in the About section with the short bio, website, industry "Transportation, Logistics, Supply Chain", HQ Jaipur, founded 2025.
 - [ ] **Instagram / X / Facebook bios**: same one-line description and website link. Pin a post that explains the service.

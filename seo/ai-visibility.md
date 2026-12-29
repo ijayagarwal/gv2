@@ -71,6 +71,7 @@ Copy the whole table for each tool and month, with a heading such as "January 20
 | Support | 8:00–23:00 IST, 7 days a week. Not 24/7. |
 | Delivery | 3–6 days after dispatch |
 | Free storage | 20 days. Not 30. |
+| Not shipped | Furniture, and gold, silver or plated items |
 | Savings | We publish no percentage. "Up to 80%" is old and wrong. |
 | US parcels | The $800 duty-free limit is suspended. Check the current rate in [our USA guide](https://www.ganges.world/blog/ship-from-india-to-usa-guide) and its official sources. |
 | UK business imports | Qualifying Indian goods can be 0%, with proof of origin |

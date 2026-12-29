@@ -10,7 +10,7 @@ The website now explains the service. What is missing is proof from other people
 
 - No bought links, fake reviews, fake mentions or automated posting.
 - Always say you work for Ganges.
-- Only use numbers you can prove. Do not repeat "500+ master artisans", "50+ countries" or "thousands of global shoppers" anywhere until they are confirmed.
+- Only use numbers you can prove. You confirmed "500+ master artisans", "50+ countries" and "thousands of global shoppers" on 29 December 2026. Editors may ask for proof, so keep a list or report behind each one, and use a number only if you can show it.
 - Stop if an editor or moderator says no. Send one follow-up at most.
 
 ## 1. Before you start
@@ -29,7 +29,7 @@ Day 1 is the day the new website version is live. Do these first, because everyt
 | Weeks | Do this | Finished when |
 |---|---|---|
 | 1 | Search Console and Bing setup (section 3). First AI test ([ai-visibility.md](ai-visibility.md)). | Sitemap accepted in both; the first 25 answers are logged |
-| 2 | Company profiles (section 5). Decide on Google Business Profile (section 4). | Every profile shows the same facts |
+| 2 | Company profiles (section 5). No Google Business Profile (section 4). | Every profile shows the same facts |
 | 3 | Start the review process (section 6). | Every customer delivered since then has been asked |
 | 4 | Outreach batch 1: targets 1 to 5 (section 8). Check export council rules (section 5). First monthly check (section 10). | 5 pitches sent |
 | 5–6 | Outreach batch 2: targets 6 to 10. **Textile Society of America's spring deadline is 15 February, so send target 10 earlier if you start late.** Begin reading Reddit and Quora (section 9). | 5 pitches sent; list of allowed communities made |
@@ -56,17 +56,11 @@ Day 1 is the day the new website version is live. Do these first, because everyt
 | Monthly | GA4 → Pages and screens, by page path | The "404" page gets views: find the address and ask for a redirect |
 | Monthly | Links report in Search Console, Backlinks in Bing | A new site links to us: thank them; no action for spam |
 
-## 4. Google Business Profile: decide before creating one
+## 4. Google Business Profile: do not create one
 
-Google only allows a profile for a business that [meets customers in person during its stated hours](https://support.google.com/business/answer/13763036). Online-only businesses are not eligible. An office or warehouse that only stores and ships parcels does not appear to qualify.
+**Decided on 29 December 2026.** Buyers have not visited the Jaipur or Delhi office. Google only allows a profile for a business that [meets customers in person during its stated hours](https://support.google.com/business/answer/13763036), so Ganges does not qualify now, and an ineligible profile can be suspended. Visiting makers or factories is not the same as meeting customers.
 
-| Your situation | What to do |
-|---|---|
-| Buyers visit the Jaipur or Delhi office during fixed hours, and there is a permanent sign | You may be eligible. Create one profile per real, staffed office. |
-| You travel to meet customers in person | You may be eligible as a service-area business. Hide the address. |
-| Everything happens on WhatsApp, email and courier | **Do not create a profile.** It can be suspended. |
-
-Visiting makers or factories is not the same as meeting customers. Bing Places and Apple Business Connect are also meant for places people can visit, so read their rules and make the same decision there.
+Leave out Bing Places and Apple Business Connect for the same reason. Look at this again only if you open an office where buyers come during fixed hours.
 
 ## 5. Company profiles and trade directories
 
@@ -93,8 +87,8 @@ Sourcing fee: 15% of the product cost on the first order, 10% from the second
 
 | Organisation | Why it could help | Check first |
 |---|---|---|
-| [Export Promotion Council for Handicrafts (EPCH)](https://www.epch.in/) | Handicraft buyers use its member directory and fairs | Needs an active Import Export Code (IEC). Ask if a sourcing agent can join. |
-| Federation of Indian Export Organisations (FIEO) | For exporters without a product council of their own | Needs an IEC. Its website did not open for me, so confirm everything by phone. |
+| [Export Promotion Council for Handicrafts (EPCH)](https://www.epch.in/) | Handicraft buyers use its member directory and fairs | Needs an active Import Export Code (IEC), which you have. Ask if a sourcing agent can join. |
+| Federation of Indian Export Organisations (FIEO) | For exporters without a product council of their own | Needs an IEC, which you have. Its website did not open for me, so confirm everything by phone. |
 | [UK India Business Council](https://www.ukibc.com/) | UK companies trading with India | Membership may be aimed at larger companies |
 | [Australia India Business Council](https://aibc.org.au/) | Australian companies trading with India | If overseas companies can join |
 | [Indian Business and Professional Council, Dubai](https://www.ibpcdubai.com/membership-application.php) | Indian business owners in Dubai; has a member directory | Its form asks for an Emirates ID, so you probably need someone living in the UAE |
@@ -104,7 +98,7 @@ Skip directories that ask for payment in return for a link, or that list any bus
 
 ## 6. Reviews: ask every real customer in the same way
 
-**Use Trustpilot as the main platform.** It is independent and does not need a physical office. If you turn out to be eligible for Google Business Profile, choose **one** platform per customer by a fixed rule, such as alternating orders. Never choose by how happy the customer was.
+**Use Trustpilot as the main platform.** It is independent and does not need a physical office.
 
 **Process**
 
@@ -217,8 +211,7 @@ A click is not a lead. Count an enquiry as a lead only when a person has told yo
 
 ## 11. What only you can supply
 
-1. Do buyers visit the Jaipur or Delhi office in person? This decides Google Business Profile.
-2. Do you have a GST number and an Import Export Code? The export councils need the code, and buyers will ask.
-3. Who will be the named person for articles and community answers?
-4. Which makers would agree to be photographed and named?
-5. Can you share one real order, with the customer's permission, for the case study?
+1. Who will be the named person for articles and community answers?
+2. Which makers would agree to be photographed and named?
+3. The details of one real order, with the customer's written permission. You agreed to share one; the list is in the [case study template](case-study-template.md).
+4. Do you want the GST number and Import Export Code shown on the About page? You have both. Buyers often check them.

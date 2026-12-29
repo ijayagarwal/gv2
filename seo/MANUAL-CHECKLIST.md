@@ -42,9 +42,7 @@ Things code can't do. Work top to bottom: sections A–C in launch week, the res
 
 Use the exact name, address, phone and description block from [GEO-PLAYBOOK.md](GEO-PLAYBOOK.md) §2 everywhere.
 
-- [ ] **Google Business Profile**: only if you meet customers in person ([offsite-plan.md](offsite-plan.md), section 4)
-- [ ] **Bing Places** (import from Google)
-- [ ] **Apple Business Connect**
+- No Google Business Profile, Bing Places or Apple Business Connect: buyers do not visit the offices ([offsite-plan.md](offsite-plan.md), section 4)
 - [ ] **LinkedIn company page** (full About, website, Jaipur HQ, founded 2025)
 - [ ] **Crunchbase**
 - [ ] **IndiaMART** seller profile (for sourcing/B2B enquiries)
